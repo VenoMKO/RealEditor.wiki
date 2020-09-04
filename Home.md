@@ -2,5 +2,5 @@
 
 ### Table of contents
 * [Installation and manual](https://github.com/VenoMKO/RealEditor/wiki/Installation-and-manual)
-* 64-bit modding. How does it work?
+* [64-bit modding. How does it work?](https://github.com/VenoMKO/RealEditor/wiki/64-bit-modding.-How-does-it-work%3F)
 * Guide: How to import a texture
