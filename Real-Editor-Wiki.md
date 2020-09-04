@@ -1,5 +1,3 @@
-## Real Editor Wiki
-
 > You can find helpful information here related to Tera GPK modding.
 
 **Table of contents**
