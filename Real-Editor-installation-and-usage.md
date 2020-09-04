@@ -18,7 +18,7 @@ After the Progress Window, you will be presented with an Open dialog to select a
 ### Manual
 
 The app works in a document-based manner, where each window represents a different package.
-You can open packages via File -> Open... or by clicking a package in the Explorer window. 
+You can open packages via File -> Open... or by clicking a file in the Explorer window. 
 Please, note that some packages inside of the CookedPC folder have weird names, e.g., 6e7f2d00_98. These packages are called Composite, and you can't edit them directly.
 
 Any package has a table of contents that's shown on the left side of a window and contains two root folder:
@@ -28,13 +28,17 @@ Any package has a table of contents that's shown on the left side of a window an
 On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. Right now, these properties are changed automatically and can't be changed by a user. In the future release, they will be editable.
 
 
-Most common object classes:
-* Package: acts like a simple folder
+**Most common object classes:**
+* Package: a simple folder
 * Material: describes a shader program
 * MaterialInstance(Constant): a copy of a Material with customized parameters
 * ObjectRedirector: acts like an alias on your desktop
 * StaticMesh: a 3D mesh
 * SkeletalMesh: a 3D mesh capable of animation
-* Texture2D: a texture object
+* Texture2D: a texture/image object
 
+**Export**
 The export feature is available for any object that has data size. The filetype depends on a class of the object you've selected. For example, you can export Texture2D as a PNG or TGA file. Other classes can be exported only as raw data. In the future, I am planning to add skeletal meshes and static meshes.
+
+**Importing**
+Importing is limited to Texture2D only. Other classes will come later.
