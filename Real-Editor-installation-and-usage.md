@@ -1,0 +1,40 @@
+### Installation
+
+* Download the latest version in the Release section [here](https://github.com/VenoMKO/RealEditor/releases).
+* Extract the application to any location.
+* Start the Real Editor.exe
+* In the **Settings** window, press **Browse...** and navigate to the **S1Game** folder of your client
+  * Example path: `D:\Games\Gameforge\Tera\Client\S1Game`
+  * You might need administrator rights to access the Tera folder
+* Press **Associate** button
+  * This will associate *.gpk files with Real Editor, and you will be able to open them from Explorer by double click
+  * You may need administrator rights
+* Hit **Apply**
+
+RE will cache the contents of your S1Game folder, load class packages, and decrypt mappers. This process is necessary for it to work correctly.
+
+After the Progress Window, you will be presented with an Open dialog to select a package you want to open.
+
+### Manual
+
+The app works in a document-based manner, where each window represents a different package.
+You can open packages via File -> Open... or by clicking a package in the Explorer window. 
+Please, note that some packages inside of the CookedPC folder have weird names, e.g., 6e7f2d00_98. These packages are called Composite, and you can't edit them directly.
+
+Any package has a table of contents that's shown on the left side of a window and contains two root folder:
+1. Folder with the package name: stores all objects of this package.
+2. Imports folder: a list of external dependencies required by this package.
+
+On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. Right now, these properties are changed automatically and can't be changed by a user. In the future release, they will be editable.
+
+
+Most common object classes:
+* Package: acts like a simple folder
+* Material: describes a shader program
+* MaterialInstance(Constant): a copy of a Material with customized parameters
+* ObjectRedirector: acts like an alias on your desktop
+* StaticMesh: a 3D mesh
+* SkeletalMesh: a 3D mesh capable of animation
+* Texture2D: a texture object
+
+The export feature is available for any object that has data size. The filetype depends on a class of the object you've selected. For example, you can export Texture2D as a PNG or TGA file. Other classes can be exported only as raw data. In the future, I am planning to add skeletal meshes and static meshes.
