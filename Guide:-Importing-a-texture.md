@@ -24,6 +24,7 @@ We need to find a real `PC_Event_20A_Popori_F_diff` texture that is used by the 
 By the object's name, you can assume that __Dye_Skel_ is a dyeable costume, __Skel_ is a non-dyeable version. __Bone_Skel_ is a technical mesh used by the game to create a reference skeleton of the model. The fourth redirector is just some leftover.
 
 Let's click on the `PC_Event_20A_Popori_F_01_Skel`.
+
 ![](https://64.media.tumblr.com/ba79c9ee75d893e9bf90c477398f18e5/4f8966e2d3e29b06-c8/s1280x1920/3b108adba7a79d2fabd5e93e0afd12db598e1e14.jpg)
 
 You should see a **Source** button. This button will open a hidden composite package that contains this 3D model. If you don't have this button, check that your package is named correctly without any 'patched', 'mod' suffixes of prefixes. If you still don't see this button, scroll down to [**Find externals by Imports**](https://github.com/VenoMKO/RealEditor/wiki/Guide:-Importing-a-texture#find-externals-by-imports) section of this tutorial.
@@ -37,12 +38,12 @@ Looks exactly like the texture from the `PC_Event_20A.gpk`, so we can extract th
 
 Click **File** -> **Save as...**. And save this package somewhere outside of the Tera folder. When saving, keep the original name. This will make the process a bit simpler. In this tutorial package name is `9dc1ecae_cb692f87_ea60`. We will need this exact name later. Now you open the package you've just saved and navigate to the 'PC_Event_20A_Popori_F_diff' texture. This is the source texture we can modify. Let's export it to a PNG format.
 
-You can edit the PNG in any image editor. Just make sure your editor saves it as a 32-bit PNG(24-bit color + 8-bit alpha). If you are using GIMP, you should be ok. If you use Photoshop, save the image as via **File** -> **Export** -> **Save for Web** and select **PNG-24** format. This will ensure that Photoshop saves transparency as a separate 8-bit alpha channel and won't premultiply it with colors. **This is very important for normal and specular textures!**
+You can edit the PNG in any image editor. Just make sure your editor saves it as a 32-bit PNG(24-bit color + 8-bit alpha). If you are using GIMP, you should be ok. If you use Photoshop, save the image via **File** -> **Export** -> **Save for Web** and select **PNG-24** format. This will ensure that Photoshop saves transparency as a separate 8-bit alpha channel and won't premultiply it with colors. **This is very important for normal and specular textures!**
 
 When your texture is ready, press the **Import** button and select your PNG. You should see an import dialog. RE will setup everything to match your texture object, you can press **Import**.
 
 When you are ready to save your changes, press **File** -> **Save as...**. Let's save this package as `MyMod.gpk` inside of the `CookedPC` folder.
-Now open that modded package and check if your textures are showing correctly. If they do, click **Edit** -> **Patch composite package map...**. In the window change, `MyMod` text in the **Composite package name** text field to `9dc1ecae_cb692f87_ea60`(this name was provided when you were extracting the composite package). If you enter it correctly **Select** button should become clickable. Press it. In the popped up window change **Container Name** to `MyMod`, **Offset** to `0` and press **Get Size** button. When everything is ready, click **Patch**. If you update your package after this, you will have to update package size in this window.
+Now open that modded package and check if your textures are showing correctly. If they do, click **Edit** -> **Patch composite package map...**. In the appeared window change, `MyMod` text in the **Composite package name** text field to `9dc1ecae_cb692f87_ea60`(this name was provided when you were extracting the composite package). If you enter it correctly **Select** button should become clickable. Press it. In the popped up window change **Container Name** to `MyMod`, **Offset** to `0` and press **Get Size** button. When everything is ready, click **Patch**. If you update your package after this, you will have to update the package size in this window.
 
 ![](https://64.media.tumblr.com/92423cd32668628973b07774042fb07e/75d926a9801a189f-89/s1280x1920/d98dbbf49a84c00effdc9704f89b11ae0ba69d90.jpg)
 
