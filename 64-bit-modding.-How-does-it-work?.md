@@ -16,7 +16,7 @@ I am planning to make an app that will allow anyone to install/update/uninstall 
 
 **Engine changes**
 
-Here is a list of improvements Tera gets from updating to a newer UDK:
+Here is a list of improvements Tera got from updating to a newer UDK version:
 * DX11 with multithreaded rendering
 * Tessellation _(Not used by BHS)_
 * DOF, SSAO, Translucency, and Motion blur improvements
