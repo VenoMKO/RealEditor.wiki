@@ -27,6 +27,7 @@ Any package has a table of contents that's shown on the left side of a window an
 
 On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. Right now, these properties are changed automatically and can't be changed by a user. In the future release, they will be editable.
 
+![](https://64.media.tumblr.com/37032ec956342597a57762e16e6e5989/261176c41b55d77b-07/s1280x1920/fa91e2a8dd2356b57df130f51c3ad21e85f8b86f.png)
 
 **Most common object classes:**
 * Package: a simple folder
