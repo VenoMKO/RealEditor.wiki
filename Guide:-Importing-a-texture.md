@@ -26,7 +26,7 @@ By the object's name, you can assume that __Dye_Skel_ is a dyeable costume, __Sk
 Let's click on the `PC_Event_20A_Popori_F_01_Skel`.
 ![](https://64.media.tumblr.com/ba79c9ee75d893e9bf90c477398f18e5/4f8966e2d3e29b06-c8/s1280x1920/3b108adba7a79d2fabd5e93e0afd12db598e1e14.jpg)
 
-You should see a **Source** button. This button will open a hidden composite package that contains this 3D model. If you don't have this button, check that your package is named correctly without any 'patched', 'mod' suffixes of prefixes. If you still don't see this button, scroll down to **Find externals by Imports** section of this tutorial.
+You should see a **Source** button. This button will open a hidden composite package that contains this 3D model. If you don't have this button, check that your package is named correctly without any 'patched', 'mod' suffixes of prefixes. If you still don't see this button, scroll down to [**Find externals by Imports**](https://github.com/VenoMKO/RealEditor/wiki/Guide:-Importing-a-texture#find-externals-by-imports) section of this tutorial.
 
 
 After you click the Source button, you should see a new window with all of the copied dependencies of this 3D model, including textures we want to change. Let's find the texture just to make sure this is the correct container:
@@ -46,7 +46,9 @@ Now open that modded package and check if your textures are showing correctly. I
 
 ![](https://64.media.tumblr.com/92423cd32668628973b07774042fb07e/75d926a9801a189f-89/s1280x1920/d98dbbf49a84c00effdc9704f89b11ae0ba69d90.jpg)
 
-# You can close RE now and start Tera.
+## Your mod is ready. You can close Real Editor and start the game!
+
+
 
 ***
 ### Find externals by Imports
