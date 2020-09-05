@@ -3,7 +3,7 @@
 * Download the latest version in the Release section [here](https://github.com/VenoMKO/RealEditor/releases).
 * Extract the application to any location.
 * Start the Real Editor.exe
-* In the **Settings** window, press **Browse...** and navigate to the **S1Game** folder of your client
+* In the **Settings** window, press **Browse...** and navigate to the `S1Game` folder of your client
   * Example path: `D:\Games\Gameforge\Tera\Client\S1Game`
   * You might need administrator rights to access the Tera folder
 * Press **Associate** button
@@ -13,15 +13,15 @@
 
 ![](https://64.media.tumblr.com/4496c7cdf0ef078e8640a4fe597c84d8/6785fabfc901002d-7e/s1280x1920/642d6961869405db1a9c19f6d3b7c55cc7bf38ea.png)
 
-RE will cache the contents of your S1Game folder, load class packages, and decrypt mappers. This process is necessary for it to work correctly.
+RE will cache the contents of your `S1Game` folder, load class packages, and decrypt mappers. This process is necessary for it to work correctly.
 
 After the Progress Window, you will be presented with an Open dialog to select a package you want to open.
 
 ### Manual
 
 The app works in a document-based manner, where each window represents a different package.
-You can open packages via File -> Open... or by clicking a file in the Explorer window. 
-Please, note that some packages inside of the CookedPC folder have weird names, e.g., 6e7f2d00_98. These packages are called Composite, and you can't edit them directly.
+You can open packages via **File** -> **Open...** or by clicking a file in the Explorer window. 
+Please, note that some packages inside of the `CookedPC` folder have weird names, e.g., `6e7f2d00_98`. These packages are called Composite, and you can't edit them directly.
 
 Any package has a table of contents that's shown on the left side of a window and contains two root folder:
 1. Folder with the package name: stores all objects of this package.
