@@ -29,3 +29,4 @@ Here is a list of improvements Tera got from updating to a newer UDK version:
 * ULevel streaming update
 * Tone Mapper _(I don't think Tera developers use it tho)_
 * 32-bit skeletal mesh index buffer _(Old Tera used 16-bit buffer, tho I haven't checked if they switched to unsigned int buffer)_
+* Cross-level references _(I dought BHS uses this feature. In 32-bit client cross-level refs were achieved by a custom S1StreamingLevel setup)_
