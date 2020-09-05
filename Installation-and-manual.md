@@ -11,6 +11,8 @@
   * You may need administrator rights
 * Hit **Apply**
 
+![](https://64.media.tumblr.com/4496c7cdf0ef078e8640a4fe597c84d8/6785fabfc901002d-7e/s1280x1920/642d6961869405db1a9c19f6d3b7c55cc7bf38ea.png)
+
 RE will cache the contents of your S1Game folder, load class packages, and decrypt mappers. This process is necessary for it to work correctly.
 
 After the Progress Window, you will be presented with an Open dialog to select a package you want to open.
