@@ -42,7 +42,7 @@ You can edit the PNG in any image editor. Just make sure your editor saves it as
 When your texture is ready, press the **Import** button and select your PNG. You should see an import dialog. RE will setup everything to match your texture object, you can press **Import**.
 
 When you are ready to save your changes, press **File** -> **Save as...**. Let's save this package as `MyMod.gpk` inside of the `CookedPC` folder.
-Now open that modded package and check if your textures are showing correctly. If they do, click **Edit** -> **Patch composite package map...**. In the window change, `MyMod` text in the **Composite package name** text field to `9dc1ecae_cb692f87_ea60`(this name was provided when you were extracting the composite package). If you enter it correctly **Select** button should become clickable. Press it. In the popped up window change **Container Name** to `MyMod`, **Offset** to `0` and press **Get Size** button. When everything is ready, click **Patch**.
+Now open that modded package and check if your textures are showing correctly. If they do, click **Edit** -> **Patch composite package map...**. In the window change, `MyMod` text in the **Composite package name** text field to `9dc1ecae_cb692f87_ea60`(this name was provided when you were extracting the composite package). If you enter it correctly **Select** button should become clickable. Press it. In the popped up window change **Container Name** to `MyMod`, **Offset** to `0` and press **Get Size** button. When everything is ready, click **Patch**. If you update your package after this, you will have to update package size in this window.
 
 ![](https://64.media.tumblr.com/92423cd32668628973b07774042fb07e/75d926a9801a189f-89/s1280x1920/d98dbbf49a84c00effdc9704f89b11ae0ba69d90.jpg)
 
