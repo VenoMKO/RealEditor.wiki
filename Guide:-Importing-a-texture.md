@@ -14,12 +14,16 @@ First, you need to find a source texture that you want to change. For example, t
 ![](https://64.media.tumblr.com/1f9b8c1ac48018984aeb9e616c7bce52/07ed535824224d09-f7/s1280x1920/d0e3a6170838058e2eeb5e3fb2b1fb72e9290f60.jpg)
 
 
-There are three folders: `Mat`, `Skel`, and `Tex`. `Mat` contains instances of a Material that is used with this costume. `Skel` folder stores Object Redirectors(aliases) to 3D models, and the `Tex` folder contains textures that are used by the Material of the 3D model.
+There are three folders: `Mat`, `Skel`, and `Tex`. `Mat` contains instances of a Material that is used with this costume. `Skel` folder stores Object Redirectors(aliases) to 3D models, and the `Tex` folder contains textures that are used by the Material of the 3D model. The list of the folders varies between different packages, so don't panic if your GPK has different folders.
 After inspecting the textures, it's clear we need to change the `PC_Event_20A_Popori_F_diff`.
+
+> If you can't find your texture, try to check **Object Redirectors**. They have a green arrow icon and work as an alias to an object, so your texture might be hidden behind one of these redirectors. Also, BHS tried to save all objects to correct folders(e.g., textures to Tex), some objects can be found in a wrong folder. So try looking at other folders too.
 
 But there is a small problem. This package is not used by the game. You can even delete it(but absolutely shouldn't), and the game will keep working just fine. I'd like to think that BHS saved these packages just for modders, so we can easily find real textures and other stuff.
 
 We need to find a real `PC_Event_20A_Popori_F_diff` texture that is used by the 3D model's material. To do that, click on the `Skel` folder. You should see 4 files inside: `PC_Event_20A_Popori_F_01_Dye_Skel`, `PC_Event_20A_Popori_F_01_Skel`, `PC_Event_20A_Popori_F_Bode_Skel`, and `PC_Event_20A_Skel`.
+
+> If your package does not have models, most likely your real texture can be found by the texture object you've just found. Try to use it instead of a 3D mesh.
 
 By the object's name, you can assume that __Dye_Skel_ is a dyeable costume, __Skel_ is a non-dyeable version. __Bone_Skel_ is a technical mesh used by the game to create a reference skeleton of the model. The fourth redirector is just some leftover.
 
@@ -38,7 +42,7 @@ Looks exactly like the texture from the `PC_Event_20A.gpk`, so we can extract th
 
 Click **File** -> **Save as...**. And save this package somewhere outside of the Tera folder. When saving, keep the original name. This will make the process a bit simpler. In this tutorial package name is `9dc1ecae_cb692f87_ea60`. We will need this exact name later. Now you open the package you've just saved and navigate to the 'PC_Event_20A_Popori_F_diff' texture. This is the source texture we can modify. Let's export it to a PNG format.
 
-You can edit the PNG in any image editor. Just make sure your editor saves it as a 32-bit PNG(24-bit color + 8-bit alpha). If you are using GIMP, you should be ok. If you use Photoshop, save the image via **File** -> **Export** -> **Save for Web** and select **PNG-24** format. This will ensure that Photoshop saves transparency as a separate 8-bit alpha channel and won't premultiply it with colors. **This is very important for normal and specular textures!**
+You can edit the PNG in any image editor. Just make sure your editor saves it as a 32-bit PNG(24-bit color + 8-bit alpha). If you are using GIMP, you should be ok. Photoshop tends to save masked PNGs, replacing transparent parts of the image with a Matte color. This is a problem for normal, specular, custom, and other composite textures. I don't know how to deal with it. I'll add DDS or TGA support later, so Photoshop users could use those formats instead.
 
 When your texture is ready, press the **Import** button and select your PNG. You should see an import dialog. RE will setup everything to match your texture object, you can press **Import**.
 
@@ -46,10 +50,10 @@ When you are ready to save your changes, press **File** -> **Save as...**. Let's
 Now open that modded package and check if your textures are showing correctly. If they do, click **Edit** -> **Patch composite package map...**. In the appeared window change, `MyMod` text in the **Composite package name** text field to `9dc1ecae_cb692f87_ea60`(this name was provided when you were extracting the composite package). If you enter it correctly **Select** button should become clickable. Press it. In the popped up window change:
 * **Container Name** to `MyMod`
 * **Offset** to `0`
+* Press the **Get Size** button to update your modded GPK size.
 
 ![](https://64.media.tumblr.com/92423cd32668628973b07774042fb07e/75d926a9801a189f-89/s1280x1920/d98dbbf49a84c00effdc9704f89b11ae0ba69d90.jpg)
 
-Press the **Get Size** button to update your modded gpk size.
 When everything is ready, click **Patch**. **If you update your package after this, you will also have to update the package size in this window again.**
 
 
