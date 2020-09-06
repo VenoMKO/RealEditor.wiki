@@ -43,9 +43,15 @@ You can edit the PNG in any image editor. Just make sure your editor saves it as
 When your texture is ready, press the **Import** button and select your PNG. You should see an import dialog. RE will setup everything to match your texture object, you can press **Import**.
 
 When you are ready to save your changes, press **File** -> **Save as...**. Let's save this package as `MyMod.gpk` inside of the `CookedPC` folder.
-Now open that modded package and check if your textures are showing correctly. If they do, click **Edit** -> **Patch composite package map...**. In the appeared window change, `MyMod` text in the **Composite package name** text field to `9dc1ecae_cb692f87_ea60`(this name was provided when you were extracting the composite package). If you enter it correctly **Select** button should become clickable. Press it. In the popped up window change **Container Name** to `MyMod`, **Offset** to `0` and press **Get Size** button. When everything is ready, click **Patch**. If you update your package after this, you will have to update the package size in this window.
+Now open that modded package and check if your textures are showing correctly. If they do, click **Edit** -> **Patch composite package map...**. In the appeared window change, `MyMod` text in the **Composite package name** text field to `9dc1ecae_cb692f87_ea60`(this name was provided when you were extracting the composite package). If you enter it correctly **Select** button should become clickable. Press it. In the popped up window change:
+* **Container Name** to `MyMod`
+* **Offset** to `0`
 
 ![](https://64.media.tumblr.com/92423cd32668628973b07774042fb07e/75d926a9801a189f-89/s1280x1920/d98dbbf49a84c00effdc9704f89b11ae0ba69d90.jpg)
+
+Press the **Get Size** button to update your modded gpk size.
+When everything is ready, click **Patch**. **If you update your package after this, you will also have to update the package size in this window again.**
+
 
 ## Your mod is ready. You can close Real Editor and start the game!
 
@@ -54,6 +60,7 @@ Now open that modded package and check if your textures are showing correctly. I
 ***
 ### Find externals by Imports
 If you don't have a 'Source' button for some reason, you can try to find an object in the Imports table. To do that, click **Imports** folder and look for an item that matches your object's name. For this tutorial, it would look like this:
+
 ![](https://64.media.tumblr.com/52963a76c9c1c79991e50c5ad8938323/e556143a79d83aad-38/s1280x1920/38ec6d3712f93507296056ac4c45ecdafd060a95.jpg)
 
 You can see this object is stored in the `Imports\9dc1ecae_cb692f87_ea60\Skel` folder. So you need to open a composite package named `9dc1ecae_cb692f87_ea60`. To do that press **File** -> **Open composite...**, enter the name `9dc1ecae_cb692f87_ea60` and press **Open**. Now you can continue the tutorial from where you've left.
