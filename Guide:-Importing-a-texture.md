@@ -2,6 +2,9 @@
 
 ![](https://64.media.tumblr.com/64d496de3df3cd831a55a9809eb9a4e0/5f8db06f16e56dd0-f4/s1280x1920/170b189855839f4f69be0f99ef86bf52a5ba6bf7.jpg)
 
+***
+
+### This guide is for composite package mods. Some packages/objects are not composite and can be modded the old way. To check if your target is composite find and delete its package. If your model will remain visible in the game then you have to use this guide. If the model\texture disappeared than you can mod the package and save it as you did with UTHelper.
 
 ***
 
@@ -33,6 +36,7 @@ Let's click on the `PC_Event_20A_Popori_F_01_Skel`.
 
 You should see a **Source** button. This button will open a hidden composite package that contains this 3D model. If you don't have this button, check that your package is named correctly without any 'patched', 'mod' suffixes of prefixes. If you still don't see this button, scroll down to [**Find externals by Imports**](https://github.com/VenoMKO/RealEditor/wiki/Guide:-Importing-a-texture#find-externals-by-imports) section of this tutorial.
 
+> Not all packages are composite. For example, `TexturedFonts.gpk` can be modded old-style. Just import a texture and save the package to `_CookedPC` folder. The easy way to check is to delete the package. If the texture/model you are trying to mod disappeared in the game than the deleted package is the one you want to mod. If the object is still then you need to find **Source** and mod it.
 
 After you click the Source button, you should see a new window with all of the copied dependencies of this 3D model, including textures we want to change. Let's find the texture just to make sure this is the correct container:
 
