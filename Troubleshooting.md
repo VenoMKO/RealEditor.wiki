@@ -27,5 +27,7 @@
 
 ***
 
-**You can contact me on Tumblr to get help**
-* Send me a DM or use Ask box. [Tumblr](https://yupimods.tumblr.com/).
+**You can contact me on Tumblr or Discord to get help**
+* Please, include as many details as you can.
+* [Tumblr](https://yupimods.tumblr.com/). Send me a DM or use the Ask box.
+* Discord: Yupi#9153
