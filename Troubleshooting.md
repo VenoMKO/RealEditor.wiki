@@ -24,3 +24,8 @@
 **RE fails to start with an error: Failed to open Core.u**
 * Make sure that file exists. It's stored in the `S1Game/CookedPC` folder.
 * If the file exists, try to run RE with an administrator priveledges.
+
+***
+
+**You can contact me on Tumblr to get help**
+* Send me a DM or use Ask box. [Tumblr](https://yupimods.tumblr.com/).
