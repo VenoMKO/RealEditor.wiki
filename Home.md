@@ -3,6 +3,7 @@
 ### Table of contents
 * [Installation and manual](https://github.com/VenoMKO/RealEditor/wiki/Installation-and-manual)
 * [64-bit modding. How does it work?](https://github.com/VenoMKO/RealEditor/wiki/64-bit-modding.-How-does-it-work%3F)
-* [Guide: How to import a texture](https://github.com/VenoMKO/RealEditor/wiki/Guide:-Importing-a-texture)
+* [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
+* [Create a composite mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 * [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Troubleshooting)
 * [Smartscreen and Antiviruses](https://github.com/VenoMKO/RealEditor/wiki/Smartscreen-and-Antiviruses)
