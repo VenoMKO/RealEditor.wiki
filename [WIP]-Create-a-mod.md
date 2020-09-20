@@ -8,7 +8,7 @@ After you've found a package with a texture you want to change, you need to chec
 
 * Texture/object is still visible and nothing has changed
 * * This means the resource you are trying to change is in the composite storage, and you need to create a composite mod.
-* * Restore the file and continue with the Create a composite mod guide
+* * Restore the file and continue with the [Create a composite mod guide](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 
 * Texture/object disappeared from the game
 * * You can mod this package as you would do with a 32-bit client.
