@@ -1,7 +1,7 @@
 > This guide will help you to mod a resource in a composite package.
 > WARNING! Not all resources work the same way they did in the 32-bit client. For example, now each costume has its own copy of a BaseBody texture, making it impossible to change BaseBody for all costumes at once.
 
-> If you have composite mods installed you may want to turn them of in the TMM before you begin. Restart RE if necessary.
+> If you have composite mods installed you may want to turn off them in the TMM before you begin. Restart RE if necessary.
 
 ### 1. Create a dump of composite packages
 You don't need to repeat this step for every mod, but you may want to do this after Tera updates.
@@ -38,6 +38,6 @@ Due to texture cache and different composite namings, you cant simply share GPKs
 Warning! Not all mods can be region-free. Different regions may load completely different packages. The only way to check this is to install the mod.
 
 ### 9. Create the mod. Combine GPKs to one file
-Press **File** -> **Create a mod** and select all the composite packages after step [#8](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#8-remove-region-lock). In the appeared window, enter the mod name and author name and press **Create**. Warning! Peek a proper file name. You won't be able change it later! In order to rename the GPK you will need to repeat this step!
+Press **File** -> **Create a mod** and select all the composite packages after step [#8](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#8-remove-region-lock). In the appeared window, enter the mod name and author name and press **Create**. Warning! Peek a proper file name. You won't be able to change it later! In order to rename the GPK you will need to repeat step #9!
 
 **The resulting GPK file is the Mod. You can add it to the TMM or share it.**
