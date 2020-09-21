@@ -1,4 +1,4 @@
-> This guide explains how to create a mod
+> This guide explains how to start creating mods. Follow the steps and you should be fine.
 
 ### 1. Find a package to mod
 You need to find a package that contains a texture you want to change. You can find packages in the `S1Game\CookedPC\...` folders. There are different posts on the Internet with a list of what is what (e.g., PC_Event_09.gpk contains school uniforms).
