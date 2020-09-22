@@ -1,4 +1,14 @@
-# In this tutorial, I will show you how to mod textures using this elin costume as an example:
+## **This guide is outdated!**
+
+Check these links:
+* [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
+* [Create a composite mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
+
+
+***
+
+
+### In this tutorial, I will show you how to mod textures using this elin costume as an example:
 
 ![](https://64.media.tumblr.com/64d496de3df3cd831a55a9809eb9a4e0/5f8db06f16e56dd0-f4/s1280x1920/170b189855839f4f69be0f99ef86bf52a5ba6bf7.jpg)
 
