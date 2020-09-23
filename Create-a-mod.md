@@ -6,11 +6,11 @@ You need to find a package that contains a texture you want to change. You can f
 ### 2. Check if the package you've found is used by the game
 After you've found a package with a texture you want to change, you need to check if the game loads/uses it. To do that, delete(don't forget to restore it later) the file and start the game.
 
-* Texture/object is still visible and nothing has changed
+* **Texture/object is still visible and nothing has changed**
 * * This means the resource you are trying to change is in the composite storage, and you need to create a composite mod.
 * * Restore the file and continue with the [Create a composite mod guide](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 
-* Texture/object disappeared from the game
+* **Texture/object disappeared from the game**
 * * You can mod this package as you would do with a 32-bit client or go to the next step.
 
 ### 3. Export the original texture and change it
