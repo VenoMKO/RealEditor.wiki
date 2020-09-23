@@ -1,7 +1,7 @@
 > This guide will help you to mod a resource in a composite package.
 > WARNING! Not all resources work the same way they did in the 32-bit client. For example, now each costume has its own copy of a BaseBody texture, making it impossible to change BaseBody for all costumes at once.
 
-> If you have composite mods installed you may want to turn off them in the TMM before you begin. Restart RE if necessary.
+> Before you begin, if you have composite mods installed, you may want to close RE and turn the mods off in the TMM.
 
 ### 1. Create a dump of composite packages
 You don't need to repeat this step for every mod, but you may want to do this after Tera updates.
