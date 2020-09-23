@@ -11,7 +11,7 @@ After you've found a package with a texture you want to change, you need to chec
 * * Restore the file and continue with the [Create a composite mod guide](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 
 * Texture/object disappeared from the game
-* * You can mod this package as you would do with a 32-bit client.
+* * You can mod this package as you would do with a 32-bit client or go to the next step.
 
 ### 3. Export the original texture and change it
 Skip this step if you already have a modded image. If not, then select your Texture2D object in the left panel. Press **Export** and save the texture as an image file. TGA file format is preferable. If you use PNG and the image has transparency, make sure your editor will save it as a non-premultiplied(unmasked) PNG.
@@ -21,3 +21,7 @@ Press the **Import** button and select your image. In the import options window,
 
 ### 5. Save the package
 Click **File** -> **Save as** and save your package to the `S1Game\CookedPC\_Mods`(or `_WhateverName`) folder. In the popped up **Save options** window, make sure the **Disable texture caching** checkbox is ON and press **Save**.
+
+![Sceenshot](https://64.media.tumblr.com/b5f924f9ab548416997b95b11e7b9852/bb1f424a5d09a2b4-d9/s2048x3072/18c5a1187361ec9e39c8ff3764e63764450f90ce.jpg)
+
+### 6. Done! You can share the saved GPK
