@@ -12,7 +12,7 @@ This solution gives you freedom of naming mod GPKs the way you like, and as a bo
 
 There are some downsides tho. For starters, any Tera update that involves new client files will override your CompositePackageMapper.dat file disabling all modes at once. Also, mod users will have to patch offsets to install your mods, which is not great, considering they had simple renaming problems.
 
-I plan to make an app that will allow anyone to install/update/uninstall mods without manually entering offsets to the mapper file. Just a few clicks and mod is installed. It should make modding much simpler.
+Starting RE v.1.00 you don't need to patch anything to install a mod. [TMM](https://github.com/VenoMKO/TMM#tmm-tera-mod-manager) will do it automatically. Just a few clicks and mod is installed.
 
 **Engine changes**
 
