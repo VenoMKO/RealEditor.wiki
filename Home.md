@@ -5,6 +5,7 @@
 * [64-bit modding. How does it work?](https://github.com/VenoMKO/RealEditor/wiki/64-bit-modding.-How-does-it-work%3F)
 * [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
+* [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
 * [Hex modding](https://github.com/VenoMKO/RealEditor/wiki/Hex-modding)
 * [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Troubleshooting)
 * [Smartscreen and Antiviruses](https://github.com/VenoMKO/RealEditor/wiki/Smartscreen-and-Antiviruses)
