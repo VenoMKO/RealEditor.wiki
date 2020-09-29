@@ -12,10 +12,12 @@ You can find Skeletal meshes in `Skel` folders.
 
 ![Screenshot2](https://64.media.tumblr.com/1bb7b38685d7d5bb93594f1c58cf5ad9/035f8181355b530f-37/s2048x3072/96d37e6574c5a1677e370e193f725d3c0217e08f.jpg)
 
+Right now it is not possible to preview a 3d model in the app. This feature will come soon.
+
 ### 2. Export the mesh
 
 Press the **Export** button. There are two options:
-* Export rigged geometry - this option will save rigged model with its skeleton.
+* Export rigged geometry - this option will save a rigged model with its skeleton, and a bind pose.
 * Export geometry - this option saves geometry only.
 
 ### 3. Open the exported model
