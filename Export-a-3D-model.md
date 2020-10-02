@@ -9,7 +9,7 @@ You can find Skeletal meshes in `Skel` folders. Static meshes live in `SM` folde
 
 * A valid mesh has a blue box icon in the object navigator and `SkeletalMesh` or `StaticMesh` class.
 
-![Screenshot2](https://64.media.tumblr.com/bb0bf26dce0457e95d9f694287fa8594/485526ef0699ff30-71/s1280x1920/a1135481658f76f0d4f33caa87ab95bcfaccdec7.jpg)
+![Screenshot2](https://64.media.tumblr.com/f60db765a43e0879fcb5ffef709d1b90/6986bd27821ce1e6-56/s2048x3072/8a47593147ff7404c77b0d4e615d1463a729bb4f.jpg)
 
 ### 2. Export the mesh
 
