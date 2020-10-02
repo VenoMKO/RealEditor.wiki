@@ -7,7 +7,7 @@ You can find Skeletal meshes in `Skel` folders. Static meshes live in `SM` folde
 
 ![Screenshot1](https://64.media.tumblr.com/13348a41220f17b51eba86a9b1c215a2/035f8181355b530f-6c/s2048x3072/da71b32baed26ae05f278a2ede7d9db50e331d49.jpg)
 
-* A valid mesh has a blue box icon in the object navigator and `SkeletalMesh` or `StaticMesh` class.
+* A valid mesh has a blue box icon in the object navigator and `SkeletalMesh` or `StaticMesh` class. If your skeletal model is displayed as a single quad or triangle, you are trying to export a reference skeleton. Check a model without a `Bone` in its name(e.g., `Popori_F_Bone_skel` -> `Popori_F_skel`).
 
 ![Screenshot2](https://64.media.tumblr.com/f60db765a43e0879fcb5ffef709d1b90/6986bd27821ce1e6-56/s2048x3072/8a47593147ff7404c77b0d4e615d1463a729bb4f.jpg)
 
