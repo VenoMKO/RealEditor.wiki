@@ -1,22 +1,23 @@
 > A few tips on how to export and use a 3D model
 
-### 1. Navigate to a USkeletalMesh object
-At the moment, RE can export skeletal meshes(e.g., costumes) only. Static meshes(e.g., weapons) coming soon.
-You can find Skeletal meshes in `Skel` folders. 
+### 1. Navigate to a SkeletalMesh or a StaticMesh object
+You can find Skeletal meshes in `Skel` folders. Static meshes live in `SM` folders.
 
 * If the icon is a **white file with a green arrow**, this object is an alias(`ObjectRedirector`) to a mesh, and you need to press the **Source** button to open a package with the mesh.
 
 ![Screenshot1](https://64.media.tumblr.com/13348a41220f17b51eba86a9b1c215a2/035f8181355b530f-6c/s2048x3072/da71b32baed26ae05f278a2ede7d9db50e331d49.jpg)
 
-* A valid mesh has a blue box icon in the object navigator and `SkeletalMesh` class.
+* A valid mesh has a blue box icon in the object navigator and `SkeletalMesh` or `StaticMesh` class.
 
 ![Screenshot2](https://64.media.tumblr.com/bb0bf26dce0457e95d9f694287fa8594/485526ef0699ff30-71/s1280x1920/a1135481658f76f0d4f33caa87ab95bcfaccdec7.jpg)
 
 ### 2. Export the mesh
 
-Press the **Export** button. There are two options:
+Press the **Export** button. 
+Skeletal meshes have two options:
 * Export rigged geometry - this option will save a rigged model with its skeleton, and a bind pose.
 * Export geometry - this option saves geometry only.
+Static meshes have no options available since they don't have a rig.
 
 ### 3. Open the exported model
 
