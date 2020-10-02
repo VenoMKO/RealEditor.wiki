@@ -17,6 +17,7 @@ Press the **Export** button.
 Skeletal meshes have two options:
 * Export rigged geometry - this option will save a rigged model with its skeleton, and a bind pose.
 * Export geometry - this option saves geometry only.
+
 Static meshes have no options available since they don't have a rig.
 
 ### 3. Open the exported model
