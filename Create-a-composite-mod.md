@@ -27,7 +27,7 @@ Press **Extract** and select a folder outside of the Tera folder. This will extr
 ### 6. Isolate a package with the real resource
 Now you need to find the package that affects the game. To do that, you will need [TMM](https://github.com/VenoMKO/TMM). In the TMM window, press **Add** and select all of the packages you've just extracted. Start the game to make sure the imported texture is visible.
 
-* If it's visible: keep turning of GPKs in the TMM and restart the game until you find the package that affects your in-game object.
+* If it's visible: keep turning off GPKs in the TMM and restart the game until you find the package that affects your in-game object.
 
 * If it's not visible: TBD
 
