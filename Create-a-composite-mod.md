@@ -22,7 +22,7 @@ In the window's menu click **Edit** -> **Extract composite packages...***. In th
 To import the texture, press the **Import...** button and select a custom image file you want to import.
 
 ### 5. Save all modded packages
-Press **Extract** and select a folder outside of the Tera folder. This will extract all found packages and import the texture from the previous step. Also, keep in mind that all extracted packages are **locked to your region**. You will make them region-free later.
+Press **Extract** and select a folder outside of the Tera folder. This will extract all found packages and import the texture from the previous step.
 
 ### 6. Isolate a package with the real resource
 Now you need to find the package that affects the game. To do that, you will need [TMM](https://github.com/VenoMKO/TMM). In the TMM window, press **Add** and select all of the packages you've just extracted. Start the game to make sure the imported texture is visible.
@@ -31,19 +31,14 @@ Now you need to find the package that affects the game. To do that, you will nee
 
 * If it's not visible: TBD
 
+* If the game crashes: try to restore the *.dat file and turn on GPKs one by one.
+
 After you've found the correct package, you can delete other packages and remove all added entries from the TMM.
 
 ### 7. Find the rest of the textures
 If you need to change multiple textures, like diffuse, normal, and specular, you may want to check if the package you've found contains them. If it does, try to modify these resources and Add modded GPK to the TMM again. If not, then repeat steps 2-7 until you change all of the textures you want.
 
-### 8. Remove region lock
-Due to texture cache and different composite namings, you cant simply share GPKs between other regions. To disable region lock, you need to open each of the packages you've found and press **File** -> **Save as** and save the packages with the **Disable texture caching** checkbox turned ON. Naming differences are handled by the TMM automatically.
-
-Warning! Not all mods can be region-free. Different regions may load completely different packages. The only way to check this is to install the mod.
-
-![Scrrenshot3](https://64.media.tumblr.com/b5f924f9ab548416997b95b11e7b9852/bb1f424a5d09a2b4-d9/s2048x3072/18c5a1187361ec9e39c8ff3764e63764450f90ce.jpg)
-
-### 9. Create the mod. Combine GPKs to one file
-Press **File** -> **Create a mod** and select all the composite packages after step [#8](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#8-remove-region-lock). In the appeared window, enter the mod name and author name and press **Create**. Warning! Peek a proper file name. You won't be able to change it later! In order to rename the GPK you will need to repeat step #9!
+### 8. Create the mod. Combine GPKs to one file
+Press **File** -> **Create a mod** and select all the composite packages after step [#8](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#8-remove-region-lock). In the appeared window, enter the mod name and author name and press **Create**. Warning! Peek a proper file name. You won't be able to change it later! In order to rename the GPK, you will need to repeat step #8!
 
 **The resulting GPK file is the Mod. You can add it to the TMM or share it.**
