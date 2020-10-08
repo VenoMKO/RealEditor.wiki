@@ -14,7 +14,7 @@ Open a GPK that contains your resource/texture. Right-click the object you want 
 ![Screenshot1](https://64.media.tumblr.com/ff7d02e40b17526626dece718a1a8bf4/900ae2add1e2f394-0f/s2048x3072/0b84a0f2adb4b3afca583f11b719fa038e5345ee.jpg)
 
 ### 3. Find all composite packages containing this object
-In the window's menu click **Edit** -> **Extract composite packages...***. In the opened window, click **Browse** and select the text file you created in step [#1](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#1-create-a-dump-of-composite-packages). Then paste your object name in the **Object name** field and press Search. After a short time, you should see **Found X items(s)** in the window's bottom left corner. If RE couldn't find any objects, make sure the name is correct, and keep in mind that the search is case-sensitive. Don't worry if there are too many packages. You will be able to get rid of unused packages later.
+In the window's menu click **Edit** -> **Extract composite packages...***. In the opened window, click **Browse** and select the text file you created in step [#1](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#1-create-a-dump-of-composite-packages). Then paste your object name in the **Object name** field and press **Search**. After a short time, you should see **Found X items(s)** in the window's bottom left corner. If RE couldn't find any objects, make sure the name is correct, and keep in mind that the search is case-sensitive. Don't worry if there are too many packages. You will be able to get rid of unused packages later.
 
 ![Screenshot2](https://64.media.tumblr.com/60d07afeec47e86d1ec71ff8ab5dd06a/900ae2add1e2f394-5f/s2048x3072/cf4971de46d310e57607e7c370e6d077eb43d4f3.jpg)
 
