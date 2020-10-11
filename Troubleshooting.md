@@ -9,7 +9,7 @@
 
 ***
 
-**Issues with TGA/PNG export or import**
+**Issues/Crashes with TGA/PNG export or import**
 * Try using DDS instead. Keep in mind that to import a DDS it must have BC1/DXT1 or BC3/DXT5 pixel format. Use BC1 for opaque textures and BC3 for transparent.
 
 ***
