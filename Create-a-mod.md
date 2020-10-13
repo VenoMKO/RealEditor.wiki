@@ -14,7 +14,7 @@ After you've found a package with a texture you want to change, you need to chec
 * * You can mod this package as you would do with a 32-bit client or go to the next step.
 
 ### 3. Export the original texture and change it
-Skip this step if you already have a modded image. If not, then select your Texture2D object in the left panel. Press **Export** and save the texture as an image file. TGA file format is preferable. If you use PNG and the image has transparency, make sure your editor will save it as a non-premultiplied(unmasked) PNG.
+Skip this step if you already have a modded image. If not, then select your Texture2D object in the left panel. Press **Export** and save the texture as an image file. TGA file format is preferable. If you use PNG and the image has transparency, make sure your editor will save it as a non-premultiplied(unmasked) PNG. If you don't have TGA and PNG options your CPU does not support AVX2 instructions. Use DDS format instead.
 
 ### 4. Import edited texture to the package
 Press the **Import** button and select your image. In the import options window, click **Import**.
