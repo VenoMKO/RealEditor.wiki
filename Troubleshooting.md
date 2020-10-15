@@ -1,3 +1,9 @@
+**Real Editor won't start**
+* Turn off your antivirus
+* Check if your processor supports AVX2 instructions. You can google it or use CPU-Z.
+
+***
+
 **Changed textures won't show up in the game**
 * Try to restore the original *.dat file in the TMM, and turn on the mod again. If you still can't see changes, most likely you've edited the wrong texture. Tera can have multiple copies(up to 150) of the same texture. Use the bulk import feature the [Create a composite mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod) guide to edit them all at once. Then install all moded packages to the TMM and check if it works.
 
