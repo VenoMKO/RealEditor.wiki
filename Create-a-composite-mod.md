@@ -14,7 +14,7 @@ Open a GPK that contains your resource/texture. Right-click the object you want 
 ![Screenshot1](https://64.media.tumblr.com/fa095918a12c78d9b1e4aa30df9b8a6e/834ec7f5cea55a33-be/s2048x3072/3560404c323dbf5735ea05fe0d8f59fa3588ca46.jpg)
 
 ### 3. Find all composite packages containing this object
-In the opened window, click **Browse** and select the text file you created in step [#1](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#1-create-a-dump-of-composite-packages). Then paste your object name in the **Object name** field and press **Search**. You should see **Found X items(s)** in the window's bottom-left corner after a short time. If RE couldn't find any objects, make sure the name is correct, and keep in mind that the search is case-sensitive. Don't worry if there are too many packages. You will be able to get rid of unused packages later.
+In the opened window, click **Browse** and select the text file you created in the step [1. Create a dump of composite packages](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#1-create-a-dump-of-composite-packages). Then paste your object name in the **Object name** field and press **Search**. You should see **Found X items(s)** in the window's bottom-left corner after a short time. If RE couldn't find any objects, make sure the name is correct, and keep in mind that the search is case-sensitive. Don't worry if there are too many packages. You will be able to get rid of unused packages later.
 
 ![Screenshot2](https://64.media.tumblr.com/a4287a6a59dd7df3bb1248e7551c5661/df0a156f5ebd8606-7c/s1280x1920/cc0d16c0cc03757d485af5a83e93595a92da940e.jpg)
 
@@ -22,7 +22,9 @@ In the opened window, click **Browse** and select the text file you created in s
 To import the texture, press the **Import...** button and select a custom image file you want to import. This step is optional. If you only want to extract all packages, you can skip this.
 
 ### 5. Select pacakges to extract
-You may want to exclude some of the packages. To do that, uncheck packages you don't want to extract/modify. For example, I want to change female voices in the screenshot below. I unchecked all packages containing "Male" in the object path. Also, you can inspect the search results by right-clicking a package/object and pressing **Show the object...**.
+You may want to exclude some of the packages. To do that, uncheck packages you don't want to extract/modify. For example, I want to change female voices in the screenshot below. I unchecked all packages containing "Male" in the object path.
+
+You can also inspect the search results by right-clicking a package/object and pressing **Show the object...**(If the ObjectDump.txt file from step #1 was made by RE v.1.31 or earlier this may not select a proper object after opening the package).
 
 ![Screenshot3](https://64.media.tumblr.com/4076af541a49b8ae6f06e2e618805d76/df0a156f5ebd8606-a4/s1280x1920/8859342c43e12f06f4fa2e9b6160ed04d931e01b.jpg)
 
@@ -52,9 +54,9 @@ Now you need to find the package that affects the game. To do that, you will nee
 After you've found the correct package, you can delete other packages and remove all added entries from the TMM.
 
 ### 8. Find the rest of the textures
-If you need to change multiple textures, like diffuse, normal, and specular, you may want to check if the package you've found contains them. If it does, try to modify these resources and Add modded GPK to the TMM again. If not, then repeat steps 2-8 until you change all of the textures you want.
+If you need to change multiple textures, like diffuse, normal, and specular, you may want to check if the package you've found contains them. If it does, try to modify these resources and Add modded GPK to the TMM again. If not, then repeat steps 2 - 8 until you change all of the textures you want.
 
 ### 9. Create the mod. Combine GPKs to one file
-Press **File** -> **Create a mod** and select all the composite packages after step [#8](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#8-remove-region-lock). In the appeared window, enter the mod name and author name and press **Create**. Warning! Peek a proper file name. You won't be able to change it later! To rename the GPK, you will need to repeat this step!
+Press **File** -> **Create a mod** and select all the composite packages after the step [8. Find the rest of the textures](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#8-remove-region-lock). In the appeared window, enter the mod name and author name and press **Create**. Warning! Pick a proper file name. To rename the GPK file, you would need to repeat this step!
 
 **The resulting GPK file is the Mod. You can add it to the TMM or share it.**
