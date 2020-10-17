@@ -14,7 +14,7 @@ Open a GPK that contains your resource/texture. Right-click the object you want 
 ![Screenshot1](https://64.media.tumblr.com/fa095918a12c78d9b1e4aa30df9b8a6e/834ec7f5cea55a33-be/s2048x3072/3560404c323dbf5735ea05fe0d8f59fa3588ca46.jpg)
 
 ### 3. Find all composite packages containing this object
-In the window's menu click **Edit** -> **Extract composite packages...***. In the opened window, click **Browse** and select the text file you created in step [#1](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#1-create-a-dump-of-composite-packages). Then paste your object name in the **Object name** field and press **Search**. You should see **Found X items(s)** in the window's bottom-left corner after a short time. If RE couldn't find any objects, make sure the name is correct, and keep in mind that the search is case-sensitive. Don't worry if there are too many packages. You will be able to get rid of unused packages later.
+In the opened window, click **Browse** and select the text file you created in step [#1](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#1-create-a-dump-of-composite-packages). Then paste your object name in the **Object name** field and press **Search**. You should see **Found X items(s)** in the window's bottom-left corner after a short time. If RE couldn't find any objects, make sure the name is correct, and keep in mind that the search is case-sensitive. Don't worry if there are too many packages. You will be able to get rid of unused packages later.
 
 ![Screenshot2](https://64.media.tumblr.com/a4287a6a59dd7df3bb1248e7551c5661/df0a156f5ebd8606-7c/s1280x1920/cc0d16c0cc03757d485af5a83e93595a92da940e.jpg)
 
@@ -22,7 +22,7 @@ In the window's menu click **Edit** -> **Extract composite packages...***. In th
 To import the texture, press the **Import...** button and select a custom image file you want to import. This step is optional. If you only want to extract all packages, you can skip this.
 
 ### 5. Select pacakges to extract
-You may want to exclude some of the packages. To do that, uncheck packages you don't want to extract/modify. For example, I want to change female voices in the screenshot below. I unchecked all packages containing "Male" in the object path.
+You may want to exclude some of the packages. To do that, uncheck packages you don't want to extract/modify. For example, I want to change female voices in the screenshot below. I unchecked all packages containing "Male" in the object path. Also, you can inspect the search results by right-clicking a package/object and pressing **Show the object...**.
 
 ![Screenshot3](https://64.media.tumblr.com/4076af541a49b8ae6f06e2e618805d76/df0a156f5ebd8606-a4/s1280x1920/8859342c43e12f06f4fa2e9b6160ed04d931e01b.jpg)
 
@@ -34,7 +34,7 @@ Press **Extract** and select a folder outside of the Tera folder. This will extr
 > If RE fails to extract some of the packages:
 > * Close this window. Press **Window** -> **Settings** and click on **Update Cache** and **Update Mapping**
 
-or
+> or
 
 > * Restart RE
 
