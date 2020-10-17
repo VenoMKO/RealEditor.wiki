@@ -6,6 +6,7 @@
 * [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 * [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
+* [Export/Import sound and music](https://github.com/VenoMKO/RealEditor/wiki/Export-and-Import-music-and-sounds)
 * [Hex modding](https://github.com/VenoMKO/RealEditor/wiki/Hex-modding)
 * [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Troubleshooting)
 * [Smartscreen and Antiviruses](https://github.com/VenoMKO/RealEditor/wiki/Smartscreen-and-Antiviruses)
