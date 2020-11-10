@@ -22,7 +22,7 @@ Here is a list of improvements Tera got from updating to a newer UDK version:
 * DOF, SSAO, Translucency, and Motion blur improvements
 * Shader Model 5 support _(Not utilized by BHS yet)_
 * Async file loader
-* SpeedTree 5 _(32-bit Tera was using SpeedTree 4 RT released in 2005 or something)_
+* SpeedTree 5 _(BHS keeps using SpeedTree 4)_
 * Foilage improvements
 * Texture cache
 * Per package texture pre-allocations
