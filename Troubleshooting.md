@@ -27,9 +27,10 @@
 ***
 
 
-**RE fails to start with an error: Failed to open Core.u**
-* Make sure that file exists. It's stored in the `S1Game/CookedPC` folder.
+**RE fails to start with an error: Failed to open Core.u(or any other package with *.U file type)**
+* Make sure the file exists. It should be in your `S1Game/CookedPC` folder.
 * If the file exists, try to run RE with an administrator priveledges.
+* If you still can start the app, contact me.
 
 ***
 
