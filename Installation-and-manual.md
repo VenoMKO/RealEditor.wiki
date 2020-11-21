@@ -41,4 +41,5 @@ On the right side of the window, there is a properties list. It contains various
 * Texture2D: a texture/image object
 
 **Export/Import**
+
 Check the [Wiki](https://github.com/VenoMKO/RealEditor/wiki) for more guides
