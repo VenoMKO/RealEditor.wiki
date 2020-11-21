@@ -40,8 +40,5 @@ On the right side of the window, there is a properties list. It contains various
 * SkeletalMesh: a 3D mesh capable of animation(e.g., NPCs, costumes)
 * Texture2D: a texture/image object
 
-**Export**
-The export feature is available for any object that has data size. The filetype depends on a class of the object you've selected. For example, you can export Texture2D as a PNG or TGA file, SkeletalMesh as an FBX file. Other classes can be exported only as raw data. In the future, I am planning to add static meshes, sounds, maps/levels.
-
-**Importing**
-Importing is limited to Texture2D only. Other classes will come later.
+**Export/Import**
+Check the [Wiki](https://github.com/VenoMKO/RealEditor/wiki) for more guides
