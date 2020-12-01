@@ -1,62 +1,59 @@
 > This guide will help you to mod a resource in a composite package.
-> WARNING! Not all resources work the same way they did in the 32-bit client. For example, now each costume has its own copy of a BaseBody texture, making it impossible to change BaseBody for all costumes at once.
+> WARNING! Not all resources work the same way they did in the 32-bit client. For example, each costume has its own copy of a BaseBody texture, making it impossible to change BaseBody for all costumes at once.
 
 > Before you begin, if you have composite mods installed, you may want to close RE and turn the mods off in the TMM.
 
-### 1. Create a dump of composite packages
-You don't need to repeat this step for every mod, but you may want to do this after Tera updates.
+> **You can watch a video with all the following steps on YouTube: [link](https://youtu.be/VWC2iVU--pc)**
 
-Before any modding, you need to create a list of all objects stored in composite packages. To do that, open any GPK file, and click **Edit** -> **Dump all composite objects**. This will create a huge text file, about 1.6Gb, that can be used to find all copies of an object/texture.
+### 1. Create a dump of composite packages(ObjectDump.txt)
+You don't need to repeat this step for every mod, but you may need to do this after Tera updates.
 
-### 2. Get your object's name
-Open a GPK that contains your resource/texture. Right-click the object you want to mod(e.g., `PC_Event_09_Popori_F_diff_beige`), and press **Search object duplicates...**.
+Before any modding, you need to create a list of all objects stored in composite packages. To do that, open any GPK file, and click **Edit** -> **Dump all composite objects**. This will create a huge text file, about 1.6Gb, that can be used to find all copies of an object/texture. Make sure you disable all TMM mods before you start.
 
-![Screenshot1](https://64.media.tumblr.com/fa095918a12c78d9b1e4aa30df9b8a6e/834ec7f5cea55a33-be/s2048x3072/3560404c323dbf5735ea05fe0d8f59fa3588ca46.jpg)
+![Screenshot 1](https://64.media.tumblr.com/e2c9887cf6bdc4bbcb18cd4652b832ca/b6b7e76240fd6d74-6d/s2048x3072/7e4698c3a69fb216214b9a1aaaed774dae81f412.jpg)
 
-### 3. Find all composite packages containing this object
-In the opened window, click **Browse** and select the text file you created in the step [1. Create a dump of composite packages](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#1-create-a-dump-of-composite-packages). Then paste your object name in the **Object name** field and press **Search**. You should see **Found X items(s)** in the window's bottom-left corner after a short time. If RE couldn't find any objects, make sure the name is correct, and keep in mind that the search is case-sensitive. Don't worry if there are too many packages. You will be able to get rid of unused packages later.
+### 2. Create a bulk import action
+Open a GPK that contains your resource/texture. Right-click the object you want to edit(e.g., `PC_Event_29_F_A_diff`), and press **Bulk import...**. If you are doing this for the first time, you will see an open dialog asking for the `ObjectDump.txt`. Select the file from the first step of this guide.
 
-![Screenshot2](https://64.media.tumblr.com/a4287a6a59dd7df3bb1248e7551c5661/df0a156f5ebd8606-7c/s1280x1920/cc0d16c0cc03757d485af5a83e93595a92da940e.jpg)
+![Screenshot 2](https://64.media.tumblr.com/ab1824079f6063687e76afc5c04059c3/b6b7e76240fd6d74-8a/s2048x3072/1725fc9f9b2bdbb02566d05adf754135a47b4861.jpg)
 
-### 4. Bulk import
-To import the texture, press the **Import...** button and select a custom image file you want to import. This step is optional. If you only want to extract all packages, you can skip this.
+### 3. Configure the import action
+Select the **Import** tab under the search results and press the **Browse** button. Select a file you want to import(texture, sound, binary data) and press **Add**.
 
-### 5. Select pacakges to extract
-You may want to exclude some of the packages. To do that, uncheck packages you don't want to extract/modify. For example, I want to change female voices in the screenshot below. I unchecked all packages containing "Male" in the object path.
+![Screenshot 3](https://64.media.tumblr.com/a7e5f114e0216edb7985043279289243/b6b7e76240fd6d74-dc/s2048x3072/aebbd6fce48c4e83fa21990392b8dd9d5ba1e69a.jpg)
 
-You can also inspect the search results by right-clicking a package/object and pressing **Show the object...**(If the ObjectDump.txt file from step #1 was made by RE v.1.31 or earlier this may not select a proper object after opening the package).
+### 4. Adding more import actions (optional)
+If you need to import more textures(e.g., `PC_Event_29_F_B_diff`), return to the package window and repeat steps 2 and 3 with the object you need, but don't close the **Bulk Import** window.
 
-![Screenshot3](https://64.media.tumblr.com/4076af541a49b8ae6f06e2e618805d76/df0a156f5ebd8606-a4/s1280x1920/8859342c43e12f06f4fa2e9b6160ed04d931e01b.jpg)
+![Screenshot 4](https://64.media.tumblr.com/cae062c172d11dfac5c26641beb5a174/b6b7e76240fd6d74-f8/s2048x3072/5685ea08cef093689da4f14ec6f3f0f47312d891.jpg)
 
-### 6. Save all modded packages
-Press **Extract** and select a folder outside of the Tera folder. This will extract all selected packages and import the texture from the previous step.
+### 5. Importing
+If you have a lot of search results, you may want to enable the **Generate TFC** checkbox. This feature collects texture duplicates to a single TFC file to reduce mod file size. TMM v1.10 or greater is required to install mods with embedded TFC.
 
-![Screenshot5](https://64.media.tumblr.com/4f35209613cd5b0aa2b38c8f3d637641/df0a156f5ebd8606-49/s1280x1920/40e860e0936325b70843d23bbb5de3931b0adf0a.jpg)
+Press the **Continue** button and select a folder to save modded GPKs to.
 
-> If RE fails to extract some of the packages:
-> * Close this window. Press **Window** -> **Settings** and click on **Update Cache** and **Update Mapping**
+### 6. Create a mod. Combine all the stuff into a single GPK
 
-> or
+![Screenshot 5](https://64.media.tumblr.com/ea61ba88a1c6ebd7303249505dd79d0d/b6b7e76240fd6d74-00/s2048x3072/47e5ad181fc4b6adc28761cab4ed8137a67e4adc.jpg)
 
-> * Restart RE
+Close the **Bulk Import** window and click **File** -> **Create a mod...**. In the dialog, select all your GPKs and TFCs from the previous step. Enter a human-readable name, author, and click **Save to...**. In the save dialog, enter the mod name.
 
-### 7. Isolate a package with the real resource
-> You can skip this step if you have only one GPK file in the previous step.
+**Important!** The filename must consist of only Latin letters and numbers(e.g., `MyMod.gpk` or `MyMod2021.gpk`). No spaces, punctuation, or special symbols allowed!
 
-Now you need to find the package that affects the game. To do that, you will need [TMM](https://github.com/VenoMKO/TMM). In the TMM window, press **Add** and select all of the packages you've just extracted. Start the game to make sure the imported texture is visible.
+**The resulting GPK file is the Mod. You can add it to the TMM or share.** Feel free to delete all other GPKs and TFCs. 
 
-* If it's visible: keep turning off GPKs in the TMM and restart the game until you find the package that affects your in-game object.
+***
 
-* If it's not visible: TBD
+### Troubleshooting
 
-* If the game crashes: try to restore the *.dat file and turn on GPKs one by one.
+* **Error message on step number five**
+* * Open the Errors.txt file in the output directory. It should contain more details.
+* **Error: ffe86d35_38e4959c_eda5 - Failed to load\get the package!**
+* * Open TMM and press **Restore original .dat**.
+* * In any RE package window click **Window** -> **Settings**. Press **Rebuild Cache** and **Update Mappers**.
+* * Now try again.
+* **Empty search result**
+* * Maybe your `ObjectDump.txt` is outdated, and you are trying to find an object from a new Tera update. Recreate the object dump and try again.
+* * The object is not in the composite storage. Create an old-style mod.
 
-After you've found the correct package, you can delete other packages and remove all added entries from the TMM.
-
-### 8. Find the rest of the textures
-If you need to change multiple textures, like diffuse, normal, and specular, you may want to check if the package you've found contains them. If it does, try to modify these resources and Add modded GPK to the TMM again. If not, then repeat steps 2 - 8 until you change all of the textures you want.
-
-### 9. Create the mod. Combine GPKs to one file
-Press **File** -> **Create a mod** and select all the composite packages after the step [8. Find the rest of the textures](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod#8-remove-region-lock). In the appeared window, enter the mod name and author name and press **Create**. Warning! Pick a proper file name. To rename the GPK file, you would need to repeat this step!
-
-**The resulting GPK file is the Mod. You can add it to the TMM or share it.**
+More issues: [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Troubleshooting)
