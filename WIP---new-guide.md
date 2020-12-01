@@ -23,7 +23,7 @@ Select the **Import** tab under the search results and press the **Browse** butt
 ![Screenshot 3](https://64.media.tumblr.com/a7e5f114e0216edb7985043279289243/b6b7e76240fd6d74-dc/s2048x3072/aebbd6fce48c4e83fa21990392b8dd9d5ba1e69a.jpg)
 
 ### 4. Adding more import actions (optional)
-If you need to import more textures(e.g., `PC_Event_29_F_B_diff`), return to the package window and repeat steps 2 and 3 with the object you need.
+If you need to import more textures(e.g., `PC_Event_29_F_B_diff`), return to the package window and repeat steps 2 and 3 with the object you need, but don't close the **Bulk Import** window.
 
 ![Screenshot 4](https://64.media.tumblr.com/cae062c172d11dfac5c26641beb5a174/b6b7e76240fd6d74-f8/s2048x3072/5685ea08cef093689da4f14ec6f3f0f47312d891.jpg)
 
@@ -38,6 +38,22 @@ Press the **Continue** button and select a folder to save modded GPKs to.
 
 Close the **Bulk Import** window and click **File** -> **Create a mod...**. In the dialog, select all your GPKs and TFCs from the previous step. Enter a human-readable name, author, and click **Save to...**. In the save dialog, enter the mod name.
 
-**Important!** The filename must consist of only Latin letters and numbers(optional). No spaces, punctuation, or special symbols allowed!
+**Important!** The filename must consist of only Latin letters and numbers(e.g, `MyMod.gpk` or `MyMod2021.gpk`). No spaces, punctuation, or special symbols allowed!
 
 **The resulting GPK file is the Mod. You can add it to the TMM or share.** Feel free to delete all other GPKs and TFCs. 
+
+***
+
+### Troubleshooting
+
+* **Error message on step number five**
+* * Open the Errors.txt file in the output directory. It should contain more details.
+* **Error: ffe86d35_38e4959c_eda5 - Failed to load\get the package!**
+* * Open TMM and press **Restore original .dat**.
+* * In any RE package window click **Window** -> **Settings**. Press **Rebuild Cache** and **Update Mappers**.
+* * Now try again.
+* **Empty search result**
+* * Maybe your `ObjectDump.txt` is outdated and you are trying to find an object from a new Tera update. Recreate the object dump and try again.
+* * The object is not in the composite storage. Create an old-style mod.
+
+More issues: [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Troubleshooting)
