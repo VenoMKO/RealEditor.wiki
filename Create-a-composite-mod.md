@@ -23,7 +23,7 @@ Select the **Import** tab under the search results and press the **Browse** butt
 ![Screenshot 3](https://64.media.tumblr.com/a7e5f114e0216edb7985043279289243/b6b7e76240fd6d74-dc/s2048x3072/aebbd6fce48c4e83fa21990392b8dd9d5ba1e69a.jpg)
 
 ### 4. Adding more import actions (optional)
-If you need to import more textures(e.g., `PC_Event_29_F_B_diff`), return to the package window and repeat steps 2 and 3 with the object you need, but don't close the **Bulk Import** window.
+If you need to import more textures(e.g., `PC_Event_29_F_B_diff`, `PC_Event_29_F_norm`), return to the package window and repeat steps 2 and 3 with the object you need, but don't close the **Bulk Import** window.
 
 ![Screenshot 4](https://64.media.tumblr.com/cae062c172d11dfac5c26641beb5a174/b6b7e76240fd6d74-f8/s2048x3072/5685ea08cef093689da4f14ec6f3f0f47312d891.jpg)
 
