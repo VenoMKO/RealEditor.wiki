@@ -5,6 +5,7 @@
 * [64-bit modding. How does it work?](https://github.com/VenoMKO/RealEditor/wiki/64-bit-modding.-How-does-it-work%3F)
 * [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
+* [Export a GPK/GMP](https://github.com/VenoMKO/RealEditor/wiki/Export-a-GPK-or-GMP)
 * [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
 * [Export/Import sounds and music](https://github.com/VenoMKO/RealEditor/wiki/Export-and-Import-music-and-sounds)
 * [Export SpeedTrees](https://github.com/VenoMKO/RealEditor/wiki/Export-trees-foliage(SpeedTree)-3D-models)
