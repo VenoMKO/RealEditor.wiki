@@ -37,6 +37,8 @@ Select your landscape and switch to the **Landscape** mode. Select the **Sculpt*
 
 ![Screenshot](https://64.media.tumblr.com/055c958fefb38ecc7dfebf5e32de05a4/474d66ae4e17365d-10/s1280x1920/13c91058f81ffcaabe5a8f3687e3a465b46fb2cb.jpg)
 
+> Repeat these steps for all terrains you have and continue to the next step.
+
 ## Texturing the landscape
 ### Creating a master material
 Open the setup txt file(`_TerrainName_Setup.txt`). Scroll down to the end of the file and check the last layer. It should say `Layer_N` where N stands for the number of layers. Let's say we have 5 layers. Go back to UE4 and create a simple layer blended material with 5 layers.
