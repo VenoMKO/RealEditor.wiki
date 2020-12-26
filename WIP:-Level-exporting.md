@@ -33,21 +33,22 @@ Open the setup txt file(`_TerrainName_Setup.txt`). Scroll down to the end of the
 
 > I prefer to have multiple template materials with custom layers count, e.g., `TerrainTamplate_6L`, `TerrainTamplate_7L`, etc. All templates share the same layer naming scheme: `Layer_N`. This makes texturing much simpler.
 
-Here is an example of a 6-layered material:
+Here is an example of a 4-layered material:
 
-[Screenshot here]
+![Screenshot](https://64.media.tumblr.com/a2ef6d73ffd39cf64076cb1b48302b7d/4797c353ea0f7f5d-89/s2048x3072/4a8899efe2123415d2199d4b639f3f62a2290009.jpg)
 
 Your material needs a scaler parameter that will multiply landscape coordinates with and a custom mapping scale for each later. Create these parameters for each layer. The result of multiplication must be divided by 4 (scaling difference between Tera Online and UE4). Here is an example:
 
-[Screenshot here]
+![Screenshot](https://64.media.tumblr.com/8b65c3f4213fcec451ba6b349f6c4cbc/4797c353ea0f7f5d-69/s1280x1920/66b16e7d0869bf0480bcfb2374a62fb0e126f4d3.jpg)
 
 ### Creating material instance
 Now create an instance of your master material.
 
-> Don't forget to create a copy of the material with a visibility mask if you have one.
+> Don't forget to create a copy of the master material with a visibility mask if you have one.
 
-### Filling layers
 Create an instance of your material and open the setup text file. Copy **Mapping Scale** values from the file to your **Mapping Scale** parameters for each layer. Now go back to the file and find the material for each layer (e.g., `Material: VK_Terrain\MI\VK_Grass_AUT_07_MI`). Find this file in the Materials folder(e.g., `MyExportFolder\VK_Terrain\MI\VK_Grass_AUT_07_MI.txt`).
+
+![Screenshot](https://64.media.tumblr.com/fd36449653843fa8ef0fdd717466675b/49f1af94feb89827-64/s2048x3072/a1e6e1b43892a4d83c8f735db03c4b84b0dc6f4f.jpg)
 
 > Hint: if you are using Sublime Text, add the Materials folder to Sublime, press Ctrl + P, and enter the file's name to open it.
 
@@ -59,10 +60,10 @@ If you have a visibility map, duplicate your instance material and change its pa
 ### Importing layer weights
 Select your landscape and switch to the **Landscape** mode. Open **Paint** tab. You should see a list of your layers. Starting from the first layer, press the **+** button and select **Weight-Blended Layer(normal)**. Save `LayerInfo` files to a folder of your choice. Repeat this for every layer.
 
-[Screenshot here]
+![Screenshot](https://64.media.tumblr.com/ce0bf8580c7a952de478278627db994e/40dcf96a0de6a1dd-08/s1280x1920/e37ceb54cc2edab216e7758fbe54c016443cc32b.jpg)
 
 Right-click the first layer and press "Fill layer". Wait till UE4 completes the operation. Right-click the second layer and press **Import from file**. In the navigation dialog, go to the `MyExportFolder\Terrains\WeightMaps\VK_4258\Terrain_7\` and select the second layer image `2_VK_Rock_ALL_13.png`. Repeat this for every other layer(except the first one) and use their weight map texture.
 
-[Screenshot here]
-
 > To make the result more accurate, use Real Editor to open parent material for each layer material and modify your master material accordingly to the one in Real Editor.
+
+![Screenshot](https://64.media.tumblr.com/8a473eb46c90576e4213eeef80a7e097/bcc50be2dea618cd-c0/s2048x3072/e9ae3061fd253cf8554c95be7dc0c58ff0687659.jpg)
