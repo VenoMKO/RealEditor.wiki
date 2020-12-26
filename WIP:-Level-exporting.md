@@ -1,18 +1,14 @@
 # Guide is not finished. The functionality is not released yet. Go away!
 
-## Exporting a level
-
 TBD
 
+## Information needed to import a terrain
+Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
+1. `MyExportFolder\Terrains\VK_4258\Terrain_7\HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` in the package `VK_4258`.
+2. `MyExportFolder\Terrains\VK_4258\Terrain_7\VisibilityMap.png` - visibility map for this terrain. This map contains landscape transparency.
+3. `MyExportFolder\Terrains\VK_4258\Terrain_7\Setup.txt` - an info file made by Real Editor. It contains the location and scale of the terrain and a layer setup necessary for texturing.
+
 ## Reconstructing terrain geometry
-> Some maps have no terrain. In this case, you can skip this part. Also, some terrains don't have holes, thus have no visibility map.
-
-### Information needed to import a terrain
-In the `Terrains` folder, you should see a list of heightmaps, visibility maps(optional), and text info files:
-1. `VK_4258_Terrain_7_HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` in the package `VK_4258`.
-2. `VK_4258_Terrain_7_VisibilityMap.png` - visibility map for this terrain. This map contains landscape transparency.
-3. `VK_4258_Terrain_7_Setup.txt` - an info file made by Real Editor. It contains the location and scale of the terrain and a layer setup necessary for texturing.
-
 ### Importing heightmaps
 
 Select the **Landscape** mode in the UE4 by pressing the **Modes** button in the toolbar and clicking **Landscape**. Select the **Manage** tab and press **New**. In the appeared panel, click on **Import from file**. Press a button with three dots and select a height map of the terrain you want to import.
@@ -27,7 +23,7 @@ Switch back to the **Selection** mode and select the new landscape actor. Rename
 > Repeat these steps for all terrains you have and continue to the next step.
 
 ### Importing visibility map
-> This step is optional. If you don't have the visibility map skip to the [texturing part](https://github.com/VenoMKO/RealEditor/wiki/WIP:-Level-exporting#texturing-the-landscape)
+> This step is optional. If you don't have a visibility map, skip to the [texturing part](https://github.com/VenoMKO/RealEditor/wiki/WIP:-Level-exporting#texturing-the-landscape)
 
 Create a simple hole material with the "Landscape Visibility Mask" expression connected to the **Opacity Mask** input. Assign this material to the landscape's **Hole Material** socket.
 
