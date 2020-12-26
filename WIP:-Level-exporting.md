@@ -4,7 +4,7 @@
 
 TBD
 
-## Reconstructing terrain aka landscape
+## Reconstructing terrain geometry
 > Some maps have no terrain. In this case, you can skip this part. Also, some terrains don't have holes, thus have no visibility map.
 
 ### Information needed to import a terrain
