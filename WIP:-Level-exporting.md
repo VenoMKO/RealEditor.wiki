@@ -24,8 +24,10 @@ Switch back to the **Selection** mode and select the new landscape actor. Rename
 
 ![Screenshot](https://64.media.tumblr.com/b5e9c203ef9488699fb6572e19bf048c/649567e9fb80a2f0-44/s1280x1920/d20a56e68020f3c7662bbc13befac447799bd475.jpg)
 
+> Repeat these steps for all terrains you have and continue to the next step.
+
 ### Importing visibility map
-> This step is optional if you don't have the visibility map.
+> This step is optional. If you don't have the visibility map skip to the [texturing part](https://github.com/VenoMKO/RealEditor/wiki/WIP%3A-Level-exporting/_edit#texturing-the-landscape)
 
 Create a simple hole material with the "Landscape Visibility Mask" expression connected to the **Opacity Mask** input. Assign this material to the landscape's **Hole Material** socket.
 
