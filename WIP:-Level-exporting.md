@@ -52,7 +52,7 @@ Your material needs a scaler parameter that will multiply landscape coordinates 
 > Don't forget to create a copy of the master material with a visibility mask if you have one.
 
 ### Creating material instance
-Create an instance of your material and open the setup text file. Copy **Mapping Scale** values from the file to your **Mapping Scale** parameters for each layer. Now go back to the file and find the material for each layer (e.g., `Material: VK_Terrain\MI\VK_Grass_AUT_07_MI`). Find this file in the Materials folder(e.g., `MyExportFolder\VK_Terrain\MI\VK_Grass_AUT_07_MI.txt`).
+Create an instance of your material and open the setup text file. Copy **Mapping Scale** values from the file to your **Mapping Scale** parameters for each layer. Now go back to the file and find the material for each layer (e.g., `Material: VK_Terrain\MI\VK_Grass_AUT_07_MI`). Find this file in the Materials folder(e.g., `MyExportFolder\Materials\VK_Terrain\MI\VK_Grass_AUT_07_MI.txt`).
 
 ![Screenshot](https://64.media.tumblr.com/fd36449653843fa8ef0fdd717466675b/49f1af94feb89827-64/s2048x3072/a1e6e1b43892a4d83c8f735db03c4b84b0dc6f4f.jpg)
 
