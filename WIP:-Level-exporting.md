@@ -4,7 +4,7 @@ TBD
 
 ## Information needed to import a terrain
 Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
-1. `MyExportFolder\Terrains\VK_4258\Terrain_7\HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` in the package `VK_4258`.
+1. `MyExportFolder\Terrains\VK_4258\Terrain_7\HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` from the package `VK_4258`.
 2. `MyExportFolder\Terrains\VK_4258\Terrain_7\VisibilityMap.png` - visibility map for this terrain. This map contains landscape transparency.
 3. `MyExportFolder\Terrains\VK_4258\Terrain_7\Setup.txt` - an info file made by Real Editor. It contains the location and scale of the terrain and a layer setup necessary for texturing.
 
