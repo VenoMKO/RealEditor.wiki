@@ -15,17 +15,25 @@ In the `Terrains` folder, you should see a list of heightmaps, visibility maps(o
 
 ### Importing heightmaps
 
-Select the **Landscape** mode in the UE4 by pressing the **Modes** button in the toolbar and clicking **Landscape**. Select the **Manage** tab and press **New**. In the appeared panel, click on **Import from file**. Press a button with three dots and select a height map of the terrain you want to import. Now open the setup txt file(`_TerrainName_Setup.txt`) and copy-paste scale values from the file to the panel in UE4(e.g., X:16, Y:16, Z:64) and press **Import**.
+Select the **Landscape** mode in the UE4 by pressing the **Modes** button in the toolbar and clicking **Landscape**. Select the **Manage** tab and press **New**. In the appeared panel, click on **Import from file**. Press a button with three dots and select a height map of the terrain you want to import.
 
+![Screenshot](https://64.media.tumblr.com/1268b70665024b5c2a45f48144127b4d/474d66ae4e17365d-b0/s1280x1920/caeb805de043371dfda2402c37d13f1d9e289f4e.jpg)
+
+Now open the setup txt file(`_TerrainName_Setup.txt`) and copy-paste scale values from the file to the panel in UE4(e.g., X:16, Y:16, Z:64) and press **Import**.
 Switch back to the **Selection** mode and select the new landscape actor. Rename it for convenience. Now copy-paste location values from the setup file to the landscape actor.
+
+![Screenshot](https://64.media.tumblr.com/b5e9c203ef9488699fb6572e19bf048c/649567e9fb80a2f0-44/s1280x1920/d20a56e68020f3c7662bbc13befac447799bd475.jpg)
 
 ### Importing visibility map
 > This step is optional if you don't have the visibility map.
 
 Create a simple hole material with the "Landscape Visibility Mask" expression connected to the **Opacity Mask** input. Assign this material to the landscape's **Hole Material** socket.
+
+![Screenshot](https://64.media.tumblr.com/fdbb1f843f285da67a788655da35e476/474d66ae4e17365d-38/s640x960/f0702f8f513a98dcb0a115bf90ecccaf92811523.jpg)
+
 Select your landscape and switch to the **Landscape** mode. Select the **Sculpt** tab and press **Visibility**. In the landscape panel, right-click the **Visibility** layer and press **Import from file**. Select the visibility map(`_TerrainName_VisibilityMap.png`). Now your geometry is ready.
 
-[Screenshot here]
+![Screenshot](https://64.media.tumblr.com/055c958fefb38ecc7dfebf5e32de05a4/474d66ae4e17365d-10/s1280x1920/13c91058f81ffcaabe5a8f3687e3a465b46fb2cb.jpg)
 
 ## Texturing the landscape
 ### Creating a master material
@@ -41,11 +49,9 @@ Your material needs a scaler parameter that will multiply landscape coordinates 
 
 ![Screenshot](https://64.media.tumblr.com/8b65c3f4213fcec451ba6b349f6c4cbc/4797c353ea0f7f5d-69/s1280x1920/66b16e7d0869bf0480bcfb2374a62fb0e126f4d3.jpg)
 
-### Creating material instance
-Now create an instance of your master material.
-
 > Don't forget to create a copy of the master material with a visibility mask if you have one.
 
+### Creating material instance
 Create an instance of your material and open the setup text file. Copy **Mapping Scale** values from the file to your **Mapping Scale** parameters for each layer. Now go back to the file and find the material for each layer (e.g., `Material: VK_Terrain\MI\VK_Grass_AUT_07_MI`). Find this file in the Materials folder(e.g., `MyExportFolder\VK_Terrain\MI\VK_Grass_AUT_07_MI.txt`).
 
 ![Screenshot](https://64.media.tumblr.com/fd36449653843fa8ef0fdd717466675b/49f1af94feb89827-64/s2048x3072/a1e6e1b43892a4d83c8f735db03c4b84b0dc6f4f.jpg)
