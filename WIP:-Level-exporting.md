@@ -66,9 +66,11 @@ If you have a visibility map, duplicate your instance material and change its pa
 ### Importing layer weights
 Select your landscape and switch to the **Landscape** mode. Open **Paint** tab. You should see a list of your layers. Starting from the first layer, press the **+** button and select **Weight-Blended Layer(normal)**. Save `LayerInfo` files to a folder of your choice. Repeat this for every layer.
 
+Right-click the first layer and press "Fill layer". Wait till UE4 completes the operation. 
+
 ![Screenshot](https://64.media.tumblr.com/ce0bf8580c7a952de478278627db994e/40dcf96a0de6a1dd-08/s1280x1920/e37ceb54cc2edab216e7758fbe54c016443cc32b.jpg)
 
-Right-click the first layer and press "Fill layer". Wait till UE4 completes the operation. Right-click the second layer and press **Import from file**. In the navigation dialog, go to the `MyExportFolder\Terrains\WeightMaps\VK_4258\Terrain_7\` and select the second layer image `2_VK_Rock_ALL_13.png`. Repeat this for every other layer(except the first one) and use their weight map texture.
+Right-click the second layer and press **Import from file**. In the navigation dialog, go to the `MyExportFolder\Terrains\WeightMaps\VK_4258\Terrain_7\` and select the second layer image `2_VK_Rock_ALL_13.png`. Repeat this for every other layer(except the first one) and use their weight map texture.
 
 > To make the result more accurate, use Real Editor to open parent material for each layer material and modify your master material accordingly to the one in Real Editor.
 
