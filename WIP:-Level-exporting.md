@@ -16,22 +16,25 @@ When you open a GMP, RE finds and selects the persistent level automatically. Yo
 
 ## Exporting
 
-Press **Export**. You'll see a window with different settings. 
+Press **Export**. You'll see a window with different settings. Select an empty destination folder and setup the desired options.
+> The destination folder **must** be empty. Alternatively, check the **Override files** option.
 
-Options breakdown:
+### Actors:
+
 Actors table contains a list of actor classes that RE can export. If you don't want to export some actors, uncheck their classes.
+
 | Class | Description |
 | --- | --- |
 | Static Meshes | Static 3D objects. |
 | Skeletal Meshes | 3D objects capable of vertex animations(RE can't export animations yet). |
 | Interp Actors | Static Meshes with Interpolated animations(you will need to recreate these animations). |
 | SpeedTrees | Trees and/or billboard leaves. |
-| Prefabs | Premade actors. UE4 does not have this class thus RE will build each prefab as an individual actor with multiple archetype components. |
+| Prefabs | Premade actors. UE4 does not have this class. Thus, RE will build each prefab as an individual actor with multiple components. |
 | Terrains | Actors representing soil/landscape. |
 | Lights | Various lights |
 | Emitters | RE can't export particle systems, but this option allows you to export emitter nodes with correct world transforms. |
 
-Options:
+### Options:
 
 * General
 * * Override files - allow RE to overwrite existing files in the destination folder.
