@@ -5,16 +5,54 @@
 2. Real Editor v.1.70 or higher - [GitHub](https://github.com/VenoMKO/RealEditor/releases)
 3. RE Helper plugin for Unreal Engine - [GitHub](https://github.com/VenoMKO/RE-Helper-Plugin)
 4. Spt2Fbx for SpeedTree conversion - [GitHub](https://github.com/VenoMKO/Spt2Fbx)
-> RE Helper was made for UE 4.26. If you want to use a different version of UE you'll need to recompile the plugin.
+> RE Helper was made for UE 4.26. If you want to use a different version of UE, you'll need to recompile the plugin.
 
 ## Find the level you want to export
 The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GMP names are not very obvious, so I made a list with the in-game names here: [Map names](https://github.com/VenoMKO/RealEditor/wiki/Map-names). Some old GMP names from the list do not exist in the 64-bit client but may be added in the future by BHS.
+
 > Tip: You can open any GPK or GMP by its name. In any GPK or GMP window press **File** -> **Open by name...** and type the package name.
 
+When you open a GMP, RE finds and selects the persistent level automatically. You can press **Preview** to check if the level is the one you are looking for. RE won't show you terrain, and there will be some missing textures or wrong colors, but this should be enough to recognize the level.
+
 ## Exporting
-When you open a GMP, RE will select its persistent level by default. You can press **Preview** to check if the level is what you are looking for. RE won't show you terrain and there will be some missing textures and wrong colors, but this should be enough to recognize the level.
 
+Press **Export**. You'll see a window with different settings. 
 
+Options breakdown:
+Actors table contains a list of actor classes that RE can export. If you don't want to export some actors, uncheck their classes.
+| Class | Description |
+| --- | --- |
+| Static Meshes | Static 3D objects. |
+| Skeletal Meshes | 3D objects capable of vertex animations(RE can't export animations yet). |
+| Interp Actors | Static Meshes with Interpolated animations(you will need to recreate these animations). |
+| SpeedTrees | Trees and/or billboard leaves. |
+| Prefabs | Premade actors. UE4 does not have this class thus RE will build each prefab as an individual actor with multiple archetype components. |
+| Terrains | Actors representing soil/landscape. |
+| Lights | Various lights |
+| Emitters | RE can't export particle systems, but this option allows you to export emitter nodes with correct world transforms. |
+
+Options:
+
+* General
+* * Override files - allow RE to overwrite existing files in the destination folder.
+* * Make all visible - remove Hidden flag from actors.
+* * Split T3D - group actors from streamed levels to individual files.
+* Materials
+* * Export materials - create material lists for RE plugin.
+* * Export textures - self-explanatory.
+* Lights
+* * Point lights scale - multiply Point Light's brightness by this value.
+* * Spot lights scale - multiply Spot Light's brightness by this value.
+* * Use inverse squared falloff - force UE4 to use physically based inverse squared distance falloff.
+* * Force dynamic shadows - enable dynamic shadows for actors that have this option off.
+* Terrains
+* * Resample Terrain - scale-up terrains heightmap to match weightmaps resolution.
+* * Split weightmaps - save weightmaps to individual files.
+* Models
+* * Export LODs - save static mesh LODs(you will need to configure LOD distances in UE4).
+* * Export MLODs - save MLOD actors.
+* * Export collisions - save convex collisions.
+* * Export lightmap UVs - self-explanatory.
 
 ## Information needed to import a terrain
 Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
