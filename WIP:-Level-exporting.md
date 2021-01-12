@@ -1,6 +1,20 @@
 # Guide is not finished. The functionality is not released yet. Go away!
 
-TBD
+## Requirements
+1. Unreal Engine 4.26 - [www.unrealengine.com](https://www.unrealengine.com/)
+2. Real Editor v.1.70 or higher - [GitHub](https://github.com/VenoMKO/RealEditor/releases)
+3. RE Helper plugin for Unreal Engine - [GitHub](https://github.com/VenoMKO/RE-Helper-Plugin)
+4. Spt2Fbx for SpeedTree conversion - [GitHub](https://github.com/VenoMKO/Spt2Fbx)
+> RE Helper was made for UE 4.26. If you want to use a different version of UE you'll need to recompile the plugin.
+
+## Find the level you want to export
+The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GMP names are not very obvious, so I made a list with the in-game names here: [Map names](https://github.com/VenoMKO/RealEditor/wiki/Map-names). Some old GMP names from the list do not exist in the 64-bit client but may be added in the future by BHS.
+> Tip: You can open any GPK or GMP by its name. In any GPK or GMP window press **File** -> **Open by name...** and type the package name.
+
+## Exporting
+When you open a GMP, RE will select its persistent level by default. You can press **Preview** to check if the level is what you are looking for. RE won't show you terrain and there will be some missing textures and wrong colors, but this should be enough to recognize the level.
+
+
 
 ## Information needed to import a terrain
 Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
