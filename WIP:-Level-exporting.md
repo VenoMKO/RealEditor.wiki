@@ -1,20 +1,20 @@
 # Guide is not finished. The functionality is not released yet. Go away!
 
-## Requirements
+# Requirements
 1. Unreal Engine 4.26 - [www.unrealengine.com](https://www.unrealengine.com/)
 2. Real Editor v.1.70 or higher - [GitHub](https://github.com/VenoMKO/RealEditor/releases)
 3. RE Helper plugin for Unreal Engine - [GitHub](https://github.com/VenoMKO/RE-Helper-Plugin)
 4. Spt2Fbx for SpeedTree conversion - [GitHub](https://github.com/VenoMKO/Spt2Fbx)
 > RE Helper was made for UE 4.26. If you want to use a different version of UE, you'll need to recompile the plugin.
 
-## Find the level you want to export
+# Find the level you want to export
 The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GMP names are not very obvious, so I made a list with the in-game names here: [Map names](https://github.com/VenoMKO/RealEditor/wiki/Map-names). Some old GMP names from the list do not exist in the 64-bit client but may be added in the future by BHS.
 
 > Tip: You can open any GPK or GMP by its name. In any GPK or GMP window press **File** -> **Open by name...** and type the package name.
 
 When you open a GMP, RE finds and selects the persistent level automatically. You can press **Preview** to check if the level is the one you are looking for. RE won't show you terrain, and there will be some missing textures or wrong colors, but this should be enough to recognize the level.
 
-## Exporting
+# Exporting
 
 Press **Export**. You'll see a window with different settings. Select an empty destination folder and set up the desired options.
 > The destination folder **must** be empty. Alternatively, check the **Override files** option.
@@ -59,20 +59,20 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 
 Press **Export** and wait for RE to complete. Any error will be saved to the `Errors.txt` file in the destination folder.
 
-## Add RE Helper to your UE4 project
+# Add RE Helper to your UE4 project
 
 Open your UE4 project dir and copy the `REHelper` folder to the `Plugins` folder. If you don't have the `Plugins` folder, create one.
 Now open your project in Unreal Editor, and you should see RE icon in the toolbar.
 If you have a different version of UE4, you might need to recompile the plugin.
 
-## Import textures
+# Import textures
 
 1. Open the `Contents` folder in UE Content Browser. 
 2. Open the `Textures` folder in your export folder in Explorer(e.g., `MyExportFolder\Textures`).
 3. Drag the `S1Game` folder from `Textures` to UE Content Browser and wait till Unreal Editor completes the import operation.
 4. Click on the RE Plugin icon and select **Fix textures...** menu. This will set the correct texture compression settings.
 
-## Import skeletal meshes
+# Import skeletal meshes
 > Skip this step if you don't have the `SkeletalMeshes` folder.
 
 1. Open the `Contents` folder in UE Content Browser. 
@@ -82,9 +82,9 @@ If you have a different version of UE4, you might need to recompile the plugin.
 * * Mesh > Normal Import Method - **Import Normals and Tangents**
 * * Material > Search Location - **Do Not Search**
 * * Material > Material Import Method - **Do Not Create Material**
-5. Press **Import**.
+5. Press **Import All**.
 
-## Import SpeedTrees
+# Import SpeedTrees
 > Skip this step if you don't have the `SpeedTrees` folder.
 
 Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it and it's impossible to convert it to a modern SpeedTree format. Instead, you need to build static meshes from SPTs. To do this you will need my Spt2Fbx tool(See [Requirements](https://github.com/VenoMKO/RealEditor/wiki/WIP:-Level-exporting#requirements)).
@@ -94,7 +94,7 @@ Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it and 
 2. In another Explorer window open the Spt2Fbx folder.
 3. Drag the `S1Game` folder `SpeedTrees` onto `Spt2Fbx.exe`
 
-### Import converted models
+### Import converted models to UE4
 1. Open the `Contents` folder in UE Content Browser. 
 2. Drag the `S1Game` folder from `SpeedTrees` to UE Content Browser.
 3. In the Fbx Import Options window change these settings:
@@ -102,9 +102,9 @@ Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it and 
 * * Mesh > Normal Import Method - **Import Normals and Tangents**
 * * Material > Search Location - **Do Not Search**
 * * Material > Material Import Method - **Do Not Create Material**
-5. Press **Import**. Ignore error messages about unsupported SPT format.
+5. Press **Import All**. Ignore error messages about unsupported SPT format.
 
-## Import static meshes
+# Import static meshes
 > Skip this step if you don't have the `StaticMeshes` folder.
 
 1. Open the `Contents` folder in UE Content Browser. 
@@ -118,9 +118,18 @@ Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it and 
 * * Mesh > Normal Import Method - **Import Normals and Tangents**
 * * Material > Search Location - **Do Not Search**
 * * Material > Material Import Method - **Do Not Create Material**
-5. Press **Import**.
+5. Press **Import All**.
 
-## Information needed to import a terrain
+# Materials
+### Import materials
+Click on the RE Plugin icon and select the **Import materials...** menu.
+The plugin will create all material dummies with their parameters and material instances with the correct texture, vector, and scalar parameter overrides.
+
+### Assign correct default materials to previously imported models
+Click on the RE Plugin icon and select the **Set defaults...** menu.
+RE Plugin will assign correct materials to the imported assets.
+
+# Information needed to import a terrain
 Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
 1. `MyExportFolder\Terrains\VK_4258\Terrain_7\HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` from the `VK_4258.gmp`.
 2. `MyExportFolder\Terrains\VK_4258\Terrain_7\VisibilityMap.png` - visibility map for this terrain. This map contains landscape transparency.
