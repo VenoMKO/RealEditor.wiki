@@ -65,6 +65,8 @@ Open your UE4 project dir and copy the `REHelper` folder to the `Plugins` folder
 Now open your project in Unreal Editor, and you should see RE icon in the toolbar.
 If you have a different version of UE4, you might need to recompile the plugin.
 
+![Screenshot](https://64.media.tumblr.com/2c060e98b4bdd81772f09e013606e2cd/6fac65c3eb37f323-01/s500x750/9c284f66afbdcac657572e165afbde0d67d7b7d2.jpg)
+
 # Import textures
 
 1. Open the `Contents` folder in UE Content Browser. 
@@ -87,17 +89,17 @@ If you have a different version of UE4, you might need to recompile the plugin.
 # Import SpeedTrees
 > Skip this step if you don't have the `SpeedTrees` folder.
 
-Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it and it's impossible to convert it to a modern SpeedTree format. Instead, you need to build static meshes from SPTs. To do this you will need my Spt2Fbx tool(See [Requirements](https://github.com/VenoMKO/RealEditor/wiki/WIP:-Level-exporting#requirements)).
+Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it, and it's impossible to convert it to a modern SpeedTree format. The only way is to build static meshes from SPTs. To do this, you will need my Spt2Fbx tool(Link in the requirements [Requirements](https://github.com/VenoMKO/RealEditor/wiki/WIP:-Level-exporting#requirements)). Alternatively, you can use SpeedTree CAD 4 with a paid license.
 
 ### Convert SPT to FBX
 1. Open the `SpeedTrees` folder in your export folder in Explorer(e.g., `MyExportFolder\SpeedTrees`).
-2. In another Explorer window open the Spt2Fbx folder.
-3. Drag the `S1Game` folder `SpeedTrees` onto `Spt2Fbx.exe`
+2. In another Explorer window, open the Spt2Fbx folder.
+3. Drag the `S1Game` folder from `SpeedTrees` on to `Spt2Fbx.exe`.
 
 ### Import converted models to UE4
 1. Open the `Contents` folder in UE Content Browser. 
 2. Drag the `S1Game` folder from `SpeedTrees` to UE Content Browser.
-3. In the Fbx Import Options window change these settings:
+3. In the Fbx Import Options window, change these settings:
 * * Mesh > Generate Missing Collision - Disable.
 * * Mesh > Normal Import Method - **Import Normals and Tangents**
 * * Material > Search Location - **Do Not Search**
@@ -129,54 +131,46 @@ The plugin will create all material dummies with their parameters and material i
 Click on the RE Plugin icon and select the **Set defaults...** menu.
 RE Plugin will assign correct materials to the imported assets.
 
-# Information needed to import a terrain
+# Landscape aka Terrain
 Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
 1. `MyExportFolder\Terrains\VK_4258\Terrain_7\HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` from the `VK_4258.gmp`.
-2. `MyExportFolder\Terrains\VK_4258\Terrain_7\VisibilityMap.png` - visibility map for this terrain. This map contains landscape transparency.
-3. `MyExportFolder\Terrains\VK_4258\Terrain_7\Setup.txt` - an info file made by Real Editor. It contains the location and scale of the terrain and a layer setup necessary for texturing.
+2. `MyExportFolder\Terrains\VK_4258\Terrain_7\VisibilityMap.png` - visibility map for this terrain. It is optional.
+3. `MyExportFolder\Terrains\VK_4258\Terrain_7\WeightMaps\` - weight maps for each layer of the terrain.
+3. `MyExportFolder\Terrains\VK_4258\Terrain_7\Setup.txt` - an info file made by Real Editor. It contains the location and scale of the terrain and a layer setup needed for the material.
+4. `MyExportFolder\Terrains.txt` - list of all exported terrains with their transforms.
 
-## Reconstructing terrain geometry
-### Importing heightmaps
+### Reconstructing terrain geometry
+Open the `Terrains.txt` file in your export folder. You should see a list of Terrain actors.
 
-Select the **Landscape** mode in the UE4 by pressing the **Modes** button in the toolbar and clicking **Landscape**. Select the **Manage** tab and press **New**. In the appeared panel, click on **Import from file**. Press a button with three dots and select a height map of the terrain you want to import.
+Repeat these steps for each terrain actor:
+1. Select the **Landscape** mode in the UE4 by pressing the **Modes** button in the toolbar and clicking **Landscape**.
+2. Select the **Manage** tab and press **New**.
+3. In the appeared panel, click on **Import from file**.
+4. Press a button with three dots and select the heightmap(e.g., `MyExportFolder\Terrains\Gmp Name\Actor Name\HeightMap.png`).
+5. Set **Location** to 0, 0, 0.
+6. Set **Scale** using values from the `Terrains.txt` file(e.g., 16, 16, 64).
+7. Press **Import**.
+8. Select landscape actor you've just created in the **World Outliner**.
+9. Rename it to match the name in `Terrains.txt`.
+10. Set **Location** using values from the `Terrains.txt` file(e.g., 15360, 15360, 0).
 
 ![Screenshot](https://64.media.tumblr.com/1268b70665024b5c2a45f48144127b4d/474d66ae4e17365d-b0/s1280x1920/caeb805de043371dfda2402c37d13f1d9e289f4e.jpg)
 
-Now open the setup txt file(`_TerrainName_Setup.txt`) and copy-paste scale values from the file to the panel in UE4(e.g., X:16, Y:16, Z:64) and press **Import**.
-Switch back to the **Selection** mode and select the new landscape actor. Rename it for convenience. Now copy-paste location values from the setup file to the landscape actor.
-
-![Screenshot](https://64.media.tumblr.com/b5e9c203ef9488699fb6572e19bf048c/649567e9fb80a2f0-44/s1280x1920/d20a56e68020f3c7662bbc13befac447799bd475.jpg)
-
-> Repeat these steps for all terrains you have and continue to the next step.
-
-### Importing visibility map
-> This step is optional. If you don't have a visibility map, skip to the [texturing part](https://github.com/VenoMKO/RealEditor/wiki/WIP:-Level-exporting#texturing-the-landscape)
-
-Create a simple hole material with the "Landscape Visibility Mask" expression connected to the **Opacity Mask** input. Assign this material to the landscape's **Hole Material** socket.
-
-![Screenshot](https://64.media.tumblr.com/fdbb1f843f285da67a788655da35e476/474d66ae4e17365d-38/s640x960/f0702f8f513a98dcb0a115bf90ecccaf92811523.jpg)
-
-Select your landscape and switch to the **Landscape** mode. Select the **Sculpt** tab and press **Visibility**. In the landscape panel, right-click the **Visibility** layer and press **Import from file**. Select the visibility map(`_TerrainName_VisibilityMap.png`). Now your geometry is ready.
-
-![Screenshot](https://64.media.tumblr.com/055c958fefb38ecc7dfebf5e32de05a4/474d66ae4e17365d-10/s1280x1920/13c91058f81ffcaabe5a8f3687e3a465b46fb2cb.jpg)
-
-> Repeat these steps for all terrains you have and continue to the next step.
-
 ## Texturing the landscape
 ### Creating a master material
-Open the setup txt file(`_TerrainName_Setup.txt`). Scroll down to the end of the file and check the last layer. It should say `Layer_N` where N stands for the number of layers. Let's say we have 5 layers. Go back to UE4 and create a simple layer blended material with 5 layers.
+Open the setup txt file(`_TerrainName_Setup.txt`). There should be a line `Layers (N):`, where N stands for the number of layers. Let's say you have 5 layers. Go back to UE4 and create a simple layer blended material with 5 layers.
 
-> I prefer to have multiple template materials with custom layers count, e.g., `TerrainTamplate_6L`, `TerrainTamplate_7L`, etc. All templates share the same layer naming scheme: `Layer_N`. This makes texturing much simpler.
+> I prefer to have multiple template materials with custom layers count, e.g., `TerrainTamplate_5L`, `TerrainTamplate_6L`, etc. All templates share the same layer naming scheme: `Layer_N`. This makes texturing much simpler.
 
-Here is an example of a 4-layered material:
+Your material needs a scaler parameter that will multiply landscape coordinates. Create this parameter for each layer. The result of multiplication must be divided by 4 (scaling difference between Tera Online and UE4). Here is an example:
 
-![Screenshot](https://64.media.tumblr.com/a2ef6d73ffd39cf64076cb1b48302b7d/4797c353ea0f7f5d-89/s2048x3072/4a8899efe2123415d2199d4b639f3f62a2290009.jpg)
+![Screenshot](https://64.media.tumblr.com/88334173c1fd4b3a3a8da79238cf751c/6fac65c3eb37f323-9f/s540x810/d1774740e6dc8f35c9f32ed358f18447f3b3e11c.jpg)
 
-Your material needs a scaler parameter that will multiply landscape coordinates with and a custom mapping scale for each later. Create these parameters for each layer. The result of multiplication must be divided by 4 (scaling difference between Tera Online and UE4). Here is an example:
+Here is an example of a simple 4-layered material:
 
-![Screenshot](https://64.media.tumblr.com/8b65c3f4213fcec451ba6b349f6c4cbc/4797c353ea0f7f5d-69/s1280x1920/66b16e7d0869bf0480bcfb2374a62fb0e126f4d3.jpg)
+![Screenshot](https://64.media.tumblr.com/db5905b0796d8350c99d8d7c7945c7ea/6fac65c3eb37f323-61/s1280x1920/de7791a882779f0bb8d8f885ceecaab4c30e8390.jpg)
 
-> Don't forget to create a copy of the master material with a visibility mask if you have one.
+> Tip: you might need a masked version of this material. Create a copy of the material with the **Masked** blend mode and add a **Landscape Visibility Mask** to the material's **Opacity Mask** input.
 
 ### Creating material instance
 Create an instance of your material and open the setup text file. Copy **Mapping Scale** values from the file to your **Mapping Scale** parameters for each layer. Now go back to the file and find the material for each layer (e.g., `Material: VK_Terrain\MI\VK_Grass_AUT_07_MI`). Find this file in the Materials folder(e.g., `MyExportFolder\Materials\VK_Terrain\MI\VK_Grass_AUT_07_MI.txt`).
