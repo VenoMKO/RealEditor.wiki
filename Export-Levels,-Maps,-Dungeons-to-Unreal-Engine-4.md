@@ -78,7 +78,11 @@ Press **Export** and wait for RE to complete. Any error will be saved to the `Er
 
 # Add RE Helper to your UE4 project
 
-Open your UE4 project dir and copy the `REHelper` folder to the `Plugins` folder. If you don't have the `Plugins` folder, create one.
+If you don't have a UE4 project, create one(C++ or Blueprints does not matter). 
+Open your UE4 project folder and copy the `REHelper` folder to the `Plugins` folder. If you don't have the `Plugins` folder, create one.
+
+![Screenshot](https://64.media.tumblr.com/328b54261683483ac8dd756d4aee218e/a7bce9bec25bf176-1b/s1280x1920/d8486a5d2cc3ec12b06d65c9c9392496fd9d9a71.jpg)
+
 Now open your project in Unreal Editor, and you should see the RE icon in the toolbar.
 If you have a different version of UE4, you might need to recompile the plugin.
 
