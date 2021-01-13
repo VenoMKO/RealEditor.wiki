@@ -328,3 +328,19 @@ Now connect the **Diffuse** node to the Lerp in the Dimming section and replace 
 Now your Speed Tree should look like one in Tera:
 
 ![Screenshot](https://64.media.tumblr.com/65bb2e41a6b679147bbb29899865ecf3/35348223b4e1fbd8-79/s1280x1920/86aabadf5d7ee3f811b92133333bad20e6c408b6.jpg)
+
+# Interp actor animations
+> Skip this step if you don't have Interp actors.
+
+Type "InterpActor" in the **World Outliner to find all your Interp Actors:
+
+![Screenshot](https://64.media.tumblr.com/ea20a479c0eddf1f2f08dd6a7a90fae2/b72844adfe6aae32-e3/s2048x3072/ef1c295f1aca94454c85eb5b310d247a930bf296.jpg)
+
+You will need to create interp animations for each of these actors. To find actors in RE split the actor name into two pieces:
+`VK_4258_InterpActor_1` -> `VK_4258` and `InterpActor_1`. The first part is the GMP name, the second part is the object name. You can find all actors under the `PersistentLevel` object.
+
+![Screenshot](https://64.media.tumblr.com/65c2683d8006d7d6b6d3ccd823929076/80e237bbc62a067e-f3/s2048x3072/a9b0b988f0cc3638eacc40eed751e84b1856ddb6.jpg)
+
+You can see the **Physics** parameter in the **Properties** panel on the right. This parameter describes the animation type. In this case, it is **Rotating**. And below there is a property called **Rotation Rate**. This property is shown in internal UDK angles. To convert these values to Euler angles use this formula: Value x (180 / 32768). For example 218 x (180 / 32768) = 1.197. This value is the rotation rate you want to use in UE4. Now create a blueprint that will rotate your actor at this rate.
+
+
