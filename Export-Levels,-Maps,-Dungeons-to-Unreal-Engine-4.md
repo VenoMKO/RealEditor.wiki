@@ -108,7 +108,7 @@ This will set the correct texture compression settings.
 # Import SpeedTrees
 > Skip this step if you don't have the `SpeedTrees` folder.
 
-Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it, and it's impossible to convert it to a modern SpeedTree format. The only way is to build static meshes from SPTs. To do this, you will need my Spt2Fbx tool(Link in the requirements [Requirements](https://github.com/VenoMKO/RealEditor/wiki/WIP:-Level-exporting#requirements)). Alternatively, you can use SpeedTree CAD 4 with a paid license.
+Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it, and it's impossible to convert it to a modern SpeedTree format. The only way is to build static meshes from SPTs. To do this, you will need my Spt2Fbx tool(Link in the requirements [Requirements](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#requirements)). Alternatively, you can use SpeedTree CAD 4 with a paid license.
 
 ### Convert SPT to FBX
 1. Open the `SpeedTrees` folder in your export folder in Explorer(e.g., `MyExportFolder\SpeedTrees`).
