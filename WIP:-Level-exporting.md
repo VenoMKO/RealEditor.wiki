@@ -10,14 +10,16 @@
 # Find the level you want to export
 The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GMP names are not very obvious, so I made a list with the in-game names here: [Map names](https://github.com/VenoMKO/RealEditor/wiki/Map-names). Some old GMP names from the list do not exist in the 64-bit client but may be added in the future by BHS.
 
-> Tip: You can open any GPK or GMP by its name. In any GPK or GMP window press **File** -> **Open by name...** and type the package name.
+> Tip: You can open a GPK or GMP by its name. In any package window press **File** -> **Open by name...** and type the package name.
 
-When you open a GMP, RE finds and selects the persistent level automatically. You can press **Preview** to check if the level is the one you are looking for. RE won't show you terrain, and there will be some missing textures or wrong colors, but this should be enough to recognize the level.
+When you open a GMP, RE finds and selects the persistent level automatically. You can press **Preview** to check if the GMP is the one you are looking for. RE won't show you terrain, and there will be some missing textures or wrong colors, but this should be enough to recognize the level.
 
 # Exporting
 
 Press **Export**. You'll see a window with different settings. Select an empty destination folder and set up the desired options.
-> The destination folder **must** be empty. Alternatively, check the **Override files** option.
+> Destination folder **must** be empty. Alternatively, check the **Override files** option.
+
+![Screenshot](https://64.media.tumblr.com/2a0554e1f3f35704340594190296300a/b8db74557c4102c1-09/s2048x3072/c80b9edddcf8529cce74cc31f7e36109fc8cd3f4.jpg)
 
 ### Actors:
 
@@ -30,7 +32,7 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 | Interp Actors | Static Meshes with Interpolated animations(you will need to recreate these animations). |
 | SpeedTrees | Trees and/or billboard leaves. |
 | Prefabs | Premade actors. UE4 does not have this class. Thus, RE will build each prefab as an individual actor with multiple components. |
-| Terrains | Actors representing soil/landscape. |
+| Terrains | Actors that represent soil/landscape. |
 | Lights | Various lights |
 | Emitters | RE can't export particle systems, but this option allows you to export emitter nodes with correct world transforms. |
 
@@ -62,7 +64,7 @@ Press **Export** and wait for RE to complete. Any error will be saved to the `Er
 # Add RE Helper to your UE4 project
 
 Open your UE4 project dir and copy the `REHelper` folder to the `Plugins` folder. If you don't have the `Plugins` folder, create one.
-Now open your project in Unreal Editor, and you should see RE icon in the toolbar.
+Now open your project in Unreal Editor, and you should see the RE icon in the toolbar.
 If you have a different version of UE4, you might need to recompile the plugin.
 
 ![Screenshot](https://64.media.tumblr.com/2c060e98b4bdd81772f09e013606e2cd/6fac65c3eb37f323-01/s500x750/9c284f66afbdcac657572e165afbde0d67d7b7d2.jpg)
@@ -132,7 +134,8 @@ Click on the RE Plugin icon and select the **Set defaults...** menu.
 RE Plugin will assign correct materials to the imported assets.
 
 # Landscape aka Terrain
-Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
+> Skip this step if you don't have a `Terrains` folder in your export folder.
+Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its folder(e.g., `Terrain_7`):
 1. `MyExportFolder\Terrains\VK_4258\Terrain_7\HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` from the `VK_4258.gmp`.
 2. `MyExportFolder\Terrains\VK_4258\Terrain_7\VisibilityMap.png` - visibility map for this terrain. It is optional.
 3. `MyExportFolder\Terrains\VK_4258\Terrain_7\WeightMaps\` - weight maps for each layer of the terrain.
@@ -156,11 +159,11 @@ Repeat these steps for each terrain actor:
 
 ![Screenshot](https://64.media.tumblr.com/1268b70665024b5c2a45f48144127b4d/474d66ae4e17365d-b0/s1280x1920/caeb805de043371dfda2402c37d13f1d9e289f4e.jpg)
 
-## Texturing the landscape
-### Creating a master material
-Open the setup txt file(`_TerrainName_Setup.txt`). There should be a line `Layers (N):`, where N stands for the number of layers. Let's say you have 5 layers. Go back to UE4 and create a simple layer blended material with 5 layers.
+## Texture landscape
+### Create master materials
+You will need to create layer blended materials for your terrain actors. Go through all Setup.txt files of your terrains and check what materials you need(e.g., 5, 6, 7, and 8 layers materials)
 
-> I prefer to have multiple template materials with custom layers count, e.g., `TerrainTamplate_5L`, `TerrainTamplate_6L`, etc. All templates share the same layer naming scheme: `Layer_N`. This makes texturing much simpler.
+> I prefer to have multiple template materials with custom layers count, e.g., `Terrain5L`, `Terrain6L`, etc. All templates share the same layer naming scheme: `Layer_N`. This makes texturing much more straightforward, and I don't need to create new materials for each map/level.
 
 Your material needs a scaler parameter that will multiply landscape coordinates. Create this parameter for each layer. The result of multiplication must be divided by 4 (scaling difference between Tera Online and UE4). Here is an example:
 
@@ -171,28 +174,58 @@ Here is an example of a simple 4-layered material:
 ![Screenshot](https://64.media.tumblr.com/db5905b0796d8350c99d8d7c7945c7ea/6fac65c3eb37f323-61/s1280x1920/de7791a882779f0bb8d8f885ceecaab4c30e8390.jpg)
 
 > Tip: you might need a masked version of this material. Create a copy of the material with the **Masked** blend mode and add a **Landscape Visibility Mask** to the material's **Opacity Mask** input.
+>
+> ![Screenshot](https://64.media.tumblr.com/ed3fdbe091ce4de071749615dde88ed9/fde9f286e2b65111-79/s540x810/5b5a83912dae6d156900a7de14d68a46d1c7c1b9.jpg)
 
 ### Creating material instance
-Create an instance of your material and open the setup text file. Copy **Mapping Scale** values from the file to your **Mapping Scale** parameters for each layer. Now go back to the file and find the material for each layer (e.g., `Material: VK_Terrain\MI\VK_Grass_AUT_07_MI`). Find this file in the Materials folder(e.g., `MyExportFolder\Materials\VK_Terrain\MI\VK_Grass_AUT_07_MI.txt`).
+Once you have made all the terrain master materials, you can start creating instances for each of your terrain actors.
 
-![Screenshot](https://64.media.tumblr.com/fd36449653843fa8ef0fdd717466675b/49f1af94feb89827-64/s2048x3072/a1e6e1b43892a4d83c8f735db03c4b84b0dc6f4f.jpg)
+Create a new **Material Instance** by right-clicking in the **Content Browser** and selecting **Materials and Textures** -> **Material Instance**. Name it after your Terrain. 
 
-> Hint: if you are using Sublime Text, add the Materials folder to Sublime, press Ctrl + P, and enter the file's name to open it.
+![Screenshot](https://64.media.tumblr.com/6c34ce43279cd0aeadde0d256425d907/b8db74557c4102c1-d6/s1280x1920/bef5e4c6d98b7435b08d520b9054136f73b808c4.jpg)
 
-The file contains material parameters. Use it to assign correct textures and other parameters to your layer.
-Repeat this for every layer of the material.
+Select a master material with the correct number of layers, as a Material Instances **Parent** material. 
 
-If you have a visibility map, duplicate your instance material and change its parent to the masked version of your master material.
+![Screenshot](https://64.media.tumblr.com/febcc7259c042b2f7bc92656d5bccbe9/b8db74557c4102c1-3d/s2048x3072/69972e6e9fea056eb00d2ac0ecdc40e038f9c4eb.jpg)
 
-### Importing layer weights
-Select your landscape and switch to the **Landscape** mode. Open **Paint** tab. You should see a list of your layers. Starting from the first layer, press the **+** button and select **Weight-Blended Layer(normal)**. Save `LayerInfo` files to a folder of your choice. Repeat this for every layer.
+Now copy all parameters to the corresponding layers:
 
-Right-click the first layer and press "Fill layer". Wait till UE4 completes the operation. 
+![Screenshot](https://64.media.tumblr.com/6bb4cbb1b874f4a26ce607f36c645d85/b8db74557c4102c1-0d/s2048x3072/bb5bd5b5cfa34d395a31262d4dfaac48c46da928.jpg)
 
-![Screenshot](https://64.media.tumblr.com/ce0bf8580c7a952de478278627db994e/40dcf96a0de6a1dd-08/s1280x1920/e37ceb54cc2edab216e7758fbe54c016443cc32b.jpg)
+Repeat this for every landscape. When you are done, assign the material instances to corresponding landscape actors.
+Now all your landscapes should be pitch-black. 
 
-Right-click the second layer and press **Import from file**. In the navigation dialog, go to the `MyExportFolder\Terrains\WeightMaps\VK_4258\Terrain_7\` and select the second layer image `2_VK_Rock_ALL_13.png`. Repeat this for every other layer(except the first one) and use their weight map texture.
+![Screenshot](https://64.media.tumblr.com/bbee78a085c37fdc4b2201bb6476b4fa/0a756fa8316a55cb-17/s1280x1920/71d62e618a023d543b32f117aed97438a364676a.jpg)
 
-> To make the result more accurate, use Real Editor to open parent material for each layer material and modify your master material accordingly to the one in Real Editor.
+### Import layer weights
+1. Select your landscape and switch to the **Landscape** mode.
+2. Open **Paint** tab.
 
+You should see a list of your layers. Starting from the first layer, press the **+** button and select **Weight-Blended Layer(normal)**. Save `LayerInfo` files to a folder of your choice. Repeat this for every layer.
+
+![Screenshot](https://64.media.tumblr.com/a18b3ddab69499c9c39dd107e5c450ba/0a756fa8316a55cb-2a/s1280x1920/93ff07842419e2ef69f0ca856a038c8b2cb03ff2.jpg)
+
+Now your landscape should be filled with a base layer texture.
+
+Right-click the second layer and press **Import from file**. In the navigation dialog, go to the `MyExportFolder\Terrains\VK_4258\Terrain_7\WeightMaps` and select the second layer image `2_VK_Rock_ALL_13.png`. Repeat this for every other layer except the first one.
+
+![Screenshot](https://64.media.tumblr.com/430989287d1a9f4bbeff6cf766af4bc2/64a003b9fecf6540-d1/s1280x1920/ca12b7b1ee3898eb60f77ef475389ae05b562c85.jpg)
+
+> Tip: If your landscape has gray checkboard squares, your material ran out of texture sampler slots. Open the material and change **Sampler Source** of every texture sampler to **Shared: Wrap**. This will free some sampler slots.
+
+### Import visibility maps
+Some terrains should have hidden parts or holes. RE generates a `VisibilityMap.png` for every terrain with transparency.
+If any of your terrains have such maps, you'll need to:
+1. Duplicate terrains Material Instance and change its parent to a masked one with a **Landscape Visibility Mask** expression.
+2. Assign this Material Instance to the landscape's hole material socket.
+3. Switch to landscape mode and select the **Sculpt** tab.
+4. Press **Visibility** in the toolbar.
+5. In the tool's panel, right-click the **Visibility** layer and import the `VisibilityMap.png`.
+
+> Tip: If after importing a visibility map, the terrain has black squares along the border, switch to paint mode, fill the first layer, and reimport weight maps.
+
+![Screenshot](https://64.media.tumblr.com/38f9c233c4c7731ce4dd6a0a4b26e07a/fde9f286e2b65111-ee/s1280x1920/03866a2b410bcb98eacc26fc71db134785ff4ff8.jpg)
+
+### Landscape result
+Now you should see something like this:
 ![Screenshot](https://64.media.tumblr.com/8a473eb46c90576e4213eeef80a7e097/bcc50be2dea618cd-c0/s2048x3072/e9ae3061fd253cf8554c95be7dc0c58ff0687659.jpg)
