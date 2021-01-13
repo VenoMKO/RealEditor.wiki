@@ -75,7 +75,7 @@ If you have a different version of UE4, you might need to recompile the plugin.
 2. Open the `Textures` folder in your export folder in Explorer(e.g., `MyExportFolder\Textures`).
 3. Drag the `S1Game` folder from `Textures` to UE Content Browser and wait till Unreal Editor completes the import operation.
 4. Click on the RE Plugin icon and select **Fix textures...** menu.
-5. In the dialog select the `Textures.txt` file in your export folder.
+5. In the dialog, select the `Textures.txt` file in your export folder.
 
 This will set the correct texture compression settings.
 
@@ -130,12 +130,12 @@ Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it, and
 # Materials
 ### Import materials
 1. Click on the RE Plugin icon and select the **Import materials...** menu.
-2. In the dialog select the `MaterialsList.txt` file in your export folder.
+2. In the dialog, select the `MaterialsList.txt` file in your export folder.
 The plugin will create all material dummies with their parameters and material instances with the correct texture, vector, and scalar parameter overrides.
 
 ### Assign correct default materials to previously imported models
 1. Click on the RE Plugin icon and select the **Set defaults...** menu.
-2. In the dialog select the `DefaultMaterials.txt` file in your export folder.
+2. In the dialog, select the `DefaultMaterials.txt` file in your export folder.
 RE Plugin will assign correct materials to the imported assets.
 
 # Landscape aka Terrain
@@ -248,17 +248,17 @@ Find each mesh from the file. And change these properties:
 ![Screenshot](https://64.media.tumblr.com/4084888a2f11f58d33f5cfd4d007e620/2befec55f652f70f-3c/s640x960/c207390b4488efa4df4a49b401a8ba65d155982e.jpg)
 
 # Importing actors
-1. Click on the RE Plugin icon and select **Import actors...** menu.
-2. In the dialog select a *.T3D file.
+1. Click on the RE Plugin icon and select the **Import actors...** menu.
+2. In the dialog, select a *.T3D file.
 
-> Unreal Editor may freeze for a few seconds or even minutes depending on the level. Importing light actors may take up to 15 minutes. Give UE some time.
+> Unreal Editor may freeze for a few seconds or even minutes, depending on the level. Importing light actors may take up to 15 minutes. Give UE some time.
 
 Repeat this for every T3D file in your export folder. **Make sure you don't import the same file twice!**
 
 ### Fix SpeedTrees
 > Skip this step if you don't have SpeedTrees
-1. Click on the RE Plugin icon and select **Fix SpeedTrees...** menu.
-2. In the dialog select the `SpeedTreeOverrides.txt` file.
+1. Click on the RE Plugin icon and select the **Fix SpeedTrees...** menu.
+2. In the dialog, select the `SpeedTreeOverrides.txt` file.
 
 RE Helper will assign correct material overrides to SpeedTree actors.
 
@@ -267,9 +267,9 @@ At this point, you should have all the geometry of the level in the scene. The t
 ![Screenshot](https://64.media.tumblr.com/0feeeaeb7e5b5fc8e01088f5e4e0a83a/93865ce52bc9a73a-c9/s2048x3072/f70f4d7e67889f556c20be0cfbe6940c7073ff58.jpg)
 
 # Materials
-To fix the issues with textures you need to make proper materials. This is the hardest part since UDK and UE4 have different lighting calculations.
+To fix the issues with textures, you need to make proper materials. This is the hardest part since UDK and UE4 have different lighting calculations.
 
-In the **Content Browser** go to the `S1Game` folder and turn on a filter to show only materials.
+In the **Content Browser**, go to the `S1Game` folder and turn on a filter to show only materials.
 
 You should see a list of master materials or material templates. On the good side, most of these materials are shared across maps, so you need to create them only once.
 
@@ -281,15 +281,16 @@ Hover your mouse cursor on the `MatTemplet0000` in **Content Browser**. You will
 
 ![Screenshot](https://64.media.tumblr.com/ad0015fcf954e5c9e57fcbe747eb9260/8c3fe55e62bccb6b-79/s640x960/a54e7d82214ca9cb629bbec126f048436734b091.jpg)
 
-There is **Path** parameter: `/Game/S1Game/S1_MI/Mat`
-RE creates all objects in a such way that you can find original objects in Tera. If you ignore the `/Game/S1Game` part of the path you get Tera path `/S1_MI/Mat` + object name `MatTemplet0000`.
+There is **Path** parameter: `/Game/S1Game/S1_MI/Mat`.
+
+RE creates all objects in such a way that you can find original objects in Tera. If you ignore the `/Game/S1Game` part of the path, you get Tera path `/S1_MI/Mat` plus object name `MatTemplet0000`.
 
 `S1_MI` is a GPK name this object lives in, and `Mat` is an internal GPK path. Switch to RE window and press **File** -> **Open by name...** and enter `S1_MI`. Then navigate to the `Mat` folder. You should see the `MatTemplet0000` object. Select it.
 
 ![Screenshot](https://64.media.tumblr.com/79269678c6c6d0137e5cc14a854ca6b2/8c3fe55e62bccb6b-08/s2048x3072/fb442fea4835ef7e531bd935910be735d7d55471.jpg)
 
 There is a material graph in the center of the window. This graph describes material in UDK. 
-In UDK materials go from right to left, and in UE4 from left to right. Also, as I said earlier, UDK and UE4 have different light calculations, thus there is no 1 to 1 conversion. For example, UE4 has no **Specular Color**. It has a **Specular** input that takes a scalar value from 0 to 1 to describe the specularity of non-metallic surfaces.
+In UDK, materials go from right to left, and in UE4 from left to right. Also, as I said earlier, UDK and UE4 have different light calculations. Thus there is no 1 to 1 conversion. For example, UE4 has no **Specular Color**. It has a **Specular** input that takes a scalar value from 0 to 1 to describe non-metallic surfaces' specularity.
 
 Now open the `MatTemplet0000` in UE4:
 
@@ -300,3 +301,13 @@ You will see a material generated by RE. It contains all material parameters and
 Now recreate the graph from RE in UE4:
 
 ![Screenshot](https://64.media.tumblr.com/34d93b0f33879dfa4ba4154fc8eb420b/8c3fe55e62bccb6b-bf/s1280x1920/45bb3c8715be37373d6aa9066de42a01a07f55fe.jpg)
+
+You don't need to recreate the exact copy of the material. Create a material that looks good for you.
+This way, you can recreate all the materials.
+
+> Tip: Some materials have ono-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
+>
+> ![Screenshot](https://64.media.tumblr.com/29458f565d6ae383b161097cdd84a7fa/1121a24083e01458-01/s400x600/f0d6627d9112d31ec0901d505c592a85f3d9da6a.jpg)
+>
+> Tip: Tera has copies of the same material in different packages. You can check if they are equal and copy-paste material expressions between these materials to save time.
+
