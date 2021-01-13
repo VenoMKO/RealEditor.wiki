@@ -1,4 +1,3 @@
-# Guide is not finished. The functionality is not released yet. Go away!
 
 # Requirements
 1. Unreal Engine 4.26 - [www.unrealengine.com](https://www.unrealengine.com/)
@@ -6,6 +5,19 @@
 3. RE Helper plugin for Unreal Engine - [GitHub](https://github.com/VenoMKO/RE-Helper-Plugin)
 4. Spt2Fbx for SpeedTree conversion - [GitHub](https://github.com/VenoMKO/Spt2Fbx)
 > RE Helper was made for UE 4.26. If you want to use a different version of UE, you'll need to recompile the plugin.
+
+# Limitations
+RE won't export:
+* Animations
+* Brushes
+* Cameras
+* Particle Systems
+* Volumes
+* Sounds
+* SkySystems
+* Procedural Foliage
+* Level Sequences
+* Level Streaming setups
 
 # Find the level you want to export
 The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GMP names are not very obvious, so I made a list with the in-game names here: [Map names](https://github.com/VenoMKO/RealEditor/wiki/Map-names). Some old GMP names from the list do not exist in the 64-bit client but may be added in the future by BHS.
@@ -58,6 +70,8 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 * * Export MLODs - save MLOD actors.
 * * Export collisions - save convex collisions.
 * * Export lightmap UVs - self-explanatory.
+
+> Tip: this guide shows how to export all streaming levels to a single persistent level. If you want to create a proper level streaming, you would want to enable the **Split T3D** option to group actors.
 
 Press **Export** and wait for RE to complete. Any error will be saved to the `Errors.txt` file in the destination folder.
 
@@ -304,6 +318,8 @@ Now recreate the graph from RE in UE4:
 
 ![Screenshot](https://64.media.tumblr.com/34d93b0f33879dfa4ba4154fc8eb420b/8c3fe55e62bccb6b-bf/s1280x1920/45bb3c8715be37373d6aa9066de42a01a07f55fe.jpg)
 
+Keep in mind that UE4 does not support a normal map compression with an alpha channel. As a workaround, RE saves normal maps' alpha channel as a separate texture with the `_Alpha` suffix and creates a separate texture parameter with the same suffix.
+
 You don't need to recreate the exact copy of the material. Create one that looks good for you.
 
 > Tip: Some materials have ono-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
@@ -343,4 +359,9 @@ You will need to create interp animations for each of these actors. To find acto
 
 You can see the **Physics** parameter in the **Properties** panel on the right. This parameter describes the animation type. In this case, it is **Rotating**. And below there is a property called **Rotation Rate**. This property is shown in internal UDK angles. To convert these values to Euler angles use this formula: Value x (180 / 32768). For example 218 x (180 / 32768) = 1.197. This value is the rotation rate you want to use in UE4. Now create a blueprint that will rotate your actor at this rate.
 
+# Result and what to do next
+
+From here you would want to fix lights since they work differently in UE4. Also, you could export the level's SkySystem from RE. Anyway, this is all for this guide. You can literally do anything with this level as long as you don't break the copyright law :)
+
+![Screenshot](https://64.media.tumblr.com/4afbc946b279d48553714d7bce640c52/94c7c7182c705192-9f/s2048x3072/645378b21bc8c69759521c6475de68ab7efaf4e1.jpg)
 
