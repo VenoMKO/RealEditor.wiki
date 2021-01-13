@@ -74,7 +74,10 @@ If you have a different version of UE4, you might need to recompile the plugin.
 1. Open the `Contents` folder in UE Content Browser. 
 2. Open the `Textures` folder in your export folder in Explorer(e.g., `MyExportFolder\Textures`).
 3. Drag the `S1Game` folder from `Textures` to UE Content Browser and wait till Unreal Editor completes the import operation.
-4. Click on the RE Plugin icon and select **Fix textures...** menu. This will set the correct texture compression settings.
+4. Click on the RE Plugin icon and select **Fix textures...** menu.
+5. In the dialog select the `Textures.txt` file in your export folder.
+
+This will set the correct texture compression settings.
 
 # Import skeletal meshes
 > Skip this step if you don't have the `SkeletalMeshes` folder.
@@ -126,11 +129,13 @@ Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it, and
 
 # Materials
 ### Import materials
-Click on the RE Plugin icon and select the **Import materials...** menu.
+1. Click on the RE Plugin icon and select the **Import materials...** menu.
+2. In the dialog select the `MaterialsList.txt` file in your export folder.
 The plugin will create all material dummies with their parameters and material instances with the correct texture, vector, and scalar parameter overrides.
 
 ### Assign correct default materials to previously imported models
-Click on the RE Plugin icon and select the **Set defaults...** menu.
+1. Click on the RE Plugin icon and select the **Set defaults...** menu.
+2. In the dialog select the `DefaultMaterials.txt` file in your export folder.
 RE Plugin will assign correct materials to the imported assets.
 
 # Landscape aka Terrain
