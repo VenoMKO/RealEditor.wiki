@@ -273,6 +273,8 @@ In the **Content Browser**, go to the `S1Game` folder and turn on a filter to sh
 
 You should see a list of master materials or material templates. On the good side, most of these materials are shared across maps, so you need to create them only once.
 
+> Skip all the materials with a **_leafs** suffix. These are billboard materials for Speed Trees.
+
 ### Converting UDK materials to UE4
 > If you are going to create your own materials, skip this step.
 
@@ -302,8 +304,7 @@ Now recreate the graph from RE in UE4:
 
 ![Screenshot](https://64.media.tumblr.com/34d93b0f33879dfa4ba4154fc8eb420b/8c3fe55e62bccb6b-bf/s1280x1920/45bb3c8715be37373d6aa9066de42a01a07f55fe.jpg)
 
-You don't need to recreate the exact copy of the material. Create a material that looks good for you.
-This way, you can recreate all the materials.
+You don't need to recreate the exact copy of the material. Create one that looks good for you.
 
 > Tip: Some materials have ono-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
 >
@@ -311,3 +312,19 @@ This way, you can recreate all the materials.
 >
 > Tip: Tera has copies of the same material in different packages. You can check if they are equal and copy-paste material expressions between these materials to save time.
 
+# Speed Trees
+> Skip this step if you don't have Speed Trees.
+
+Now you need to create all billboard materials ending with the **_leafs** suffix.
+
+Let's say your material is called `MatTemplet0003A_leafs`. Open the `MatTemplet0003A` material and copy all expressions. Now open the `MatTemplet0003A_leafs` and paste the expressions there. Now you need to make this material act like a billboard or sprite. To do that create this additional graph:
+
+![Screenshot](https://raw.githubusercontent.com/VenoMKO/Spt2Fbx/master/gitresources/billboard_material.png)
+
+Now connect the **Diffuse** node to the Lerp in the Dimming section and replace the normal map with yours:
+
+![Screenshot](https://64.media.tumblr.com/541df98d0ee425aafc0fde52d132a6bf/7c547e32934a47d9-68/s2048x3072/fce52e6797488d853f0fb1debd437ee0d58a6d6b.jpg)
+
+Now your Speed Tree should look like one in Tera:
+
+![Screenshot](https://64.media.tumblr.com/65bb2e41a6b679147bbb29899865ecf3/35348223b4e1fbd8-79/s1280x1920/86aabadf5d7ee3f811b92133333bad20e6c408b6.jpg)
