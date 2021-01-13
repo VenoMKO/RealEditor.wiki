@@ -26,7 +26,7 @@ The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GM
 
 When you open a GMP, RE finds and selects the persistent level automatically. You can press **Preview** to check if the GMP is the one you are looking for. RE won't show you terrain, and there will be some missing textures or wrong colors, but this should be enough to recognize the level.
 
-# Exporting
+# Export configuration
 
 Press **Export**. You'll see a window with different settings. Select an empty destination folder and set up the desired options.
 > Destination folder **must** be empty. Alternatively, check the **Override files** option.
