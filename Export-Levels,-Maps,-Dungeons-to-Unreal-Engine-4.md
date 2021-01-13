@@ -331,7 +331,7 @@ Keep in mind that UE4 does not support a normal map compression with an alpha ch
 
 You don't need to recreate the exact copy of the material. Create one that looks good for you.
 
-> Tip: Some materials have ono-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
+> Tip: Some materials have none-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
 >
 > ![Screenshot](https://64.media.tumblr.com/29458f565d6ae383b161097cdd84a7fa/1121a24083e01458-01/s400x600/f0d6627d9112d31ec0901d505c592a85f3d9da6a.jpg)
 >
