@@ -18,6 +18,7 @@ RE won't export:
 * Procedural Foliage
 * Level Sequences
 * Level Streaming setups
+* Dynamically spawned actors(Castles, Mobs, NPCs, etc.)
 
 # Find the level you want to export
 The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GMP names are not very obvious, so I made a list with the in-game names here: [Map names](https://github.com/VenoMKO/RealEditor/wiki/Map-names). Some old GMP names from the list do not exist in the 64-bit client but may be added in the future by BHS.
