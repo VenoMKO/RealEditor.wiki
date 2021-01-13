@@ -234,3 +234,13 @@ If any of your terrains have such maps, you'll need to:
 ### Landscape result
 Now you should see something like this:
 ![Screenshot](https://64.media.tumblr.com/8a473eb46c90576e4213eeef80a7e097/bcc50be2dea618cd-c0/s2048x3072/e9ae3061fd253cf8554c95be7dc0c58ff0687659.jpg)
+
+# Complex collisions
+> Skip this step if you don't have the `ComplexCollisions.txt` file in your export folder.
+
+Open the `MyExportFolder\ComplexCollisions.txt` in any text editor. This file contains a list of meshes that need complex collisions.
+Find each mesh from the file. And change these properties:
+* Collision > Collision Complexity - Use Complex Collisions As Simple
+* Collision > Customized Collisions - Enable
+
+![Screenshot](https://64.media.tumblr.com/4084888a2f11f58d33f5cfd4d007e620/2befec55f652f70f-3c/s640x960/c207390b4488efa4df4a49b401a8ba65d155982e.jpg)
