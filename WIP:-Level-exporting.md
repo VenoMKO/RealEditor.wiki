@@ -241,6 +241,26 @@ Now you should see something like this:
 Open the `MyExportFolder\ComplexCollisions.txt` in any text editor. This file contains a list of meshes that need complex collisions.
 Find each mesh from the file. And change these properties:
 * Collision > Collision Complexity - Use Complex Collisions As Simple
-* Collision > Customized Collisions - Enable
+* Collision > Customized Collision - Enable
 
 ![Screenshot](https://64.media.tumblr.com/4084888a2f11f58d33f5cfd4d007e620/2befec55f652f70f-3c/s640x960/c207390b4488efa4df4a49b401a8ba65d155982e.jpg)
+
+# Importing actors
+1. Click on the RE Plugin icon and select **Import actors...** menu.
+2. In the dialog select a *.T3D file.
+
+> Unreal Editor may freeze for a few seconds or even minutes depending on the level. Importing light actors may take up to 15 minutes. Give UE some time.
+
+Repeat this for every T3D file in your export folder. **Make sure you don't import the same file twice!**
+
+### Fix SpeedTrees
+> Skip this step if you don't have SpeedTrees
+1. Click on the RE Plugin icon and select **Fix SpeedTrees...** menu.
+2. In the dialog select the `SpeedTreeOverrides.txt` file.
+
+RE Helper will assign correct material overrides to SpeedTree actors.
+
+### Result
+At this point, you should have all the geometry of the level in the scene. The textures will look glossy, and some objects won't have any textures at all. It's Ok.
+
+![Screenshot](https://64.media.tumblr.com/0feeeaeb7e5b5fc8e01088f5e4e0a83a/93865ce52bc9a73a-c9/s2048x3072/f70f4d7e67889f556c20be0cfbe6940c7073ff58.jpg)
