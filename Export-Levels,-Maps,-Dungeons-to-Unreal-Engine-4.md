@@ -10,9 +10,9 @@
 RE won't export:
 * Animations
 * Brushes
+* Volumes
 * Cameras
 * Particle Systems
-* Volumes
 * Sounds
 * SkySystems
 * Procedural Foliage
