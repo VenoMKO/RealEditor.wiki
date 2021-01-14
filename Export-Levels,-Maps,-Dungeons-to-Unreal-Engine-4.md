@@ -3,6 +3,7 @@
 ![Screenshot](https://64.media.tumblr.com/f30cc9ca3fafd5685d0ca3ddf66e18e4/a84db4cf51be8fc1-ab/s2048x3072/d4d5ac3bd672e13f28988acdf7d88a72c8300df4.jpg)
 
 # Requirements
+This guide expects you to have some UE4 experience. 
 1. Unreal Engine 4.26 - [www.unrealengine.com](https://www.unrealengine.com/)
 2. Real Editor v.1.70 or higher - [GitHub](https://github.com/VenoMKO/RealEditor/releases)
 3. RE Helper plugin for Unreal Engine - [GitHub](https://github.com/VenoMKO/RE-Helper-Plugin)
