@@ -13,13 +13,13 @@
 RE won't export:
 * Animations
 * Brushes
-* Volumes
+* Volumes (Aero, Blocking, Sreaming. etc.)
 * Cameras
 * Particle Systems
 * Sounds
 * SkySystems
 * Procedural Foliage
-* Level Sequences
+* Level Sequences (including actors, dynamically spawned by the sequencer)
 * Level Streaming setups
 * Dynamically spawned actors(Castles, Mobs, NPCs, etc.)
 
