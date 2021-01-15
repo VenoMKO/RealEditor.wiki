@@ -358,7 +358,7 @@ Now your Speed Tree should look like one in Tera:
 # Interp actor animations
 > Skip this step if you don't have Interp actors.
 
-Type "InterpActor" in the **World Outliner to find all your Interp Actors:
+Type "InterpActor" in the **World Outliner** to find all your Interp Actors:
 
 ![Screenshot](https://64.media.tumblr.com/ea20a479c0eddf1f2f08dd6a7a90fae2/b72844adfe6aae32-e3/s2048x3072/ef1c295f1aca94454c85eb5b310d247a930bf296.jpg)
 
