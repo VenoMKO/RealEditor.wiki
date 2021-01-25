@@ -14,7 +14,7 @@ The guide expects you to have some UE4 experience.
 RE won't export:
 * Animations
 * Brushes
-* Volumes (Aero, Blocking, Sreaming. etc.)
+* Volumes (Aero, Blocking, Streaming. etc.)
 * Cameras
 * Particle Systems
 * Sounds
