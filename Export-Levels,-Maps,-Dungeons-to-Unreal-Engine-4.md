@@ -378,3 +378,23 @@ From here you would want to fix lights since they work differently in UE4. Also,
 
 ![Screenshot](https://64.media.tumblr.com/4afbc946b279d48553714d7bce640c52/94c7c7182c705192-9f/s2048x3072/645378b21bc8c69759521c6475de68ab7efaf4e1.jpg)
 
+# Troubleshooting
+
+* Errors in the Errors.txt like `Error! Failed to load streamed level: SomeName.gmp!`
+* * Check if the particular file exists. If it does, export it separately to a different folder. If the gmp does not exist, ignore this error.
+
+* Some actors are misplaced or clipping.
+* * Check these objects in Tera. If they are OK in-game, send me the GMP name.
+
+* Some actors with multiple materials have odd textures.
+* * Find the actor in RE and check it's **Materials** property. Change your materials accordingly.
+
+* Missing collisions
+* * Make sure actors don't have **No Collisions** profile in UE4. If they do, Tera level artists disabled collisions for that object. If not, make sure you've created all Complex Collisions from the `ComplexCollisions.txt`.
+* * RE can't export Blocking Volumes and kDOP collisions.
+
+* Exported level is too big/small
+* * Use the **Global Scale** option in the export options to adjust the level scale.
+
+* Exported level has wrong coordinates than in a DataCenter.bin
+* * Set **Global Scale** to "1.0" in the **Level Export Options** window.
