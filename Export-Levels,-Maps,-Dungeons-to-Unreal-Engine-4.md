@@ -339,7 +339,7 @@ RE creates all objects in such a way that you can find original objects in Tera.
 ![Screenshot](https://64.media.tumblr.com/79269678c6c6d0137e5cc14a854ca6b2/8c3fe55e62bccb6b-08/s2048x3072/fb442fea4835ef7e531bd935910be735d7d55471.jpg)
 
 There is a material graph in the center of the window. This graph describes material in UDK. 
-In UDK, materials go from right to left, and in UE4 from left to right. Also, as I said earlier, UDK and UE4 have different light calculations. Thus there is no 1 to 1 conversion. For example, UE4 has no **Specular Color**. It has a **Specular** input that takes a scalar value from 0 to 1 to describe non-metallic surfaces' specularity.
+In UDK, materials go from right to left, and in UE4 from left to right. Also, as I said earlier, UDK and UE4 have different light calculations and shading models. Thus there is no 1 to 1 conversion. For example, UE4 has no **Specular Color** and **Speculat Power**, but it has a **Specular** input that takes a scalar value from 0 to 1 to describe non-metallic surfaces' specularity. Some materials use custom shading model **MLM_S1Phong** that has additional inputs like **Backface Color**.
 
 Now open the `MatTemplet0000` in UE4:
 
