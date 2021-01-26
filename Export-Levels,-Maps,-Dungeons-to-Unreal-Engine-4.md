@@ -47,7 +47,7 @@ RE won't export:
 # GMP lookup
 The maps are stored in GMP packages in `S1Game\CookedPC\Art_Data\Maps\`. Some GMP names are not very obvious, so I made a list with the in-game names here: [Map names](https://github.com/VenoMKO/RealEditor/wiki/Map-names). Some old GMP names from the list do not exist in the 64-bit client but may be added in the future by BHS.
 
-> Tip: You can open a GPK or GMP by its name. In any package window press **File** -> **Open by name...** and type the package name.
+> **Tip:** You can open a GPK or GMP by its name. In any package window press **File** -> **Open by name...** and type the package name.
 
 When you open a GMP, RE finds and selects the persistent level automatically. You can press **Preview** to check if the GMP is the one you are looking for. RE won't show you terrain, and there will be some missing textures or wrong colors, but this should be enough to recognize the level.
 
@@ -97,9 +97,9 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 * * Export collisions - save convex collisions.
 * * Export lightmap UVs - self-explanatory.
 
-> Tip: To get exact level coordinates set **Global scale** to "1.0".
+> **Tip:** To get exact level coordinates set **Global scale** to "1.0".
 
-> Tip: this guide shows how to export all streaming levels to a single persistent level. If you want to create a proper level streaming, you would want to enable the **Split T3D** option to group actors.
+> **Tip:** this guide shows how to export all streaming levels to a single persistent level. If you want to create a proper level streaming, you would want to enable the **Split T3D** option to group actors.
 
 Press **Export** and wait for RE to complete. Any error will be saved to the `Errors.txt` file in the destination folder.
 
@@ -225,7 +225,7 @@ Here is an example of a simple 4-layered material:
 
 ![Screenshot](https://64.media.tumblr.com/db5905b0796d8350c99d8d7c7945c7ea/6fac65c3eb37f323-61/s1280x1920/de7791a882779f0bb8d8f885ceecaab4c30e8390.jpg)
 
-> Tip: you might need a masked version of this material. Create a copy of the material with the **Masked** blend mode and add a **Landscape Visibility Mask** to the material's **Opacity Mask** input.
+> **Tip:** you might need a masked version of this material. Create a copy of the material with the **Masked** blend mode and add a **Landscape Visibility Mask** to the material's **Opacity Mask** input.
 >
 > ![Screenshot](https://64.media.tumblr.com/ed3fdbe091ce4de071749615dde88ed9/fde9f286e2b65111-79/s540x810/5b5a83912dae6d156900a7de14d68a46d1c7c1b9.jpg)
 
@@ -263,7 +263,7 @@ Right-click the second layer and press **Import from file**. In the navigation d
 
 ![Screenshot](https://64.media.tumblr.com/430989287d1a9f4bbeff6cf766af4bc2/64a003b9fecf6540-d1/s1280x1920/ca12b7b1ee3898eb60f77ef475389ae05b562c85.jpg)
 
-> Tip: If your landscape has gray checkboard squares, your material ran out of texture sampler slots. Open the material and change **Sampler Source** of every texture sampler to **Shared: Wrap**. This will free some sampler slots.
+> **Tip:** If your landscape has gray checkboard squares, your material ran out of texture sampler slots. Open the material and change **Sampler Source** of every texture sampler to **Shared: Wrap**. This will free some sampler slots.
 
 ### Import visibility maps
 Some terrains should have hidden parts or holes. RE generates a `VisibilityMap.png` for every terrain with transparency.
@@ -276,7 +276,7 @@ If any of your terrains have such maps, you'll need to:
 
 ![Screenshot](https://64.media.tumblr.com/38f9c233c4c7731ce4dd6a0a4b26e07a/fde9f286e2b65111-ee/s1280x1920/03866a2b410bcb98eacc26fc71db134785ff4ff8.jpg)
 
-> Tip: If after importing a visibility map, the terrain has black squares along the border, switch to paint mode, fill the first layer, and reimport weight maps.
+> **Tip:** If after importing a visibility map, the terrain has black squares along the border, switch to paint mode, fill the first layer, and reimport weight maps.
 >
 >![Screenshot](https://64.media.tumblr.com/62902e5eaf2e394c71779865bc7cf923/ac5804a534662ae3-ee/s1280x1920/38f0b6cc3e03b8e41e557286eb4df90a79a20be4.jpg)
 
@@ -288,7 +288,7 @@ Now you should see something like this:
 > Skip this step if you don't have the `ComplexCollisions.txt` file in your export folder.
 
 Open the `MyExportFolder\ComplexCollisions.txt` in any text editor. This file contains a list of meshes that need complex collisions.
-Find each mesh from the file. And change these properties:
+Find each mesh from the file in UE4 **Content Browser**, and change these properties:
 * Collision > Collision Complexity - Use Complex Collisions As Simple
 * Collision > Customized Collision - Enable
 
@@ -298,7 +298,7 @@ Find each mesh from the file. And change these properties:
 1. Click on the RE Plugin icon and select the **Import actors...** menu.
 2. In the dialog, select a *.T3D file.
 
-> Unreal Editor may freeze for a few seconds or even minutes, depending on the level. Importing light actors may take up to 15 minutes. Give UE some time.
+> **Tip:** Unreal Editor may freeze for a few seconds or even minutes, depending on the level. Importing light actors may take up to 15 minutes. Give UE some time.
 
 Repeat this for every T3D file in your export folder. **Make sure you don't import the same file twice!**
 
@@ -355,11 +355,11 @@ Keep in mind that UE4 does not support a normal map compression with an alpha ch
 
 You don't need to recreate the exact copy of the material. Create one that looks good for you.
 
-> Tip: Some materials have none-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
+> **Tip:** Some materials have none-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
 >
 > ![Screenshot](https://64.media.tumblr.com/29458f565d6ae383b161097cdd84a7fa/1121a24083e01458-01/s400x600/f0d6627d9112d31ec0901d505c592a85f3d9da6a.jpg)
 >
-> Tip: Tera has copies of the same material in different packages. You can check if they are equal and copy-paste material expressions between these materials to save time.
+> **Tip:** Tera has copies of the same material in different packages. You can check if they are equal and copy-paste material expressions between these materials to save time.
 
 # Speed Trees
 > Skip this step if you don't have Speed Trees.
