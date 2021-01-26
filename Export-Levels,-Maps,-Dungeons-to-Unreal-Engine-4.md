@@ -330,7 +330,7 @@ Hover your mouse cursor on the `MatTemplet0000` in **Content Browser**. You will
 
 ![Screenshot](https://64.media.tumblr.com/ad0015fcf954e5c9e57fcbe747eb9260/8c3fe55e62bccb6b-79/s640x960/a54e7d82214ca9cb629bbec126f048436734b091.jpg)
 
-There is **Path** parameter: `/Game/S1Game/S1_MI/Mat`.
+There is a **Path** attribute: `/Game/S1Game/S1_MI/Mat`. Use it to find Tera material.
 
 RE creates all objects in such a way that you can find original objects in Tera. If you ignore the `/Game/S1Game` part of the path, you get Tera path `/S1_MI/Mat` plus object name `MatTemplet0000`.
 
@@ -355,7 +355,7 @@ Keep in mind that UE4 does not support a normal map compression with an alpha ch
 
 You don't need to recreate the exact copy of the material. Create one that looks good for you.
 
-> **Tip:** Some materials have none-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
+> **Tip:** Some materials have non-opaque blending(Masked, Translucent, etc.). RE shows this info in the **Properties** panel:
 >
 > ![Screenshot](https://64.media.tumblr.com/29458f565d6ae383b161097cdd84a7fa/1121a24083e01458-01/s400x600/f0d6627d9112d31ec0901d505c592a85f3d9da6a.jpg)
 >
@@ -390,7 +390,7 @@ You will need to create interp animations for each of these actors. To find acto
 
 ![Screenshot](https://64.media.tumblr.com/65c2683d8006d7d6b6d3ccd823929076/80e237bbc62a067e-f3/s2048x3072/a9b0b988f0cc3638eacc40eed751e84b1856ddb6.jpg)
 
-You can see the **Physics** parameter in the **Properties** panel on the right. This parameter describes the animation type. In this case, it is **Rotating**. And below there is a property called **Rotation Rate**. This property is shown in internal UDK angles. To convert these values to Euler angles use this formula: Value x (180 / 32768). For example 218 x (180 / 32768) = 1.197. This value is the rotation rate you want to use in UE4. Now create a blueprint that will rotate your actor at this rate.
+You can see the **Physics** parameter in the **Properties** panel on the right. This parameter describes the animation type. In this case, it is **Rotating**. And below there is a property called **Rotation Rate**. This property is shown in internal UDK angle values. To convert these values to Euler angles use this formula: Value x (180 / 32768). For example 218 x (180 / 32768) = 1.197. This value is the rotation rate you want to use in UE4. Now you can create a blueprint that will rotate your actor at this rate.
 
 # Result and what to do next
 
@@ -418,3 +418,12 @@ From here you would want to fix lights since they work differently in UE4. Also,
 
 * Exported level coordinates are different from the `DataCenter.bin` or server's `Datasheet` folder
 * * Set **Global Scale** to "1.0" in the **Level Export Options** window.
+
+* Landscape has some parts that are hidden in the game
+* * You forgot to import a VisiblityMap for this terrain. [Import visibility maps](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-visibility-maps)
+
+* Landscape has a few gray squares
+* * Your material ran out of Texture Sampler sockets. Change **Sampler Source** to **Shared: Wrap** for every Texture Sample in your material.
+
+* Objects have no transparency
+* * Set the correct **Blend Mode**(i.e. Masked). You can find the correct value the same way as described here: [Converting UDK materials to UE4](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#converting-udk-materials-to-ue4).
