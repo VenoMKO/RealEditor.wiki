@@ -426,4 +426,4 @@ From here you would want to fix lights since they work differently in UE4. Also,
 * * Your material ran out of Texture Sampler sockets. Change **Sampler Source** to **Shared: Wrap** for every Texture Sample in your material.
 
 * Objects have no transparency
-* * Set the correct **Blend Mode**(i.e. Masked). You can find the correct value the same way as described here: [Converting UDK materials to UE4](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#converting-udk-materials-to-ue4).
+* * Set the correct **Blend Mode**(i.e. Masked) for your material. You can find it the same way as described here: [Converting UDK materials to UE4](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#converting-udk-materials-to-ue4).
