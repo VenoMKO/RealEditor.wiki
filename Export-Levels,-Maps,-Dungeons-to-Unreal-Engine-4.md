@@ -36,7 +36,7 @@ When you open a GMP, RE finds and selects the persistent level automatically. Yo
 Press **Export**. You'll see a window with different settings. Select an empty destination folder and set up the desired options.
 > Destination folder **must** be empty. Alternatively, check the **Override files** option.
 
-![Screenshot](https://64.media.tumblr.com/2a0554e1f3f35704340594190296300a/b8db74557c4102c1-09/s2048x3072/c80b9edddcf8529cce74cc31f7e36109fc8cd3f4.jpg)
+![Screenshot](https://64.media.tumblr.com/be2b3423cb9053a68216b9c6544b737d/37f893c01cd537e2-f6/s2048x3072/dac6204a12ec193950fd2adc53550333a682fb81.png)
 
 ### Actors:
 
@@ -56,6 +56,7 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 ### Options:
 
 * General
+* * Global scale - RE will scale exported level by this value.
 * * Override files - allow RE to overwrite existing files in the destination folder.
 * * Make all visible - remove Hidden flag from actors.
 * * Split T3D - group actors from streamed levels to individual files.
@@ -75,6 +76,8 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 * * Export MLODs - save MLOD actors.
 * * Export collisions - save convex collisions.
 * * Export lightmap UVs - self-explanatory.
+
+> Tip: To get exact level coordinates set **Global scale** to "1.0".
 
 > Tip: this guide shows how to export all streaming levels to a single persistent level. If you want to create a proper level streaming, you would want to enable the **Split T3D** option to group actors.
 
