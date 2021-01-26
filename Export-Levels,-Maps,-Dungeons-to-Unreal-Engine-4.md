@@ -408,6 +408,7 @@ From here you would want to fix lights since they work differently in UE4. Also,
 
 * Some actors with multiple materials have odd textures.
 * * Find the actor in RE and check it's **Materials** property. Change your materials accordingly.
+* * Make sure the object's Normal map uses **Normalmap(DXT5, BC5 on DX11)** compression. Also, check that Material samples Normal Map as **Normal** texture.
 
 * Missing collisions
 * * Make sure actors don't have **No Collisions** profile in UE4. If they do, Tera level artists disabled collisions for that object. If not, make sure you've created all Complex Collisions from the `ComplexCollisions.txt`.
