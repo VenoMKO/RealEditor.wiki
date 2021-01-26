@@ -217,7 +217,7 @@ You will need to create layer blended materials for your terrain actors. Go thro
 
 > I prefer to have multiple template materials with custom layers count, e.g., `Terrain5L`, `Terrain6L`, etc. All templates share the same layer naming scheme: `Layer_N`. This makes texturing much more straightforward, and I don't need to create new materials for each map/level.
 
-Your material needs a scaler parameter that will multiply landscape coordinates. Create this parameter for each layer. The result of multiplication must be divided by 4 (scaling difference between Tera Online and UE4). Here is an example:
+Your material needs a scalar parameter that will multiply landscape coordinates. Create this parameter for each layer. The result of multiplication must be divided by 4 (scaling difference between Tera Online and UE4). Here is an example:
 
 ![Screenshot](https://64.media.tumblr.com/88334173c1fd4b3a3a8da79238cf751c/6fac65c3eb37f323-9f/s540x810/d1774740e6dc8f35c9f32ed358f18447f3b3e11c.jpg)
 
