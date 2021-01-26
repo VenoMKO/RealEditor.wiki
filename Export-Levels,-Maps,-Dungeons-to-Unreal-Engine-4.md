@@ -401,7 +401,7 @@ From here you would want to fix lights since they work differently in UE4. Also,
 # Troubleshooting
 
 * Errors in the Errors.txt like `Error! Failed to load streamed level: SomeName.gmp!`
-* * Check if the particular file exists. If it does, export it separately to a different folder. If the gmp does not exist, ignore this error.
+* * Check if the particular file exists. If it does, export it separately to a different folder. If the GMP does not exist, ignore the error.
 
 * Some actors are misplaced or clipping.
 * * Check these objects in Tera. If they are OK in-game, send me the GMP name.
@@ -416,5 +416,5 @@ From here you would want to fix lights since they work differently in UE4. Also,
 * Exported level is too big/small
 * * Use the **Global Scale** option in the export options to adjust the level scale.
 
-* Exported level has wrong coordinates than in a DataCenter.bin
+* Exported level coordinates are different from the `DataCenter.bin` or server's `Datasheet` folder
 * * Set **Global Scale** to "1.0" in the **Level Export Options** window.
