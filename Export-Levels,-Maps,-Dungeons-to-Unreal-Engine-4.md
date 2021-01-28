@@ -97,7 +97,7 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 * * Export collisions - save convex collisions.
 * * Export lightmap UVs - self-explanatory.
 
-> **Tip:** To get exact level coordinates set **Global scale** to "1.0".
+> **Tip:** To preserve original coordinates set **Global scale** to "1.0".
 
 > **Tip:** this guide shows how to export all streaming levels to a single persistent level. If you want to create a proper level streaming, you would want to enable the **Split T3D** option to group actors.
 
