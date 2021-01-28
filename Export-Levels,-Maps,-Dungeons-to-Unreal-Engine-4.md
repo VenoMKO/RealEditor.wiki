@@ -90,7 +90,7 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 * * Force dynamic shadows - enable dynamic shadows for actors that have this option off.
 * Terrains
 * * Resample Terrain - scale-up terrains heightmap to match weightmaps resolution.
-* * Split weightmaps - save weightmaps to individual files.
+* * Split weightmaps - save weightmaps to individual files. If unchecked RE will export splat maps instead.
 * Models
 * * Export LODs - save static mesh LODs(you will need to configure LOD distances in UE4).
 * * Export MLODs - save MLOD actors.
