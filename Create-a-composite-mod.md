@@ -29,6 +29,7 @@ If you need to import more textures(e.g., `PC_Event_29_F_B_diff`, `PC_Event_29_F
 
 ### 5. Importing
 If you have a lot of search results, you may want to enable the **Generate TFC** checkbox. This feature collects texture duplicates to a single TFC file to reduce mod file size. TMM v1.10 or greater is required to install mods with embedded TFC.
+> **Important!** If you experience game crashes, try to disable **Generate TFC**.
 
 Press the **Continue** button and select a folder to save modded GPKs to.
 
