@@ -27,4 +27,4 @@ RE saves all models as an FBX file. This format is supported by most common 3D e
 
 ![Screenshot](https://64.media.tumblr.com/b2236c14bb44461b40d620754018dbbe/432dd30a69707c63-35/s1280x1920/bce766b82205675d6ba8bb8c0acb0f8f34e44ce9.jpg)
 
-![Screenshot3](https://64.media.tumblr.com/7b79efddb173890d52c945a3d6349a22/d0a200a26a1c58e0-a2/s1280x1920/f05afc681e3b29eee5aa57e2f47ccbd760922f45.jpg)
+![Screenshot3](https://i.gyazo.com/5a14675dd579e9aa602e6f19b20fb750.png)
