@@ -9,29 +9,22 @@ You can find Skeletal meshes in `Skel` folders. Static meshes live in `SM` folde
 
 * A valid mesh has a blue box icon in the object navigator and the `SkeletalMesh` or `StaticMesh` class. If your skeletal model is displayed as a single quad or triangle, you are trying to export a reference skeleton. Check a model without a `Bone` in its name(e.g., `Popori_F_Bone_skel` -> `Popori_F_skel`).
 
-![Screenshot2](https://64.media.tumblr.com/f60db765a43e0879fcb5ffef709d1b90/6986bd27821ce1e6-56/s2048x3072/8a47593147ff7404c77b0d4e615d1463a729bb4f.jpg)
+![Screenshot2](https://64.media.tumblr.com/ea767ae47bbe08ade3d04446cabb56a0/432dd30a69707c63-0c/s1280x1920/0caf82719971e4f1dc42913edb187336b720ec1f.jpg)
 
 ### 2. Export the mesh
 
-Press the **Export** button. 
-Skeletal meshes have two options:
-* Export rigged geometry - this option will save a rigged model with its skeleton and a bind pose.
-* Export geometry - this option saves geometry only.
+Press the **Export** button:
+* **Geometry and weights** - this option will save a rigged model with its skeleton and a bind pose.
+* **Only geometry** - this option saves geometry only.
+* Scale - scale factor of the 3D model.
+* Export textures - this option exports all textures related to the 3D model.
 
-Static meshes have no options available since they don't have a rig.
+![Screenshot](https://64.media.tumblr.com/4ad7bbffb2afe5a520f35811bb8bca1e/432dd30a69707c63-08/s1280x1920/ca8ea45f0f8062075fadbbd352de3bba63a0d644.png)
 
 ### 3. Open the exported model
 
-RE saves all models as an FBX file. It's supported by most 3D editors such as Blender, 3ds Max, Maya, etc. The model includes UVs, original normals, tangents, and binormals.
+RE saves all models as an FBX file. This format is supported by most common 3D editors such as Blender, 3ds Max, Maya, etc. The model includes UVs, original normals, tangents, and binormals.
+
+![Screenshot](https://64.media.tumblr.com/b2236c14bb44461b40d620754018dbbe/432dd30a69707c63-35/s1280x1920/bce766b82205675d6ba8bb8c0acb0f8f34e44ce9.jpg)
 
 ![Screenshot3](https://64.media.tumblr.com/7b79efddb173890d52c945a3d6349a22/d0a200a26a1c58e0-a2/s1280x1920/f05afc681e3b29eee5aa57e2f47ccbd760922f45.jpg)
-
-### 4. Export textures
-
-To export all textures used by the mesh, open the FBX file, and check a list of the model materials (Maya: Windows->Rendering editors->Hypershade).
-
-![Screenshot4](https://64.media.tumblr.com/d2b1c8713a4b0f4e438210c602fd349e/102d8daaf9380a36-c9/s2048x3072/07e15c50176fbe23cdd878eef798cab948d148f3.jpg)
-
-In the screenshot, there is one mesh material, `UnderWear00_Popori_F_MI_1`. Find this material in a GPK file and check the **Texture Parameter Values** property. This property contains a list of all texture parameters of the material. To export a texture, click on a **Parameter Value** field and press the **...** button. In the opened window, click the **Show** button. Press **Export** in the texture editor.
-
-![Screenshot5](https://64.media.tumblr.com/2ab17d33464be76f3caec77c62729ebc/491474ac4a45c335-bc/s2048x3072/272df3c4c9ff37f8c62915877b942e7cb1987bf0.jpg)
