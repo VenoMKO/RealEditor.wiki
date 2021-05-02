@@ -40,8 +40,6 @@ On the right side of the window, there is a properties list. It contains various
 * SkeletalMesh: a 3D mesh capable of animation(e.g., NPCs, costumes)
 * Texture2D: a texture/image object
 
-**Export/Import**
-
 ## [Wiki](https://github.com/VenoMKO/RealEditor/wiki)
 * [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
