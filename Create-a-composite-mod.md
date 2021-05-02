@@ -3,7 +3,7 @@
 
 > Before you begin, if you have composite mods installed, you may want to close RE and turn the mods off in the TMM.
 
-> **You can watch a video with all the following steps on YouTube: [link](https://youtu.be/VWC2iVU--pc)**
+> **You can watch a video with all the following steps on YouTube:** [![YouTube video](https://64.media.tumblr.com/557f8d7946e81662a10069680f6f6b23/fdf50159a778fdbb-08/s2048x3072/f9c3b1eaa3fb0b00c12a81e7210a8b68e34f1ea3.jpg)](https://youtu.be/VWC2iVU--pc "YouTube video")
 
 ### 1. Create a dump of composite packages(ObjectDump.txt)
 You don't need to repeat this step for every mod, but you may need to do this after Tera updates.
