@@ -23,7 +23,7 @@ Press the **Export** button:
 
 ### 3. Open the exported model
 
-RE saves all models as an FBX file. This format is supported by most common 3D editors such as Blender, 3ds Max, Maya, etc. The model includes UVs, original normals, tangents, and binormals.
+RE saves all models as an FBX file. This format is supported by most common 3D editors such as 3ds Max, Maya, Blender, etc. The model includes UVs, normals, tangents, and binormals.
 
 ![Screenshot](https://64.media.tumblr.com/b2236c14bb44461b40d620754018dbbe/432dd30a69707c63-35/s1280x1920/bce766b82205675d6ba8bb8c0acb0f8f34e44ce9.jpg)
 
