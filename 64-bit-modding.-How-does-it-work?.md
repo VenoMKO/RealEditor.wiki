@@ -8,11 +8,9 @@ I bet you have seen 200+Mb files in the CookedPC folder. BHS developers collecte
 
 RE allows you to extract composite packages and save them as separate files. You can mod these files and patch CompositePackageMapper.dat the way that Tera will load your modded packages instead of originals.
 
-This solution gives you freedom of naming mod GPKs the way you like, and as a bonus, you will always have unmodded package backups. The only modded file would be CompositePackageMapper.dat. So if something goes wrong, you can restore that small file, and your client is like a new one.
+This solution gives you the freedom of naming mod GPKs the way you like, and as a bonus, you will always have unmodded package backups. The only modded file would be CompositePackageMapper.dat. So if something goes wrong, you can restore that small file, and your client is like a new one.
 
-There are some downsides tho. For starters, any Tera update that involves new client files will override your CompositePackageMapper.dat file disabling all modes at once. Also, mod users will have to patch offsets to install your mods, which is not great, considering they had simple renaming problems.
-
-Starting RE v.1.00 you don't need to patch anything to install a mod. [TMM](https://github.com/VenoMKO/TMM#tmm-tera-mod-manager) will do it automatically. Just a few clicks and mod is installed.
+### **Starting from Real Editor version 1.00 you don't need to patch anything to install a mod. [TMM](https://github.com/VenoMKO/TMM#tmm-tera-mod-manager) will do it automatically. Just a few clicks and the mod is installed. After Tera's update, you might need to start TMM to re-apply mods to your CompositePackageMapper.dat file.**
 
 **Engine changes**
 
