@@ -187,7 +187,7 @@ RE Plugin will assign correct materials to the imported assets.
 # Landscape aka Terrain
 > Skip this step if you don't have a `Terrains` folder in your export folder.
 
-Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its folder(e.g., `Terrain_7`):
+Terrain information is exported to a separate folder for each GMP file(e.g., `VK_4258`). Since one GMP can host multiple terrains, Real Editor saves each terrain into its own folder(e.g., `Terrain_7`):
 1. `MyExportFolder\Terrains\VK_4258\Terrain_7\HeightMap.png` - heightmap used to create the geometry of the terrain named `Terrain_7` from the `VK_4258.gmp`.
 2. `MyExportFolder\Terrains\VK_4258\Terrain_7\VisibilityMap.png` - visibility map for this terrain. It is optional.
 3. `MyExportFolder\Terrains\VK_4258\Terrain_7\WeightMaps\` - weight maps for each layer of the terrain.
