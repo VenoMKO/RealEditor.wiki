@@ -53,7 +53,7 @@ When you open a GMP, RE finds and selects the persistent level automatically. Yo
 
 # Export configuration
 
-Press **Export**. You'll see a window with different settings. Select an empty destination folder and set up the desired options.
+Press **Export**. You'll see a window with various settings. Select an empty destination folder and set up the desired options.
 > Destination folder **must** be empty. Alternatively, check the **Override files** option.
 
 ![Screenshot](https://64.media.tumblr.com/be2b3423cb9053a68216b9c6544b737d/37f893c01cd537e2-f6/s2048x3072/dac6204a12ec193950fd2adc53550333a682fb81.png)
