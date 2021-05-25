@@ -58,6 +58,8 @@ Open the `rig.fbx` file and add your custom geometry from the `geometry.fbx`. Yo
 ### 6. Import the model
 Press the **Import** button in the RE and open the `custom.fbx`. Default options should be fine.
 
+![options](https://64.media.tumblr.com/a9a5995815c460320dd5afe45ba37932/cc3c01950f345095-d0/s250x400/d778a6a004dc2774ede46f82715bdbec2d767d8c.jpg)
+
 ### 7. Material mapping
 A few clarifications:
 1. 3D models don't know anything about textures. Instead, models use materials(shaders) and these materials handle textures.
