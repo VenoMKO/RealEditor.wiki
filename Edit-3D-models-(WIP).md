@@ -8,6 +8,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 **1. 3D model must consist of triangles**
 
 **2. Each vertex must have only 1 UV coordinate**
+> To fix the issue you need to cut the mesh along the UV edge.
 
 ![uvs](https://64.media.tumblr.com/7f3681acc2fffc580b1349ac2880086f/1e168b5c0de35be6-e1/s1280x1920/301a7c4ab49f2512e17585a822587c3c80232029.jpg)
 
