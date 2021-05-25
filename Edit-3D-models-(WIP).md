@@ -1,4 +1,4 @@
-> Since RE v.1.80 you can edit **skeletal meshes**(i.e., costumes, NPC, etc.). Static meshes like weapons are not supported yet.
+> Since RE **v.1.80** you can edit **skeletal meshes**(i.e., costumes, NPC, etc.). Static meshes like weapons are not supported yet.
 
 # Work In Progress - the guide is not complete yet
 
