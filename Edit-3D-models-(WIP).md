@@ -19,10 +19,10 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 Use the first step of this guide to find your skeletal mesh object: [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
 
 ### 2. Export the rig
-Press the Export button and select the option **Geometry, and weights**. Set scale to 1.0. Save the model as a `rig.fbx` file.
+Press the **Export** button and select the option **Geometry and weights**. Set **Scale** to 1.0. Save the model as a `rig.fbx` file.
 
 ### 3. Export the model
-Press the Export button again and select the option **Only geometry**. Set scale to 1.0 and save the model as a `geometry.fbx` file.
+Press the **Export** button again and select the option **Only geometry**. Set **Scale** to 1.0 and save the model as a `geometry.fbx` file.
 
 ### 4. Edit the geometry
 Open the `geometry.fbx` file in a 3D modeling tool of your choice and do your changes.
