@@ -2,9 +2,9 @@
 
 # Work In Progress - the guide is not complete yet
 
-Please, note, that editing a skeletal mesh requires its re-rigging. The rigging topic is way too big and can't be covered by this guide., but there are tons of various guides online for different 3D editing programs.
+Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately, the rigging topic is way too big and can't be covered by this guide. However, there are tons of various guides online for different 3D editing programs.
 
-**Requirements for a 3D model:**
+### Requirements for a 3D model:
 1. 3D model must consist of triangles
 2. Each vertex must have only 1 UV coordinate
 3. All geometry parts of a 3D model must be merged into a single logical node (except the skeleton)
@@ -13,3 +13,31 @@ Please, note, that editing a skeletal mesh requires its re-rigging. The rigging 
 4. Skeleton must be exported by RE with the scale set to 1.0
 5. Skeleton must be in a bind pose. (RE creates one when you export a model with weights)
 6. The Dummy_root bone of costumes and NPCs should not have weights
+
+### 1. Locate your skeletal mesh
+Use the first step of this guide to find your skeletal mesh object: [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
+
+### 2. Export the rig
+Press the Export button and select the option **Geometry, and weights**. Set scale to 1.0. Save the model as a `rig.fbx` file.
+
+### 3. Export the model
+Press the Export button again and select the option **Only geometry**. Set scale to 1.0 and save the model as a `geometry.fbx` file.
+
+### 4. Edit the geometry
+Open the `geometry.fbx` file in a 3D modeling tool of your choice and do your changes.
+
+### 5. Rig your model
+Open the `rig.fbx` file and add your custom geometry from the `geometry.fbx`. You can try to transfer weights from old geometry to a new one, or just delete the original model that came with the `rig.fbx`. Save the file as a `custom.fbx`. Make sure you turn on options to save/export normals, tangents, and binormals.
+
+### 6. Import the model
+Press the import button in the RE and open the `custom.fbx`. Default options should be fine.
+
+### 7. Material mapping
+A few clarifications:
+1. 3D models don't know anything about textures. Instead, models use materials(shaders) and these materials handle textures.
+2. Materials are assigned to so-called "material sockets" of the 3D model object.
+
+If your model requires more materials you need to copy/dup them and press the **Add** button to add materials.
+To change the material mapping select a row and hit enter. Select matching material in the popup list.
+
+
