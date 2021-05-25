@@ -31,7 +31,7 @@ Open the `geometry.fbx` file in a 3D modeling tool of your choice and do your ch
 Open the `rig.fbx` file and add your custom geometry from the `geometry.fbx`. You can try to transfer weights from old geometry to a new one, or just delete the original model that came with the `rig.fbx`. Save the file as a `custom.fbx`. Make sure you turn on options to save/export normals, tangents, and binormals.
 
 ### 6. Import the model
-Press the import button in the RE and open the `custom.fbx`. Default options should be fine.
+Press the **Import** button in the RE and open the `custom.fbx`. Default options should be fine.
 
 ### 7. Material mapping
 A few clarifications:
