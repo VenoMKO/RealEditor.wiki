@@ -9,10 +9,11 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 2. Each vertex must have only 1 UV coordinate
 3. All geometry parts of a 3D model must be merged into a single logical node (except the skeleton)
 4. Texture coordinates must be in the first UV channel
-3. Rig must use classic linear skin with up to 4 bones/weights per vertex
-4. Skeleton must be exported by RE with the scale set to 1.0
-5. Skeleton must be in a bind pose. (RE creates one when you export a model with weights)
-6. The Dummy_root bone of costumes and NPCs should not have weights
+5. Rig must use classic linear skin with up to 4 bones/weights per vertex
+6. Skeleton must be exported by RE with the scale set to 1.0
+7. All active bones from the imported skeleton must exist in the GPK 3D model
+8. Skeleton must be in a bind pose. (RE creates one when you export a model with weights)
+9. The Dummy_root bone of costumes and NPCs should not have weights
 
 ### 1. Locate your skeletal mesh
 Use the first step of this guide to find your skeletal mesh object: [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
