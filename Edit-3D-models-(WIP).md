@@ -5,15 +5,40 @@
 Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately, the rigging topic is way too big and can't be covered by this guide. However, there are tons of various guides online for different 3D editing programs.
 
 ### Requirements for a 3D model:
-1. 3D model must consist of triangles
-2. Each vertex must have only 1 UV coordinate
-3. All geometry parts of a 3D model must be merged into a single logical node (except the skeleton)
-4. Texture coordinates must be in the first UV channel
-5. Rig must use classic linear skin with up to 4 bones/weights per vertex
-6. Skeleton must be exported by RE with the scale set to 1.0
-7. All active bones from the imported skeleton must exist in the GPK 3D model
-8. Skeleton must be in a bind pose. (RE creates one when you export a model with weights)
-9. The Dummy_root bone of costumes and NPCs should not have weights
+**1. 3D model must consist of triangles**
+
+**2. Each vertex must have only 1 UV coordinate**
+
+![uvs](https://64.media.tumblr.com/7f3681acc2fffc580b1349ac2880086f/1e168b5c0de35be6-e1/s1280x1920/301a7c4ab49f2512e17585a822587c3c80232029.jpg)
+
+**3. All geometry parts of a 3D model must be merged into a single logical node (except the skeleton)**
+
+![parts](https://64.media.tumblr.com/4d6735736fb4f59ae3ac16a2ccda757d/1e168b5c0de35be6-a5/s1280x1920/a03a4d81f024b6d3fc1ffde5bdc17a067db5b383.jpg)
+
+**4. Texture coordinates must be in the first UV channel**
+
+**5. Rig must use classic linear skin with up to 4 bones/weights per vertex**
+
+**6. Skeleton must be exported by RE with the scale set to 1.0**
+
+**7. All active bones from the imported skeleton must exist in the GPK 3D model**
+> This is a temporary limitation. I am working on a workaround.
+
+![bones1](https://64.media.tumblr.com/7fd98be096cc03923f4efe912fb0860a/24e6f96c988d1c5c-7a/s540x810/6381cc2a36f987b4c9b368858da3a2f080b09681.jpg)
+
+![bones2](https://64.media.tumblr.com/3f5f94b4737afd90383e0be6d33fff99/24e6f96c988d1c5c-47/s540x810/3a2942eba360ec474cd4e16f392182bf58c2048a.jpg)
+
+![bones3](https://64.media.tumblr.com/93ed6876d8251cfce638a18e2ff4e5aa/24e6f96c988d1c5c-8f/s540x810/8079cf8e40e28678db946eafaa1f3801bfc230f4.jpg)
+
+**8. Skeleton must be in a bind pose. (RE creates one when you export a model with weights)**
+
+**9. The Dummy_root bone of costumes and NPCs should not have weights**
+
+***
+
+
+## Guide
+How to edit a skeletal mesh:
 
 ### 1. Locate your skeletal mesh
 Use the first step of this guide to find your skeletal mesh object: [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
