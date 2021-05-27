@@ -46,3 +46,15 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 
 If your model requires more materials you need to copy/dup them and press the **Add** button to add materials.
 To change the material mapping select a row and hit enter. Select matching material in the popup list.
+
+# How to add new materials
+
+**1. Prepare all textures(diffuse, specular, normal, etc.)**
+
+**2. Right-click a package(folder) in the object navigator and press **Add** -> **Texture**.**
+
+> To import a normal map, make sure you've unchecked the **SRGB** flag, and check the **Normal** checkbox.
+
+**3. Find a suitable material instance in any composite package and copy it to your composite GPK. When mapping objects, select your textures from the previous step.**
+
+> Pay attention to the **Parent** property of material instances. This property specifies a parent material of the material instance and affects it's behaviour like if the object has transparency or it's translucent, emissive, you name it.
