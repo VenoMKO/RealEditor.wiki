@@ -1,7 +1,5 @@
 > Since RE **v.1.80** you can edit **skeletal meshes**(i.e., costumes, NPC, etc.). Static meshes like weapons are not supported yet.
 
-# Work In Progress - the guide is not complete yet
-
 Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately, the rigging topic is way too big and can't be covered by this guide. However, there are tons of various guides online for different 3D editing programs.
 
 ### Requirements for a 3D model:
