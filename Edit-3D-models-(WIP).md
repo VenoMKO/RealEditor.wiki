@@ -39,10 +39,11 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 
 
 ## Guide
-How to edit a skeletal mesh:
+In this guide, I am going to make one of my old modes from 2015 which replaces "Flapping White Butterfly Wings" with the Darkan wings.
 
 ### 1. Locate your skeletal mesh
-Use the first step of this guide to find your skeletal mesh object: [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
+Use the first step of this guide to find your skeletal mesh object: [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model). I am using the `Acc_227.gpk` for this guide. In the `Skel` folder find the object and press the **Source** or **Original** button.
+> If see an error, press **Windows** -> **Settings** and click the **Rebuild Cache** button. If this won't help, close RE, open TMM, press **Restore original .dat**, and try again.
 
 ### 2. Export the rig
 Press the **Export** button and select the option **Geometry and weights**. Set **Scale** to 1.0. Save the model as a `rig.fbx` file.
@@ -52,6 +53,7 @@ Press the **Export** button again and select the option **Only geometry**. Set *
 
 ### 4. Edit the geometry
 Open the `geometry.fbx` file in a 3D modeling tool of your choice and do your changes.
+> To get the Darkan wings I opened the `Dharkan_B.gpk`, exported the model, and cut off the wings from the body in Maya.
 
 ### 5. Rig your model
 Open the `rig.fbx` file and add your custom geometry from the `geometry.fbx`. You can try to transfer weights from old geometry to a new one, or just delete the original model that came with the `rig.fbx`. Save the file as a `custom.fbx`. Make sure you turn on options to save/export normals, tangents, and binormals.
