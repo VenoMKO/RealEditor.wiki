@@ -37,34 +37,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 
 ***
 
-
-## Guide
-In this guide, I am going to make one of my old modes from 2015 which replaces "Flapping White Butterfly Wings" with the Darkan wings.
-
-### 1. Locate your skeletal mesh
-Use the first step of this guide to find your skeletal mesh object: [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model). I am using the `Acc_227.gpk` for this guide. In the `Skel` folder find the object and press the **Source** or **Original** button.
-> If see an error, press **Windows** -> **Settings** and click the **Rebuild Cache** button. If this won't help, close RE, open TMM, press **Restore original .dat**, and try again.
-
-### 2. Export the rig
-Press the **Export** button and select the option **Geometry and weights**. Set **Scale** to 1.0. Save the model as a `rig.fbx` file.
-
-### 3. Export the model
-Press the **Export** button again and select the option **Only geometry**. Set **Scale** to 1.0 and save the model as a `geometry.fbx` file.
-
-### 4. Edit the geometry
-Open the `geometry.fbx` file in a 3D modeling tool of your choice and do your changes.
-> To get the Darkan wings I opened the `Dharkan_B.gpk`, exported the model, and cut off the wings from the body in Maya.
-
-### 5. Rig your model
-Open the `rig.fbx` file and add your custom geometry from the `geometry.fbx`. You can try to transfer weights from old geometry to a new one, or just delete the original model that came with the `rig.fbx`. Save the file as a `custom.fbx`. Make sure you turn on options to save/export normals, tangents, and binormals.
-
-### 6. Import the model
-Press the **Import** button in the RE and open the `custom.fbx`. Default options should be fine.
-
-![options](https://64.media.tumblr.com/a9a5995815c460320dd5afe45ba37932/cc3c01950f345095-d0/s250x400/d778a6a004dc2774ede46f82715bdbec2d767d8c.jpg)
-
-### 7. Material mapping
-A few clarifications:
+### A few clarifications:
 1. 3D models don't know anything about textures. Instead, models use materials(shaders) and these materials handle textures.
 2. Materials are assigned to so-called "material sockets" of the 3D model object. Each material in the FBX file is considered as a socket.
 
