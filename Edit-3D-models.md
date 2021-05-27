@@ -44,4 +44,6 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 If your model requires more materials you need to copy/dup them and press the **Add** button to add materials.
 To change the material mapping select a row and hit enter. Select matching material in the popup list.
 
+# Video guide
 
+[![YouTube video](https://64.media.tumblr.com/a11111fe545586f541562a876a4bd002/bf2a5a8b32629ef1-43/s2048x3072/218666eeaaa64ef7cdd4cac359cf89948ec0b924.jpg)](https://www.youtube.com/watch?v=QLbwkZPq-6Y "YouTube video")
