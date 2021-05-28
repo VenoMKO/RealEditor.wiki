@@ -1,4 +1,4 @@
-### Installation
+## Installation
 
 * Download the latest version in the Release section [here](https://github.com/VenoMKO/RealEditor/releases).
 * Extract the application to any location.
@@ -17,7 +17,7 @@ RE will cache your `S1Game` folder, load class packages, and decrypt mappers. Th
 
 After the Progress Window, you will be presented with an Open dialog to select a package you want to open.
 
-### Manual
+## Manual
 
 The app works in a document-based manner, where each window represents a different package.
 You can open packages via **File** -> **Open...** or by clicking a file in the Explorer window. 
@@ -27,7 +27,7 @@ Any package has a table of contents that's shown on the left side of a window an
 1. Folder with the package name: stores all objects of this package.
 2. Imports folder: a list of external dependencies required by this package.
 
-On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. Right now, these properties are changed automatically and can't be changed by a user. In the future release, they will be editable.
+On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. RE handles properties automatically, but if you need to change something keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
 
 ![](https://64.media.tumblr.com/37032ec956342597a57762e16e6e5989/261176c41b55d77b-07/s1280x1920/fa91e2a8dd2356b57df130f51c3ad21e85f8b86f.png)
 
@@ -44,7 +44,6 @@ On the right side of the window, there is a properties list. It contains various
 
 ## [Wiki](https://github.com/VenoMKO/RealEditor/wiki)
 
-***
 
 * [Create a mod(textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod(textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
