@@ -73,6 +73,14 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 ### **Error: The imported 3D model contains polygons with more than 3 vertices. Tera supports only triangular polygons.**
 * You need to triangulate your mesh. Keep in mind that after changing geometry the rig may stop working and you might need to re-rig the model.
 
+### **Custom 3D model won't appear in the game**
+* Open a package with the 3D model and press **Source**
+* Right-click the object in object navigator and press **Bulk import...**
+* If the object name has "_dup" suffix, remove it, and press **Search**
+* Press **Add** and **Continue**. Select a folder to extract GPK packages.
+* Import your 3D model to each of the extracted GPKs
+* Create a mod file with all of the modded GPKs
+
 ### **The model has black strips between UV shells**
 * The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue you need to cut your model so that each vertex will have only 1 UV. See par. 2 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
 
