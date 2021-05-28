@@ -46,14 +46,11 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 
 ***
 
+# How to add new materials
+
 ### A few clarifications:
 1. 3D models don't know anything about textures. Instead, models use materials(shaders) and these materials handle textures.
 2. Materials are assigned to so-called "material sockets" of the 3D model object. Each material in the FBX file is considered as a socket.
-
-If your model requires more materials you need to copy/dup them and press the **Add** button to add materials.
-To change the material mapping select a row and hit enter. Select matching material in the popup list.
-
-# How to add new materials
 
 **1. Prepare all textures(diffuse, specular, normal, etc.)**
 
