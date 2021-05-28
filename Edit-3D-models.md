@@ -88,4 +88,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 * Make sure you've imported the model with normals
 * Check the **Binormal sign by UV** checkbox in the import options
 * Move UV shell of the right part of the mesh to the U1.0 - U2.0 space(to the right by 1.0)
+
+### **Players, NPCs, Teleports, disappear when you come near them**
+* Your models' **Dummy_root** bone has weights. Re-rig your model so that the bone has no weights.
  
