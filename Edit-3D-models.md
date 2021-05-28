@@ -7,7 +7,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 * [Video guide](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#video-guide)
 * [Requirements for a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#requirements-for-a-3d-model)
 * [How to add materials(textures)](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#how-to-add-new-materials)
-* [Truobleshooting](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#troubleshooting)
+* [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#troubleshooting)
 
 # Video guide
 
