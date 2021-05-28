@@ -4,10 +4,10 @@ By editing, I mean that you can edit existing 3D models and import new models fr
 Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately, the rigging topic is way too big and can't be covered by this guide. However, there are tons of various guides online for different 3D editing programs.
 
 # Table of contents
-## [Video guide](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#video-guide)
-## [Requirements for a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#requirements-for-a-3d-model)
-## [How to add materials(textures)](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#how-to-add-new-materials)
-## [Truobleshooting](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#troubleshooting)
+* [Video guide](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#video-guide)
+* [Requirements for a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#requirements-for-a-3d-model)
+* [How to add materials(textures)](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#how-to-add-new-materials)
+* [Truobleshooting](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#troubleshooting)
 
 # Video guide
 
