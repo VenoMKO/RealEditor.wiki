@@ -78,7 +78,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 * Check if your model is not in a bind pose, created by RE
 
 ### Tera crashes
-* Press **Restore original .dat** in TMM and try again
+* Remove the mod from TMM, press **Restore original .dat**, add the mod, and try again
 * Crash may be caused by copy-pasting materials. Try to remove the mod, restart RE, and import the 3D model again. But don't copy-paste materials. If this helps, try to paste materials one by one.
 
 ### **Custom 3D model won't appear in the game**
