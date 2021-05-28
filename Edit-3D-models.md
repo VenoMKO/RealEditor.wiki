@@ -73,6 +73,14 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 ### **Error: The imported 3D model contains polygons with more than 3 vertices. Tera supports only triangular polygons.**
 * You need to triangulate your mesh. Keep in mind that after changing geometry the rig may stop working and you might need to re-rig the model.
 
+### **Errors regarding bone position or orientation**
+* Make sure you use the same skeleton as the target skeletal mesh
+* Check if your model is not in a bind pose, created by RE
+
+### Tera crashes
+* Press **Restore original .dat** in TMM and try again
+* Crash may be caused by copy-pasting materials. Try to remove the mod, restart RE, and import the 3D model again. But don't copy-paste materials. If this helps, try to paste materials one by one.
+
 ### **Custom 3D model won't appear in the game**
 * Open a package with the 3D model and press **Source**
 * Right-click the object in object navigator and press **Bulk import...**
