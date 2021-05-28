@@ -89,6 +89,9 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 * Import your 3D model to each of the extracted GPKs
 * Create a mod file with all of the modded GPKs
 
+### **Players, NPCs, Teleports, disappear when you come near them**
+* Your models' **Dummy_root** bone has weights. Re-rig your model so that the bone has no weights.
+
 ### **The model has black strips between UV shells**
 * The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue you need to cut your model so that each vertex will have only 1 UV. See par. 2 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
 
@@ -96,7 +99,5 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 * Make sure you've imported the model with normals
 * Check the **Binormal sign by UV** checkbox in the import options
 * Move UV shell of the right part of the mesh to the U1.0 - U2.0 space(to the right by 1.0)
-
-### **Players, NPCs, Teleports, disappear when you come near them**
-* Your models' **Dummy_root** bone has weights. Re-rig your model so that the bone has no weights.
+![img](https://64.media.tumblr.com/c402251806f490eba42ded74ac9c1a82/8034532e0d8a1e95-58/s1280x1920/8c86c3fc133c12f589c9e0694118372e90b7750d.jpg)
  
