@@ -58,3 +58,23 @@ To change the material mapping select a row and hit enter. Select matching mater
 **3. Find a suitable material instance in any composite package and copy it to your composite GPK. When mapping objects, select your textures from the previous step.**
 
 > Pay attention to the **Parent** property of material instances. This property specifies a parent material of the material instance and affects it's behaviour like if the object has transparency or it's translucent, emissive, you name it.
+
+# Troubleshooting
+
+### **Error: Your model has no skeleton/rig. Skeletal mesh must be rigged to a skeleton, exported by Real Editor.**
+* Looks like you are trying to import a static mesh to a skeletal mesh object. Export the skeletal mesh with weights and rig your model to the skeleton.
+
+### **Error: The imported FBX scene has no geometry rigged to the skeleton!**
+* The FBX file has no geometry at all, or it's not bonded to the skeleton. A skeletal mesh must have at least 1 or 2 triangles bonded to the skeleton.
+
+### **Error: The imported 3D model contains polygons with more than 3 vertices. Tera supports only triangular polygons.**
+* You need to triangulate your mesh. Keep in mind that after changing geometry the rig may stop working and you might need to re-rig the model.
+
+### **The model has black strips between UV shells**
+* The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue you need to cut your model so that each vertex will have only 1 UV. See par. 2 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
+
+### **There are seams between symmetrical parts of the model**
+* Make sure you've imported the model with normals
+* Check the **Binormal sign by UV** checkbox in the import options
+* Move UV shell of the right part of the mesh to the U1.0 - U2.0 space(to the right by 1.0)
+ 
