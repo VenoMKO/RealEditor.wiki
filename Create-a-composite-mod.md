@@ -5,6 +5,14 @@
 
 > **You can watch a video with all the following steps on YouTube:** [![YouTube video](https://64.media.tumblr.com/557f8d7946e81662a10069680f6f6b23/fdf50159a778fdbb-08/s2048x3072/f9c3b1eaa3fb0b00c12a81e7210a8b68e34f1ea3.jpg)](https://youtu.be/VWC2iVU--pc "YouTube video")
 
+
+
+### A small diagram that shows how 32-bit and 64-bit Tera works:
+Don't worry if you don't understand the 64-bit part. RE and TMM do all the heavy lifting for you.
+![Diagram](https://i.gyazo.com/8455f37a061d6b78c0c88baaf4a66c2d.jpg)
+> [Click to enlarge](https://i.gyazo.com/81ffe6e7f946850bd1ec73c197d3d709.jpg)
+
+
 ### 1. Create a dump of composite packages(ObjectDump.txt)
 You don't need to repeat this step for every mod, but you may need to do this after Tera updates.
 
