@@ -6,6 +6,7 @@
 * [Create a mod (textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod(textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 * [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
+* [Create a sound mod](https://github.com/VenoMKO/RealEditor/wiki/Export-and-Import-music-and-sounds)
 ***
 * [Export a GPK/GMP](https://github.com/VenoMKO/RealEditor/wiki/Export-a-GPK-or-GMP)
 * [Export Levels, Maps, Dungeons to Unreal Engine 4](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4)
