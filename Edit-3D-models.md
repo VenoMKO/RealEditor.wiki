@@ -1,5 +1,5 @@
 Since RE **v.1.80** you can edit **skeletal meshes**(i.e., costumes, NPC, etc.). Static meshes like weapons are not supported yet.
-> By editing, I mean that you can edit existing 3D models and import new models from other games or your own meshes.
+> By edit, I mean that you can modify existing 3D models, and import new models from other games or your own meshes.
 
 Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately, the rigging topic is way too big and can't be covered by this guide. However, there are tons of various guides online for different 3D editing programs.
 
