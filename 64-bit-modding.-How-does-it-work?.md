@@ -1,5 +1,10 @@
 > Patch 97 introduced us BHS concept of package compositing. With UDKs async loader, this gives a good performance boost but makes modding much harder.
 
+**A small diagram that shows how 32-bit and 64-bit Tera works:**
+Don't worry if you don't understand the 64-bit part. RE and TMM do all the heavy lifting for you.
+[![Diagram](https://i.gyazo.com/8455f37a061d6b78c0c88baaf4a66c2d.jpg)](https://i.gyazo.com/81ffe6e7f946850bd1ec73c197d3d709.jpg)
+> [Click to enlarge](https://i.gyazo.com/81ffe6e7f946850bd1ec73c197d3d709.jpg)
+
 **So what exactly did they do?**
 
 I bet you have seen 200+Mb files in the CookedPC folder. BHS developers collected all objects with there dependencies and put them in individual packages and glued those together. Offsets and package names were saved to the encrypted mapper file CompositePackageMapper.dat. Composites have many duplicate objects to make loads faster, but this makes it harder for us to find the item we need to mod. Mapping from old-style packages to composites is done via PkgMapper.dat. The CH folder now contains simple handles that can be used to find source objects inside the composite Hell.
