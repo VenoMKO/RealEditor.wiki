@@ -1,8 +1,8 @@
 Tera stores it's music in the `S1Game\CookedPC\Sound_Data` folder.
 
-## How to import sounds:
+## How to import sounds/How to create a sound mod:
 
-Most of the sounds require composite modding. You can use the texture guide here: [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
+Most of the sounds require composite modding. You can use the texture guide here: [Create a mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod). Most likely you will need to create a composite mod.
 
 ## How to export sounds:
 
