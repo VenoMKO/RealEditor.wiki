@@ -9,7 +9,7 @@
 
 ### A small diagram that shows how 32-bit and 64-bit Tera works:
 Don't worry if you don't understand the 64-bit part. RE and TMM do all the heavy lifting for you.
-![Diagram](https://i.gyazo.com/8455f37a061d6b78c0c88baaf4a66c2d.jpg)
+[![Diagram](https://i.gyazo.com/8455f37a061d6b78c0c88baaf4a66c2d.jpg)](https://i.gyazo.com/81ffe6e7f946850bd1ec73c197d3d709.jpg)
 > [Click to enlarge](https://i.gyazo.com/81ffe6e7f946850bd1ec73c197d3d709.jpg)
 
 
