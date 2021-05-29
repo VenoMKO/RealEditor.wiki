@@ -77,6 +77,9 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 * Make sure you use the same skeleton as the target skeletal mesh
 * Check if your model is not in a bind pose, created by RE
 
+### **RE crashes when saving a modded GPK**
+* This may happen if you didn't uncheck the **Disable texture caching** option in the **Save options** dialog.
+
 ### Tera crashes
 * Remove the mod from TMM, press **Restore original .dat**, add the mod, and try again
 * Crash may be caused by copy-pasting materials. Try to remove the mod, restart RE, and import the 3D model again. But don't copy-paste materials. If this helps, try to paste materials one by one.
