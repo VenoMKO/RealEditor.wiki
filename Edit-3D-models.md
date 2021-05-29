@@ -92,6 +92,9 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 ### **Players, NPCs, Teleports, disappear when you come near them**
 * Your models' **Dummy_root** bone has weights. Re-rig your model so that the bone has no weights.
 
+### **Parts of the model have no textures and lit with a solid color**
+* Most likely the problematic parts of the model have no UVs in the first channel. Make sure that all UVs are in the first channel, and if not, copy them to the first channel.
+
 ### **The model has black strips between UV shells**
 * The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue you need to cut your model so that each vertex will have only 1 UV. See par. 2 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
 
