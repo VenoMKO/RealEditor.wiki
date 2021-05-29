@@ -2,6 +2,7 @@
 
 ### Table of contents
 * [Installation and manual](https://github.com/VenoMKO/RealEditor/wiki/Installation-and-manual)
+***
 * [Create a mod (textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod(textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 * [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
