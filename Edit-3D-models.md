@@ -70,6 +70,10 @@ The most common material for character models is the **MatTemplate0012A**. It su
 
 > **Important!** You generally don't want to copy objects of the **Material** class! Instead, copy objects of the **Material Instances** class.
 
+You can change copied **Material Instance** textures to your own by changing its **Texture Parameters**:
+
+![MatObj](https://i.gyazo.com/87885477099e4f0c8ecc19c1f8e410f2.png)
+
 # Troubleshooting
 
 ### **Error: Your model has no skeleton/rig. Skeletal mesh must be rigged to a skeleton, exported by Real Editor.**
