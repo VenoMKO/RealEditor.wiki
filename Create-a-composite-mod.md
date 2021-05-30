@@ -21,7 +21,7 @@ Before any modding, you need to create a list of all objects stored in composite
 ![Screenshot 1](https://64.media.tumblr.com/e2c9887cf6bdc4bbcb18cd4652b832ca/b6b7e76240fd6d74-6d/s2048x3072/7e4698c3a69fb216214b9a1aaaed774dae81f412.jpg)
 
 ### 2. Create a bulk import action
-Open a GPK that contains your resource/texture([Costumes and their GPK files [EN]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D)). Right-click the object you want to edit(e.g., `PC_Event_29_F_A_diff`), and press **Bulk import...**. If you are doing this for the first time, you will see an open dialog asking for the `ObjectDump.txt`. Select the file from the first step of this guide.
+Open a GPK that contains your resource/texture([Costumes](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D), [Accessories](https://github.com/VenoMKO/RealEditor/wiki/Accessories-and-their-GPK-files-%5BEN%5D)). Right-click the object you want to edit(e.g., `PC_Event_29_F_A_diff`), and press **Bulk import...**. If you are doing this for the first time, you will see an open dialog asking for the `ObjectDump.txt`. Select the file from the first step of this guide.
 
 ![Screenshot 2](https://64.media.tumblr.com/ab1824079f6063687e76afc5c04059c3/b6b7e76240fd6d74-8a/s2048x3072/1725fc9f9b2bdbb02566d05adf754135a47b4861.jpg)
 
