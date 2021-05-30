@@ -62,7 +62,13 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 
 **3. Find a suitable material instance in any composite package and copy it to your composite GPK. When mapping objects, select your textures from the previous step.**
 
-> Pay attention to the **Parent** property of material instances. This property specifies a parent material of the material instance and affects it's behaviour like if the object has transparency or it's translucent, emissive, you name it.
+> Pay attention to the **Parent** property of material instances. This property specifies a parent material of the material instance and affects its behavior like if the object has transparency or it's translucent, emissive, you name it.
+
+> ![MatParent](https://i.gyazo.com/46dea6b4fd96cd19dafcbd6ff59b32f3.png)
+
+The most common material for character models is the **MatTemplate0012A**. It supports masked transparency. If you need a translucent object, you might find the **MatTemplate0012B** useful. Alternatively, find an item in Tera, that looks like you want, and copy it.
+
+> **Important!** You generally don't want to copy objects of the **Material** class! Instead, copy objects of the **Material Instances** class.
 
 # Troubleshooting
 
