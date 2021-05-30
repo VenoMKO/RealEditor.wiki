@@ -1,4 +1,4 @@
-**Client version: **105.02.06
+**Client version:** 105.02.06
 | Name | Mesh |
 | --- | --- |
 | 2013 Aman Female Dyeable Swimsuits 1 | PC_Event_11.Skel.PC_Event_11_Aman_F_Skel |
