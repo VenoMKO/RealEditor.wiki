@@ -8,7 +8,7 @@
 
 
 ### A small diagram that shows how 32-bit and 64-bit Tera works:
-Don't worry if you don't understand the 64-bit part. RE and TMM do all the heavy lifting for you.
+Don't worry if the 64-bit part makes no sense to you. RE and TMM do all the heavy lifting for you. The bulk import feature(paragraph 2) will find all copies of textures and change them for you. TMM will handle regional differences, as long as you follow the guide.
 [![Diagram](https://i.gyazo.com/8455f37a061d6b78c0c88baaf4a66c2d.jpg)](https://i.gyazo.com/81ffe6e7f946850bd1ec73c197d3d709.jpg)
 > [Click to enlarge](https://i.gyazo.com/81ffe6e7f946850bd1ec73c197d3d709.jpg)
 
