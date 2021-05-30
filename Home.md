@@ -3,7 +3,7 @@
 ### Table of contents
 * [Installation and manual](https://github.com/VenoMKO/RealEditor/wiki/Installation-and-manual)
 * [Costumes and their GPK files [EN]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D)
-* [Back accessories and their GPK files [EN]](https://github.com/VenoMKO/RealEditor/wiki/Back-accessories-and-their-GPK-files-%5BEN%5D)
+* [Accessories and their GPK files [EN]](https://github.com/VenoMKO/RealEditor/wiki/Accessories-and-their-GPK-files-%5BEN%5D)
 ***
 * [Create a mod (textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-mod)
 * [Create a composite mod(textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
