@@ -1,6 +1,6 @@
 **Client version:** 105.02.06
 
-**How to use:** Search by in-game name(e.g., Arin, Punk, etc..)
+**How to use:** Search by in-game name(e.g., Arin). The first part of the path(e.g., PC_Event_02A.Skel.PC_Event_02A_Popori_F_01_Skel) is the GPK name(e.g., PC_Event_02A).
 
 | Name | Mesh |
 | --- | --- |
