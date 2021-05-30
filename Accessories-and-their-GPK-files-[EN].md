@@ -1,6 +1,6 @@
 **Client version:** 105.02.06
 
-**How to use:** Search by in-game name(e.g., Cat Backpack)
+**How to use:** Search by in-game name(e.g., Cat Backpack). The first part of the path(e.g., Acc_133.Skel.Attach_133_Skel) is the GPK name(e.g., Acc_133).
 
 | Name | Mesh |
 | --- | --- |
