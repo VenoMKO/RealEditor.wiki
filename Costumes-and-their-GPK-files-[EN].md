@@ -1,4 +1,3 @@
-# EU costume names and their mesh paths. Patch: **105.02**
 | Name | Mesh |
 | --- | --- |
 | SWAT Team Uniform (Human Male) | PC_Event_43.Skel.PC_Event_43_Human_M_Skel |
