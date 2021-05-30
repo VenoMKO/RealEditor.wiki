@@ -1,4 +1,5 @@
 **Client version:** 105.02.06
+**How to use:** Search by in-game name(e.g., Arin, Punk, etc..)
 | Name | Mesh |
 | --- | --- |
 | 2013 Aman Female Dyeable Swimsuits 1 | PC_Event_11.Skel.PC_Event_11_Aman_F_Skel |
