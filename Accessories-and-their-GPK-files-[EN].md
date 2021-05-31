@@ -986,8 +986,8 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_287_Tex.png) | Beach Ukulele | Acc_287.Skel.Attach_287_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_380_Tex.png) | Beary Important Case | Acc_380.Skel.Attach_380_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_406_Tex.png) | Black Catocaster | Acc_406.Skel.Attach_406_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_TEX.png) | Black Feathers of the Portentous Raven | Acc_401.Skel.Attach_401_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_TEX.png) | Black Feathers of the Portentous Raven (3 Days) | Acc_401.Skel.Attach_401_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_Tex.png) | Black Feathers of the Portentous Raven | Acc_401.Skel.Attach_401_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_Tex.png) | Black Feathers of the Portentous Raven (3 Days) | Acc_401.Skel.Attach_401_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_584_Tex.png) | Black Fur Coat | Acc_584.Skel.Attach_584_Human_F_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_526_Tex.png) | Black General's Coat | Acc_526.Skel.Attach_526_Human_M_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_258_Tex.png) | Black Leather Rucksack | Acc_258.Skel.Attach_258_skel |
@@ -995,7 +995,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_326_Tex.png) | Black Rabbit Hat | Acc_326.Skel.Attach_326_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_795_Tex.png) | Black Shiba Backpack | Acc_795.Skel.Attach_2017_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_546_Tex.png) | Black Umbrella | Acc_546.Skel.Attach_546_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_TEX.png) | Black Wings | Acc_401.Skel.Attach_401_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_Tex.png) | Black Wings | Acc_401.Skel.Attach_401_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Blazing Wings of the Eternal Phoenix | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Blazing Wings of the Eternal Phoenix (3 Days) | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_685_Tex.png) | Blue Anniversary Scarf | Acc_685.Skel.Attach_685_Human_M_Skel |
