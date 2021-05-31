@@ -473,7 +473,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_707_Tex.png) | Golden Fellhorn Helm | Acc_707.Skel.Switch_Aman_F_Hair00_707 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_438_Tex.png) | Golden Frost Blossom Hat | Acc_438.Skel.Attach_438_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_024DP_Tex.png) | Golden Gilded Feather | Acc_024.Skel.Attach_024_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_TEX.png) | Golden Gliders | Acc_410.Skel.Attach_410_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_Tex.png) | Golden Gliders | Acc_410.Skel.Attach_410_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_121_Tex.png) | Golden Knight's Helm | Acc_121.Skel.Switch_Aman_F_Hair02_121 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_722_Tex.png) | Golden Lotos Tiara | Acc_722.Skel.Attach_722_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_121_Tex.png) | Golden Order Helmet | Acc_121.Skel.Switch_Aman_F_Hair02_121 |
@@ -834,8 +834,8 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_283_Tex.png) | Raccoon Mask | Acc_283.Skel.Switch_Aman_F_Hair08_283 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_150AP_TEX.png) | Racoon Backpack | Acc_150.Skel.Attach_150_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_134AP_TEX.png) | Racoon Pipe Backpack | Acc_134.Skel.Attach_134_skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_TEX.png) | Radiant Wings of the Everlasting Starlight | Acc_410.Skel.Attach_410_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_TEX.png) | Radiant Wings of the Everlasting Starlight (3 Days) | Acc_410.Skel.Attach_410_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_Tex.png) | Radiant Wings of the Everlasting Starlight | Acc_410.Skel.Attach_410_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_Tex.png) | Radiant Wings of the Everlasting Starlight (3 Days) | Acc_410.Skel.Attach_410_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_501_Tex.png) | Raging Thundercloud | Acc_501.Skel.Attach_501_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_502_Tex.png) | Rainblow Cloud | Acc_502.Skel.Attach_502_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_338_Tex.png) | Rainbow Pouch | Acc_338.Skel.Attach_338_Skel |
