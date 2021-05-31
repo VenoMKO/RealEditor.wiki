@@ -1063,7 +1063,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_Tex.png) | Glittering Wings of the Fairy Forest | Acc_411.Skel.Attach_411_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_Tex.png) | Glittering Wings of the Fairy Forest (3 Days) | Acc_411.Skel.Attach_411_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_162_Tex.png) | Golden Diving Cylinder | Acc_162.Skel.Attach_162_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_TEX.png) | Golden Gliders | Acc_410.Skel.Attach_410_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_Tex.png) | Golden Gliders | Acc_410.Skel.Attach_410_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_559_Tex.png) | Golden Teddy Knapsack | Acc_559.Skel.Attach_559_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_403_Tex.png) | Gray College Backpack | Acc_403.Skel.Attach_403_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_312_Tex.png) | Green Giant Needle | Acc_312.Skel.Attach_312_Skel |
@@ -1127,8 +1127,8 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_409_Tex.png) | Purple Shimmer Wings | Acc_409.Skel.Attach_409_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_150AP_TEX.png) | Racoon Backpack | Acc_150.Skel.Attach_150_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_134AP_TEX.png) | Racoon Pipe Backpack | Acc_134.Skel.Attach_134_skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_TEX.png) | Radiant Wings of the Everlasting Starlight | Acc_410.Skel.Attach_410_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_TEX.png) | Radiant Wings of the Everlasting Starlight (3 Days) | Acc_410.Skel.Attach_410_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_Tex.png) | Radiant Wings of the Everlasting Starlight | Acc_410.Skel.Attach_410_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_410_Tex.png) | Radiant Wings of the Everlasting Starlight (3 Days) | Acc_410.Skel.Attach_410_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_338_Tex.png) | Rainbow Pouch | Acc_338.Skel.Attach_338_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_607_Tex.png) | Rainbow Water Wings | Acc_607.Skel.Attach_607_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_319_Tex.png) | Red Giant Needle | Acc_319.Skel.Attach_319_Skel |
