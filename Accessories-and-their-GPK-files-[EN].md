@@ -1185,9 +1185,9 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_249_Tex.png) | White Checkered Backpack | Acc_249.Skel.Attach_249_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_564_Tex.png) | White Fur Coat | Acc_564.Skel.Attach_564_Human_F_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_163_Tex.png) | White Oxygen Tank | Acc_163.Skel.Attach_163_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_TEX.png) | White Plumes of the Majestic Cygnet | Acc_402.Skel.Attach_402_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_TEX.png) | White Plumes of the Majestic Cygnet (3 Days) | Acc_402.Skel.Attach_402_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_TEX.png) | White Wings | Acc_402.Skel.Attach_402_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_Tex.png) | White Plumes of the Majestic Cygnet | Acc_402.Skel.Attach_402_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_Tex.png) | White Plumes of the Majestic Cygnet (3 Days) | Acc_402.Skel.Attach_402_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_Tex.png) | White Wings | Acc_402.Skel.Attach_402_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_138AP_TEX.png) | Wind-Up Key | Acc_224.Skel.Attach_224_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_588_Tex.png) | Wings of the Adamantine Queen | Acc_588.Skel.Attach_588_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_759_Tex.png) | Wings of the Fallen | Acc_759.Skel.Attach_759_Skel |
