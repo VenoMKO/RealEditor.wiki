@@ -4,6 +4,8 @@
 
 > Important! Names include in-game prefixes like "[Event]". If you are looking for an item with such a prefix, see the very last page.
 
+Names are for the EU region.
+
 1. [Costumes [A to C]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-%5BA-to-C%5D)
 2. [Costumes [C to E]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-%5BC-to-E%5D)
 3. [Costumes [E to H]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-%5BE-to-H%5D)
