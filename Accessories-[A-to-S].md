@@ -133,8 +133,8 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_170_Tex.png) | Black-Bowed Farming Hat | Acc_170.Skel.Switch_Aman_F_Hair00_170 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_574_Tex.png) | Black-Ribbon Boater | Acc_574.Skel.Attach_574_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_241_Tex.png) | Black-brown Checkered Peaked Cap | Acc_241.Skel.Switch_Aman_F_Hair08_241 |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Blazing Wings of the Eternal Phoenix | Acc_412.Skel.Attach_412_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Blazing Wings of the Eternal Phoenix (3 Days) | Acc_412.Skel.Attach_412_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Blazing Wings of the Eternal Phoenix | Acc_412.Skel.Attach_412_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Blazing Wings of the Eternal Phoenix (3 Days) | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_165_Tex.png) | Bling Shades | Acc_165.Skel.Attach_165_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_644_Tex.png) | Blonde Afro | Acc_644.Skel.Switch_Aman_F_Hair00_644 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_136_Tex.png) | Blonde Peruke | Acc_136.Skel.Switch_Aman_F_Hair00_136 |
@@ -381,7 +381,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_429_Tex.png) | Festive Skull | Acc_429.Skel.Switch_Aman_F_Hair08_429 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_319_Tex.png) | Fever Medicine | Acc_319.Skel.Attach_319_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_243_Tex.png) | Fiery Devil Horns | Acc_243.Skel.Attach_243_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Fiery Feathers | Acc_412.Skel.Attach_412_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Fiery Feathers | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_033D_Tex.png) | Fiery Shades | Acc_033.Skel.Attach_033_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Fire Angel Wings | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_647_Tex.png) | Fire Lord's Flame | Acc_647.Skel.Attach_647_skel |
