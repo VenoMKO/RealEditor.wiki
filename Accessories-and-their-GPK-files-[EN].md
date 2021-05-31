@@ -996,8 +996,8 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_795_Tex.png) | Black Shiba Backpack | Acc_795.Skel.Attach_2017_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_546_Tex.png) | Black Umbrella | Acc_546.Skel.Attach_546_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_Tex.png) | Black Wings | Acc_401.Skel.Attach_401_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Blazing Wings of the Eternal Phoenix | Acc_412.Skel.Attach_412_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Blazing Wings of the Eternal Phoenix (3 Days) | Acc_412.Skel.Attach_412_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Blazing Wings of the Eternal Phoenix | Acc_412.Skel.Attach_412_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Blazing Wings of the Eternal Phoenix (3 Days) | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_685_Tex.png) | Blue Anniversary Scarf | Acc_685.Skel.Attach_685_Human_M_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_251_Tex.png) | Blue Checked School Satchel | Acc_251.Skel.Attach_251_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_677_Tex.png) | Blue Victory Sash | Acc_677.Skel.Attach_677_Human_M_Skel |
@@ -1040,7 +1040,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_661_Tex.png) | Exquisite Cinnabar Scarf | Acc_661.Skel.Attach_661_Human_M_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_527_Tex.png) | Federation Coat (Red) | Acc_527.Skel.Attach_527_Human_M_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_319_Tex.png) | Fever Medicine | Acc_319.Skel.Attach_319_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_TEX.png) | Fiery Feathers | Acc_412.Skel.Attach_412_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Fiery Feathers | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_412_Tex.png) | Fire Angel Wings | Acc_412.Skel.Attach_412_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_647_Tex.png) | Fire Lord's Flame | Acc_647.Skel.Attach_647_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_141AP_TEX.png) | Flapping Azure Butterfly Wings | Acc_226.Skel.Attach_226_skel |
