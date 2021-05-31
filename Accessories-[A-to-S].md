@@ -442,11 +442,11 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_706_Tex.png) | Gilded Wings of the Sun God | Acc_706.Skel.Attach_706_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_615_Tex.png) | Glacial Wings of the Silver Dragon | Acc_615.Skel.Attach_615_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_364_Tex.png) | Gleaming Retro Shades | Acc_364.Skel.Attach_364_skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_409_TEX.png) | Gleaming Wings of the Amaranthine Moon | Acc_409.Skel.Attach_409_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_409_TEX.png) | Gleaming Wings of the Amaranthine Moon (3 Days) | Acc_409.Skel.Attach_409_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_409_Tex.png) | Gleaming Wings of the Amaranthine Moon | Acc_409.Skel.Attach_409_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_409_Tex.png) | Gleaming Wings of the Amaranthine Moon (3 Days) | Acc_409.Skel.Attach_409_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_176_Tex.png) | Glider Wings | Acc_176.Skel.Attach_176_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_TEX.png) | Glittering Wings of the Fairy Forest | Acc_411.Skel.Attach_411_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_TEX.png) | Glittering Wings of the Fairy Forest (3 Days) | Acc_411.Skel.Attach_411_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_Tex.png) | Glittering Wings of the Fairy Forest | Acc_411.Skel.Attach_411_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_Tex.png) | Glittering Wings of the Fairy Forest (3 Days) | Acc_411.Skel.Attach_411_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_001A_Tex.png) | Glitzy Festival Mask | Acc_001.Skel.Attach_001_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_001A_Tex.png) | Glitzy Mask | Acc_001.Skel.Attach_001_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_432_Tex.png) | Go-Kart Buzz Mask | Acc_432.Skel.Switch_Aman_F_Hair08_432 |
@@ -762,7 +762,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_233_Tex.png) | Pink Headband with Ears | Acc_233.Skel.Attach_233_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_259_Tex.png) | Pink Leather Rucksack | Acc_259.Skel.Attach_259_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_310_Tex.png) | Pink Nurse's Cap | Acc_310.Skel.Attach_310_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_TEX.png) | Pink Pinions | Acc_411.Skel.Attach_411_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_411_Tex.png) | Pink Pinions | Acc_411.Skel.Attach_411_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_259_Tex.png) | Pink Quilted Backpack | Acc_259.Skel.Attach_259_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_204_Tex.png) | Pink Ribbon Headband | Acc_204.Skel.Attach_204_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_146_Tex.png) | Pink Rose Eye Patch | Acc_146.Skel.Attach_146_Skel |
@@ -820,7 +820,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_019B_Tex.png) | Purple Honker Glasses | Acc_019.Skel.Attach_019_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_021DP_Tex.png) | Purple Hood | Acc_021.Skel.Switch_Aman_F_Hair00_Skel_021 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_668_Tex.png) | Purple Masquerade Mask | Acc_668.Skel.Attach_668_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_409_TEX.png) | Purple Pennons | Acc_409.Skel.Attach_409_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_409_Tex.png) | Purple Pennons | Acc_409.Skel.Attach_409_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_010DP_Tex.png) | Purple Purple Purple Popo Hat | Acc_010.Skel.Attach_010_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_147_Tex.png) | Purple Rose Eye Patch | Acc_147.Skel.Attach_147_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_147_Tex.png) | Purple Rose Patch | Acc_147.Skel.Attach_147_Skel |
