@@ -86,8 +86,8 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_309_Tex.png) | White Nurse's Cap | Acc_309.Skel.Attach_309_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_163_Tex.png) | White Oxygen Tank | Acc_163.Skel.Attach_163_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_103A_Tex.png) | White PE Cap | Acc_103.Skel.Switch_Aman_F_Hair00_103 |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_TEX.png) | White Plumes of the Majestic Cygnet | Acc_402.Skel.Attach_402_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_TEX.png) | White Plumes of the Majestic Cygnet (3 Days) | Acc_402.Skel.Attach_402_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_Tex.png) | White Plumes of the Majestic Cygnet | Acc_402.Skel.Attach_402_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_Tex.png) | White Plumes of the Majestic Cygnet (3 Days) | Acc_402.Skel.Attach_402_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_314_Tex.png) | White Police Bowler | Acc_314.Skel.Attach_314_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_148_Tex.png) | White Rose Eye Patch | Acc_148.Skel.Attach_148_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_148_Tex.png) | White Rose Patch | Acc_148.Skel.Attach_148_Skel |
@@ -102,7 +102,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_151_Tex.png) | White Unifrom Hat | Acc_151.Skel.Attach_151_skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_358_Tex.png) | White Ushanka | Acc_358.Skel.Switch_Aman_F_Hair08_358 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_149_Tex.png) | White Veil | Acc_149.Skel.Attach_149_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_TEX.png) | White Wings | Acc_402.Skel.Attach_402_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_402_Tex.png) | White Wings | Acc_402.Skel.Attach_402_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_417_Tex.png) | White and Black Bonnet | Acc_417.Skel.Attach_417_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_171_Tex.png) | Widow's Veil | Acc_171.Skel.Attach_171_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_037B_Tex.png) | William Tell's Green Apple | Acc_037.Skel.Attach_037_Skel |
