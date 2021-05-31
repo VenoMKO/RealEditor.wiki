@@ -77,8 +77,8 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_721_Tex.png) | Black Face Veil | Acc_721.Skel.Attach_721_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_281_Tex.png) | Black Feathered Tiara | Acc_281.Skel.Attach_281_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_281_Tex.png) | Black Feathered Tiara (Female Only) | Acc_281.Skel.Attach_281_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_TEX.png) | Black Feathers of the Portentous Raven | Acc_401.Skel.Attach_401_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_TEX.png) | Black Feathers of the Portentous Raven (3 Days) | Acc_401.Skel.Attach_401_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_Tex.png) | Black Feathers of the Portentous Raven | Acc_401.Skel.Attach_401_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_Tex.png) | Black Feathers of the Portentous Raven (3 Days) | Acc_401.Skel.Attach_401_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_193_Tex.png) | Black Fedora | Acc_193.Skel.Switch_Aman_F_Hair08_193 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_320_Tex.png) | Black Festive Top Hat | Acc_320.Skel.Attach_320_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_267_Tex.png) | Black Floppy Ears | Acc_267.Skel.Attach_267_Skel |
@@ -129,7 +129,7 @@
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_359_Tex.png) | Black Ushanka | Acc_359.Skel.Switch_Aman_F_Hair08_209 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_365_Tex.png) | Black Valkyrie Helm | Acc_365.Skel.Switch_Aman_M_Hair03_365 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_171_Tex.png) | Black Veil | Acc_171.Skel.Attach_171_Skel |
-| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_TEX.png) | Black Wings | Acc_401.Skel.Attach_401_Skel |
+| ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_401_Tex.png) | Black Wings | Acc_401.Skel.Attach_401_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_170_Tex.png) | Black-Bowed Farming Hat | Acc_170.Skel.Switch_Aman_F_Hair00_170 |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_574_Tex.png) | Black-Ribbon Boater | Acc_574.Skel.Attach_574_Skel |
 | ![ico](https://raw.githubusercontent.com/VenoMKO/RealEditor/master/.gitresources/Icon_Equipments/Acc_241_Tex.png) | Black-brown Checkered Peaked Cap | Acc_241.Skel.Switch_Aman_F_Hair08_241 |
