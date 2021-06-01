@@ -1,5 +1,5 @@
 Since RE **v.1.80** you can edit **skeletal meshes**(i.e., costumes, NPC, etc.). Static meshes like weapons are not supported yet.
-> By edit, I mean that you can modify existing 3D models, and import new models from other games or your own meshes.
+> By edit, I mean that you can modify existing 3D models and import new models from other games or your own meshes.
 
 Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately, the rigging topic is way too big and can't be covered by this guide. However, there are tons of various guides online for different 3D editing programs.
 
@@ -19,7 +19,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 **1. 3D model must consist of triangles**
 
 **2. Each vertex must have only 1 UV coordinate**
-> To fix the issue you need to cut the mesh along the UV edge.
+> To fix the issue, you need to cut the mesh along the UV edge.
 
 ![uvs](https://64.media.tumblr.com/7f3681acc2fffc580b1349ac2880086f/1e168b5c0de35be6-e1/s1280x1920/301a7c4ab49f2512e17585a822587c3c80232029.jpg)
 
@@ -48,11 +48,34 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 
 ***
 
+# FAQ
+* Can I replace the 3D model with one from another game?
+* * Yes, but you will need to rig it to Tera skeleton.
+* Can I change a weapon model?
+* * No, not yet.
+* Can I remove or add some parts to the model?
+* * Yes.
+* Can I add particles or FX to the model?
+* * No.
+* My 3D model needs more textures. How do I add them?
+* * Check this: [How to add new materials](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#how-to-add-new-materials)
+* Can I make the model bigger/smaller?
+* * You can't scale the skeleton, but you can change the geometry.
+* Can I edit animations?
+* * No, not yet.
+* Can I swap different 3D models?
+* * Yes, as long as models' skeletons match. Otherwise, you will have to re-rig the models.
+* Can I edit/remove collisions from a model?
+* * No.
+* Will other players see my custom model?
+* * No.
+
+
 # How to add new materials
 
 ### A few clarifications:
-1. 3D models don't know anything about textures. Instead, models use materials(shaders) and these materials handle textures.
-2. Materials are assigned to so-called "material sockets" of the 3D model object. Each material in the FBX file is considered as a socket.
+1. 3D models don't know anything about textures. Instead, models use materials(shaders), and these materials handle textures.
+2. Materials are assigned to so-called "material sockets" of the 3D model object. Each material in the FBX file is considered a socket.
 
 **1. Prepare all textures(diffuse, specular, normal, etc.)**
 
@@ -66,7 +89,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 
 > ![MatParent](https://i.gyazo.com/46dea6b4fd96cd19dafcbd6ff59b32f3.png)
 
-The most common material for character models is the **MatTemplate0012A**. It supports masked transparency. If you need a translucent object, you might find the **MatTemplate0012B** useful. Alternatively, find an item in Tera, that looks like you want, and copy it.
+The most common material for character models is the **MatTemplate0012A**. It supports masked transparency. If you need a translucent object, you might find the **MatTemplate0012B** useful. Alternatively, find an item in Tera that looks like you want and copy it.
 
 > **Important!** You generally don't want to copy objects of the **Material** class! Instead, copy objects of the **Material Instances** class.
 
@@ -83,14 +106,14 @@ You can change copied **Material Instance** textures to your own by changing its
 * The FBX file has no geometry at all, or it's not bonded to the skeleton. A skeletal mesh must have at least 1 or 2 triangles bonded to the skeleton.
 
 ### **Error: The imported 3D model contains polygons with more than 3 vertices. Tera supports only triangular polygons.**
-* You need to triangulate your mesh. Keep in mind that after changing geometry the rig may stop working and you might need to re-rig the model.
+* You need to triangulate your mesh. Keep in mind that after changing geometry, the rig may stop working, and you might need to re-rig the model.
 
 ### **Errors regarding bone position or orientation**
 * Make sure you use the same skeleton as the target skeletal mesh
 * Check if your model is not in a bind pose, created by RE
 
 ### **Error: Can't copy the import object: ...**
-* This error means that you tried to copy something from a non-composite GPK. You must re-open the GPK, you've tried to paste the object into. After that copy an object from a composite package by clicking the **Source** button, and that **Copy**.
+* This error means that you tried to copy something from a non-composite GPK. You must re-open the GPK you've tried to paste the object into. After that, copy an object from a composite package by clicking the **Source** button and **Copy**.
 
 ### **RE crashes when saving a modded GPK**
 * This may happen if you didn't uncheck the **Disable texture caching** option in the **Save options** dialog.
@@ -111,10 +134,10 @@ You can change copied **Material Instance** textures to your own by changing its
 * Your models' **Dummy_root** bone has weights. Re-rig your model so that the bone has no weights.
 
 ### **Parts of the model have no textures and lit with a solid color**
-* Most likely the problematic parts of the model have no UVs in the first channel. Make sure that all UVs are in the first channel, and if not, copy them to the first channel.
+* Most likely, the problematic parts of the model have no UVs in the first channel. Ensure that all UVs are in the first channel, and if not, copy them to the first channel.
 
 ### **The model has black strips between UV shells**
-* The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue you need to cut your model so that each vertex will have only 1 UV. See par. 2 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
+* The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue, you need to cut your model so that each vertex will have only 1 UV. See par. 2 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
 
 ### **There are seams between symmetrical parts of the model**
 * Make sure you've imported the model with normals
