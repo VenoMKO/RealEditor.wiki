@@ -52,6 +52,8 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 # FAQ
 * Can I replace the 3D model with one from another game?
 * * Yes, but you will need to rig it to Tera skeleton.
+* What can I change?
+* * Any skeletal mesh. For example costumes, accessories, faces, hair, tails, mounts, pets, and more.
 * Can I change a weapon model?
 * * No, not yet.
 * Can I remove or add some parts to the model?
