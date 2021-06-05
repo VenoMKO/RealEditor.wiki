@@ -16,7 +16,7 @@ Don't worry if the 64-bit part makes no sense to you. RE and TMM do all the heav
 ### 1. Create a dump of composite packages(ObjectDump.txt)
 You don't need to repeat this step for every mod, but you may need to do this after Tera updates.
 
-Before any modding, you need to create a list of all objects stored in composite packages. To do that, open any GPK file, and click **Edit** -> **Dump all composite objects**. This will create a huge text file, about 1.6Gb, that can be used to find all copies of an object/texture. Make sure you disable all TMM mods before you start.
+Before any modding, you need to create a list of all objects stored in composite packages. To do that, open any GPK file, and click **Edit** -> **Dump all composite objects**. This will create a huge text file, about 1.6Gb, that can be used to find all copies of an object/texture. Make sure you disable all TMM mods before you start, or the generated dump will include your mod files instead of Tera's original GPKs.
 
 ![Screenshot 1](https://64.media.tumblr.com/e2c9887cf6bdc4bbcb18cd4652b832ca/b6b7e76240fd6d74-6d/s2048x3072/7e4698c3a69fb216214b9a1aaaed774dae81f412.jpg)
 
@@ -26,7 +26,7 @@ Open a GPK that contains your resource/texture([Costumes](https://github.com/Ven
 ![Screenshot 2](https://64.media.tumblr.com/ab1824079f6063687e76afc5c04059c3/b6b7e76240fd6d74-8a/s2048x3072/1725fc9f9b2bdbb02566d05adf754135a47b4861.jpg)
 
 ### 3. Configure the import action
-Select the **Import** tab under the search results and press the **Browse** button. Select a file you want to import(texture, sound, binary data) and press **Add**.
+Select the **Import** tab under the search results and press the **Browse** button. Next, select a file you want to import(texture, sound, binary data) and press **Add**.
 
 ![Screenshot 3](https://64.media.tumblr.com/a7e5f114e0216edb7985043279289243/b6b7e76240fd6d74-dc/s2048x3072/aebbd6fce48c4e83fa21990392b8dd9d5ba1e69a.jpg)
 
@@ -47,9 +47,9 @@ Press the **Continue** button and select a folder to save modded GPKs to.
 
 Close the **Bulk Import** window and click **File** -> **Create a mod...**. In the dialog, select all your GPKs and TFCs from the previous step. Enter a human-readable name, author, and click **Save to...**. In the save dialog, enter the mod name.
 
-**Important!** The filename must consist of only Latin letters and numbers(e.g., `MyMod.gpk` or `MyMod2021.gpk`). No spaces, punctuation, or special symbols allowed!
+**Important!** The filename must consist of only Latin letters and numbers(e.g., `MyMod.gpk` or `MyMod2021.gpk`). No spaces, punctuation, or special symbols are allowed!
 
-**The resulting GPK file is the Mod. You can add it to the TMM or share.** Feel free to delete all other GPKs and TFCs. 
+**The resulting GPK file is the Mod. You can add it to the TMM or share it.** Feel free to delete all other GPKs and TFCs. 
 
 ***
 
@@ -62,7 +62,7 @@ Close the **Bulk Import** window and click **File** -> **Create a mod...**. In t
 * * In any RE package window click **Window** -> **Settings**. Press **Rebuild Cache** and **Update Mappers**.
 * * Now try again.
 * **Empty search result**
-* * Maybe your `ObjectDump.txt` is outdated, and you are trying to find an object from a new Tera update. Recreate the object dump and try again.
+* * Maybe your `ObjectDump.txt` is outdated, and you are trying to find an object from a new Tera update. Then, recreate the object dump and try again.
 * * The object is not in the composite storage. Create an old-style mod.
 
 More issues: [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Troubleshooting)
