@@ -3,12 +3,12 @@
 ### 1. Open DC Tool
 You can find the tool in the initial **Settings** window and in the **Edit** -> **DataCenter Tool...**.
 
-![Screenshot](https://i.gyazo.com/8643db3ea9099b4719133b1d012cc351.png)
+![Screenshot](https://i.gyazo.com/2cfb8a331e673d794d3ac808cb0c8fc7.png)
 
 ### 2. Set a decryption key and initialization vector
-To decrypt the file RE needs an encryption key and initialization vector(IV). These values change with almost every Tera update.
+To decrypt the file, RE needs an encryption key and initialization vector(IV). These values change with almost every Tera update.
 
-To find the keys start your Tera client and press the **Find** button.
+To find the keys start your Tera client and press the **Find** button. You can close Tera after the key and iv were found.
 
 ![Screenshot](https://i.gyazo.com/e0e665152c9651a55502fc5008a7c937.png)
 
