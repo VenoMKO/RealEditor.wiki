@@ -18,7 +18,7 @@ Before you copy a material instance, you should know that different materials ha
 
 ![MatParent](https://i.gyazo.com/46dea6b4fd96cd19dafcbd6ff59b32f3.png)
 
-For example, **MatTemplate0012A** is a common material with masked transparency controlled by the alpha channel of a diffuse texture. If you want a different material(e.g., translucent), you should find an object(costume, accessory...) with visual properties you need and copy its material instance instead. **IMPORTANT!!! Make sure you copy a material instance from a composite GPK!**
+For example, **MatTemplet0012A** is a common material with masked transparency controlled by the alpha channel of a diffuse texture. If you want a different material(e.g., translucent), you should find an object(costume, accessory...) with visual properties you need and copy its material instance instead. **IMPORTANT!!! Make sure you copy a material instance from a composite GPK!**
 
 To copy, right-click an object and press **Copy**.
 
