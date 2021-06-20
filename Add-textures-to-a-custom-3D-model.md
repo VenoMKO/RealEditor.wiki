@@ -29,7 +29,7 @@ Then, right-click a folder you want to paste and press **Paste**.
 ![s5](https://i.gyazo.com/bbf9cc56b8b4bb42fb9343426bd1687e.png)
 
 ## 3. Resolve dependencies (optional)
-> **Skip this step if you don't have the dialog on a screenshot below!**
+> **Skip** this step if you don't see the dialog on a screenshot below after clicking **Paste**!
 
 ![s6](https://i.gyazo.com/9429ce4cbdfdd25141b6cd953de1bfda.png)
 
