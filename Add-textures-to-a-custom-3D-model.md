@@ -72,7 +72,7 @@ At this point, your material is ready, but you need to assign it to your 3D mode
 
 ![s12](https://i.gyazo.com/d3e733ba0cd13aa503d70428c0138766.png)
 
-Press **Add** and select your custom material instance and press **OK**. Then, select the row with your custom, double-click the right column, and select your material instance.
+Press **Add** and select your custom material instance. Then, select the row with your custom, double-click the right column, and select your material instance.
 
 ![s13](https://i.gyazo.com/f9a603bff99a7b4b23b0b796d7c53b2a.png)
 
