@@ -80,25 +80,7 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 1. 3D models don't know anything about textures. Instead, models use materials(shaders), and these materials handle textures.
 2. Materials are assigned to so-called "material sockets" of the 3D model object. Each material in the FBX file is considered a socket.
 
-**1. Prepare all textures(diffuse, specular, normal, etc.)**
-
-**2. Right-click a package(folder) in the object navigator and press **Add** -> **Texture**.**
-
-> To import a normal map, make sure you've unchecked the **SRGB** flag, and check the **Normal** checkbox.
-
-**3. Find a suitable material instance in any composite package and copy it to your composite GPK. When mapping objects, select your textures from the previous step.**
-
-> Pay attention to the **Parent** property of material instances. This property specifies a parent material of the material instance and affects its behavior like if the object has transparency or it's translucent, emissive, you name it.
-
-> ![MatParent](https://i.gyazo.com/46dea6b4fd96cd19dafcbd6ff59b32f3.png)
-
-The most common material for character models is the **MatTemplate0012A**. It supports masked transparency. If you need a translucent object, you might find the **MatTemplate0012B** useful. Alternatively, find an item in Tera that looks like you want and copy it.
-
-> **Important!** You generally don't want to copy objects of the **Material** class! Instead, copy objects of the **Material Instances** class.
-
-To add your own textures right-click a package(folder) and click **Add** -> **Texture**. You can change copied **Material Instance** textures to your own by changing its **Texture Parameters**:
-
-![MatObj](https://i.gyazo.com/87885477099e4f0c8ecc19c1f8e410f2.png)
+Guide: **[Add textures/materials to your custom 3D model](https://github.com/VenoMKO/RealEditor/wiki/Add-textures-to-a-custom-3D-model)**
 
 # Troubleshooting
 
