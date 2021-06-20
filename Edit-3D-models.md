@@ -3,7 +3,7 @@ Since RE **v.1.80** you can edit **skeletal meshes**(i.e., costumes, NPC, etc.).
 
 Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately, the rigging topic is way too big and can't be covered by this guide. However, there are tons of various guides online for different 3D editing programs.
 
-### **Blender** users notice
+## **Blender** users notice
 Tera is powered by UDK(Unreal Engine 3), so import/export workflows are designed for Maya and 3ds Max. If you are a Blender user and have bone position errors that generally mean that there's something wrong with the coordinate system or bone orientation. I can't give any advice on Blender since I've never used it, but there should be guides online regarding import/export from Blender to Unreal Engine, try to use them.
 
 # Table of contents
