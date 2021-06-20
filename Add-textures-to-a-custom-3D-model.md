@@ -18,7 +18,9 @@ Before you copy a material instance, you should know that different materials ha
 
 ![MatParent](https://i.gyazo.com/46dea6b4fd96cd19dafcbd6ff59b32f3.png)
 
-For example, `MatTemplet0012A` is a common material with masked transparency controlled by the alpha channel of a diffuse texture. If you want a different material(e.g., translucent), you should find an object(costume, accessory...) with the visual properties you need and copy its material instance instead. **IMPORTANT!!! Make sure you copy a material instance from a composite GPK!**
+For example, `MatTemplet0012A` is a common material with masked transparency controlled by the alpha channel of a diffuse texture. If you want a different material(e.g., translucent), you should find an object(costume, accessory...) with the visual properties you need and copy its material instance instead.
+
+**IMPORTANT!!! Make sure you copy a material instance from a composite GPK!**
 
 To copy, right-click an object and press **Copy**.
 
@@ -35,7 +37,9 @@ Then, right-click a folder you want to paste and press **Paste**.
 
 You can see this window when copying an object from a different GPK. The material you are copying depends on textures, and RE does not know what to do with these textures.
 
-In this example, I have custom `MyCustom_diff`, `MyCustom_norm`, and `MyCustom_spec` textures. So I don't want to copy original TERA textures(`PC_Event45_F_A_diff`, `PC_Event45_F_A_norm`, `PC_Event45_F_A_spec`). Instead, I want RE to use my custom textures. To do that, I need to change Action from **Copy** to **Assign**(triple-click).
+In this example, I have custom `MyCustom_diff`, `MyCustom_norm`, and `MyCustom_spec` textures. So I don't want to copy original TERA textures(`PC_Event45_F_A_diff`, `PC_Event45_F_A_norm`, `PC_Event45_F_A_spec`). Instead, I want RE to use my custom textures.
+
+To do that, I need to change Action from **Copy** to **Assign**(triple-click).
 
 ![s7](https://i.gyazo.com/23e581f39439a0dd09ef395a467f5162.png)
 
