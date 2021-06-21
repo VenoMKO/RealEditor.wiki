@@ -98,7 +98,8 @@ Guide: **[Add textures/materials to your custom 3D model](https://github.com/Ven
 
 ### **Errors regarding bone position or orientation**
 * Make sure you use the same skeleton as the target skeletal mesh
-* Check if your model is not in a bind pose, created by RE
+* Check if your model is not in a bind pose, created by RE.
+* Blender users: [notice](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#blender-users-notice)
 
 ### **Error: Can't copy the import object: ...**
 * This error means that you tried to copy something from a non-composite GPK. You must re-open the GPK you've tried to paste the object into. After that, copy an object from a composite package by clicking the **Source** button and **Copy**.
