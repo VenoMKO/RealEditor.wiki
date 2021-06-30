@@ -22,8 +22,35 @@ Options:
 * **Compress:** reduce FBX file size by removing trivial animation keys
 * **Resample:** resample the animation to 60 FPS
 
-**Press **Export...** and select where to save your animations**
+**Press **Export...** and select where to save your animations.** 
 
 ![s3](https://i.gyazo.com/20de276a8b9fd6703aaa44ac7b87cd26.png)
 
+&nbsp;
+&nbsp;
 
+# How to find a skeletal mesh for the animation
+> Animations need a skeleton to export. If you don't have a skeleton in the export options follow this guide.
+
+### 1. Find a 3D model
+Close the export options window and open a GPK with a suitable 3D model(e.g., `PC_Event_27A.gpk`). Select a 3D model object(e.g., `PC_Event_27A_Popori_F_Dye_A_Skel`). If the selected object has a file icon with a green arrow press the **Source** button.
+
+![s4](https://i.gyazo.com/969bacf18016cb0e8e075948ff8ab277.png)
+
+### 2. Copy GPK name
+Right-click the root folder in the opened window and press **Copy GPK name**
+
+![s5](https://i.gyazo.com/820643f6839783e146b9bddc95943baa.png)
+
+### 3. Set skeleton value
+Go back to a window with your animation and press **Export**. In the export options click **Select** -> **Package** -> **Open a composite package...**.
+
+![s6](https://i.gyazo.com/291cb9fdca07d5ae92834c28d704e7a4.png)
+
+Paste GPK name from the previous step and press **Open**. 
+
+Select your 3D model(e.g., `PC_Event_27A_Popori_F_Dye_A_Skel_dup`) in the object navigator and press **OK**.
+
+![s7](https://i.gyazo.com/5dc1dced50ae7c3708b6c6b22f7b5093.png)
+
+### Press **OK** and continue to export the animation. 
