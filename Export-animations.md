@@ -6,7 +6,7 @@ You can find most animations under the `Anim` folders across different GPK files
 
 ![s1](https://i.gyazo.com/3af78999d5805a3c0f814c0b9b6572d5.png)
 
-* A valid animation has a blue puppet icon in the object navigator and the `UAnimSet` class.
+* A valid animation has a blue puppet icon in the object navigator and the `AnimSet` class.
 
 ![s2](https://i.gyazo.com/6fac0bc9de180a3b22d670d9b12a68c0.png)
 
