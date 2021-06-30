@@ -14,7 +14,7 @@ You can find most animations under the `Anim` folders across different GPK files
 Press the **Export** button to see export options. Animations require a skeletal 3D model to export. RE will try to find one automatically.
 
 Options:
-* **Skeleton:** a skeletal mesh to animate. **IMPORTANT! If the field is empty you need to pick a skeleton to apply animations to. [Guide](https://google.com)**
+* **Skeleton:** a skeletal mesh to animate. **IMPORTANT! If the skeleton field is empty you need to pick a skeleton to apply animations to. [Guide](https://google.com)**
 * **Scale:** scale factor of the skeleton(e.g., 2.0 = 2x times bigger model)
 * **Rate:** duration multiplier(e.g., 2.0 = 2x times slower animation)
 * **Export geometry:** export geometry that comes with the skeleton
