@@ -19,7 +19,7 @@ Options:
 * **Rate:** duration multiplier(e.g., 2.0 = 2x times slower animation)
 * **Export geometry:** export geometry that comes with the skeleton
 * **Split takes:** export each animation(take) in a separate FBX file
-* **Compress:** reduce FBX file size by removing trivial animation keys
+* **Compress:** reduce FBX file size by removing trivial animation keys. **WARNING! This option may produce rotation/translation errors(shaking). Disable it if you have such issues.**
 * **Resample:** resample the animation to 60 FPS
 
 **Press **Export...** and select where to save your animations.** 
