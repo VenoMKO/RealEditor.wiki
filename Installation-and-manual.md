@@ -34,6 +34,7 @@ On the right side of the window, there is a properties list. It contains various
 | --- | --- | --- |
 | ![s](https://i.gyazo.com/a5cc97c431e2e56b0f4c380aa4900ce8.png) | Package | Simple folder |
 | ![s](https://i.gyazo.com/ac53a64ec96f62a99e034597b2c1a6e8.png) | Texture2D | Texture/Image object |
+| ![s](https://i.gyazo.com/ac53a64ec96f62a99e034597b2c1a6e8.png) | TextureCube | Array of textures used for reflections |
 | ![s](https://i.gyazo.com/ea311d1d8cca271c903995f3635fbbe5.png) | ObjectRedirector | Alias/Shortcut to an object |
 | ![s](https://i.gyazo.com/32e1c82c0721ee60e4b88e62e2009838.png) | StaticMesh | Static 3D model (e.g., weapon) |
 | ![s](https://i.gyazo.com/32e1c82c0721ee60e4b88e62e2009838.png) | SkeletalMesh | Animateable 3D model(e.g., costume) |
