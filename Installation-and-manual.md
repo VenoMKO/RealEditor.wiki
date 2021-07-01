@@ -1,31 +1,36 @@
-## Installation
+# Installation
 
-* Download the latest version in the Release section [here](https://github.com/VenoMKO/RealEditor/releases).
-* Extract the application to any location.
-* Start the Real Editor.exe
-* In the **Settings** window, press **Browse...** and navigate to the `S1Game` folder of your client
-  * Example path: `D:\Games\Gameforge\Tera\Client\S1Game`
-  * You might need administrator rights to access the Tera folder
-* Press **Associate** button
-  * This will associate *.gpk files with Real Editor, and you will be able to open them from Explorer by double click
-  * You may need administrator rights
-* Hit **Apply**
+### 1. Download
+You can get the latest version in the [Release](https://github.com/VenoMKO/RealEditor/releases) section.
+### 2. Unzip
+Extract the Real Editor to any location.
+### 3. Start
+Open the extracted folder and start `Real Editor.exe`
 
 ![](https://64.media.tumblr.com/4496c7cdf0ef078e8640a4fe597c84d8/6785fabfc901002d-7e/s1280x1920/642d6961869405db1a9c19f6d3b7c55cc7bf38ea.png)
+### 4. Set Tera folder
+In the **Settings** window, press **Browse...** and navigate to the `S1Game` folder of your client.
+> Example path: `D:\Games\Gameforge\Tera\Client\S1Game`
+### 5. Associate GPK file format (optional)
+This allows you to open GPK files from Explorer by double-clicking them.
+Press the **Associate** button to enable this feature or skip this step.
+### 6. Save settings
+Press **Apply** to save settings and continue.
 
-RE will cache your `S1Game` folder, load class packages, and decrypt mappers. This process is necessary for it to work correctly.
+### Welcome window
+You can use this window to quickly open recent GPK files, or open GPK files by typing their names or from a hard drive.
 
-After the Progress Window, you will be presented with an Open dialog to select a package you want to open.
+![](https://i.gyazo.com/0f103b8dcd210235affd2ff6937f894c.png)
 
-## Manual
+# Manual
 
-The app works in a document-based manner, where each window represents a different package.
+The app works in a document-based manner, where each window represents a different GPK file(package).
 You can open packages via **File** -> **Open...** or by clicking a file in the Explorer window. 
-Please, note that some packages in the `CookedPC` folder have weird names, e.g., `6e7f2d00_98`. These packages are called Composite, and you can't edit them directly.
+Please, note that some packages in the `CookedPC` folder have weird names, e.g., `6e7f2d00_98`. These packages are called Composite, and you can't edit them directly. To learn how to create mods scroll down to the [Wiki](https://github.com/VenoMKO/RealEditor/wiki/Installation-and-manual#wiki).
 
 Any package has a table of contents that is shown on the left side of a window.
 
-On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
+On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
 
 ![](https://64.media.tumblr.com/37032ec956342597a57762e16e6e5989/261176c41b55d77b-07/s1280x1920/fa91e2a8dd2356b57df130f51c3ad21e85f8b86f.png)
 
@@ -48,7 +53,7 @@ On the right side of the window, there is a properties list. It contains various
 
 ***
 
-## [Wiki](https://github.com/VenoMKO/RealEditor/wiki)
+# [Wiki](https://github.com/VenoMKO/RealEditor/wiki)
 
 
 * [Installation and manual](https://github.com/VenoMKO/RealEditor/wiki/Installation-and-manual)
