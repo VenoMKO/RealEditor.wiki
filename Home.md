@@ -12,6 +12,7 @@
 * [Create a sound mod](https://github.com/VenoMKO/RealEditor/wiki/Export-and-Import-music-and-sounds)
 ***
 * [Export a GPK/GMP](https://github.com/VenoMKO/RealEditor/wiki/Export-a-GPK-or-GMP)
+* [Export animations](https://github.com/VenoMKO/RealEditor/wiki/Export-animations)
 * [Export DataCenter.dat](https://github.com/VenoMKO/RealEditor/wiki/Export-DataCenter.dat-as-XML-or-JSON)
 * [Export Levels, Maps, Dungeons to Unreal Engine 4](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4)
 * [Export a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Export-a-3D-model)
