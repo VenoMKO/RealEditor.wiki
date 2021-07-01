@@ -32,7 +32,7 @@ Any package has a table of contents that is shown on the left side of a window.
 
 On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
 
-![](https://64.media.tumblr.com/37032ec956342597a57762e16e6e5989/261176c41b55d77b-07/s1280x1920/fa91e2a8dd2356b57df130f51c3ad21e85f8b86f.png)
+![](https://i.gyazo.com/1fcf94b3fdea4077e710c2b3ae7a8754.png)
 
 **Most common object classes:**
 | Icon | Class | Description |
