@@ -60,7 +60,7 @@ On the right side of the window, there is a properties list. It contains various
 * [Accessory GPK files[EN]](https://github.com/VenoMKO/RealEditor/wiki/Accessories-and-their-GPK-files-%5BEN%5D)
 
 ### **Create mods**
-* [Create a texture mod(textures)](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
+* [Create a texture mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 * [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
 * [Create a sound mod](https://github.com/VenoMKO/RealEditor/wiki/Export-and-Import-music-and-sounds)
 
