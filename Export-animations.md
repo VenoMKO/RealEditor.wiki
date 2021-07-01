@@ -24,7 +24,7 @@ Options:
 
 **Press **Export...** and select where to save your animations.** 
 
-![s3](https://i.gyazo.com/20de276a8b9fd6703aaa44ac7b87cd26.png)
+![s3](https://i.gyazo.com/8f686acb405cbfd3b41ef4695c1cfbe5.png)
 
 &nbsp;
 &nbsp;
