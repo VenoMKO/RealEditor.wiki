@@ -25,7 +25,7 @@ Please, note that some packages in the `CookedPC` folder have weird names, e.g.,
 
 Any package has a table of contents that is shown on the left side of a window.
 
-On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. RE handles properties automatically, but if you need to change something keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
+On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions below. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
 
 ![](https://64.media.tumblr.com/37032ec956342597a57762e16e6e5989/261176c41b55d77b-07/s1280x1920/fa91e2a8dd2356b57df130f51c3ad21e85f8b86f.png)
 
@@ -37,7 +37,7 @@ On the right side of the window, there is a properties list. It contains various
 | ![s](https://i.gyazo.com/ac53a64ec96f62a99e034597b2c1a6e8.png) | TextureCube | Array of textures used for reflections |
 | ![s](https://i.gyazo.com/ea311d1d8cca271c903995f3635fbbe5.png) | ObjectRedirector | Alias/Shortcut to an object |
 | ![s](https://i.gyazo.com/32e1c82c0721ee60e4b88e62e2009838.png) | StaticMesh | Static 3D model (e.g., weapon) |
-| ![s](https://i.gyazo.com/32e1c82c0721ee60e4b88e62e2009838.png) | SkeletalMesh | Animateable 3D model(e.g., costume) |
+| ![s](https://i.gyazo.com/32e1c82c0721ee60e4b88e62e2009838.png) | SkeletalMesh | 3D model capable of vertex animations(e.g., costume) |
 | ![s](https://i.gyazo.com/4bbdebf283fb280927fe0ba72a2fd3b9.png) | Material | Graph describing a shader program |
 | ![s](https://i.gyazo.com/ccd953490c56ca854c6da7e5af6e70ea.png) | MaterialInstanceConstant | Copy of a Material with custom parameters |
 | ![s](https://i.gyazo.com/d44d95a74d52567fc4c32d3efc50997b.png) | AnimSet | Set of skeletal mesh animations that share the same skeleton |
