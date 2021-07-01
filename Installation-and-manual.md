@@ -6,11 +6,11 @@ You can get the latest version in the [Release](https://github.com/VenoMKO/RealE
 Extract the Real Editor to any location.
 ### 3. Start
 Open the extracted folder and start `Real Editor.exe`
-
-![](https://64.media.tumblr.com/4496c7cdf0ef078e8640a4fe597c84d8/6785fabfc901002d-7e/s1280x1920/642d6961869405db1a9c19f6d3b7c55cc7bf38ea.png)
 ### 4. Set Tera folder
 In the **Settings** window, press **Browse...** and navigate to the `S1Game` folder of your client.
 > Example path: `D:\Games\Gameforge\Tera\Client\S1Game`
+
+![](https://64.media.tumblr.com/4496c7cdf0ef078e8640a4fe597c84d8/6785fabfc901002d-7e/s1280x1920/642d6961869405db1a9c19f6d3b7c55cc7bf38ea.png)
 ### 5. Associate GPK file format (optional)
 This allows you to open GPK files from Explorer by double-clicking them.
 Press the **Associate** button to enable this feature or skip this step.
