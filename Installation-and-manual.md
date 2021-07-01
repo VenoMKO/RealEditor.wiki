@@ -41,6 +41,9 @@ On the right side of the window, there is a properties list. It contains various
 | ![s](https://i.gyazo.com/ccd953490c56ca854c6da7e5af6e70ea.png) | MaterialInstanceConstant | Copy of a Material with custom parameters |
 | ![s](https://i.gyazo.com/d44d95a74d52567fc4c32d3efc50997b.png) | AnimSet | Set of skeletal mesh animations that share the same skeleton |
 | ![s](https://i.gyazo.com/18c9703cf6efedc6786aff033b616542.png) | AnimSequence | Skeletal mesh animation. Child of an AnimSet |
+| ![s](https://i.gyazo.com/1a182b01036d05b2ba30fabe954ea8a2.png) | SoundNodeWave | Sound/Music object |
+| ![s](https://i.gyazo.com/ac6d63e1212c6c57c7e1002eb986cb8c.png) | Level | Map, level or dungeon |
+| ![s](https://i.gyazo.com/e9f5c5fd297a01e946e0608db52d9fef.png) | StreamingLevel | Dynamicaly loaded map, level or dungeon |
 
 ***
 
