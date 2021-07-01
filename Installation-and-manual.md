@@ -56,7 +56,6 @@ On the right side of the window, there is a properties list. It contains various
 # [Wiki](https://github.com/VenoMKO/RealEditor/wiki)
 
 
-* [Installation and manual](https://github.com/VenoMKO/RealEditor/wiki/Installation-and-manual)
 * [Costume GPK files[EN]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D)
 * [Accessory GPK files[EN]](https://github.com/VenoMKO/RealEditor/wiki/Accessories-and-their-GPK-files-%5BEN%5D)
 
