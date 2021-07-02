@@ -32,7 +32,7 @@ Any package has a table of contents that is shown on the left side of a window.
 
 ![](https://i.gyazo.com/1fcf94b3fdea4077e710c2b3ae7a8754.png)
 
-On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
+On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data). For example, you can change materials emissive color, translucency, or change texture maps.
 
 **Most common object classes:**
 | Icon | Class | Description |
