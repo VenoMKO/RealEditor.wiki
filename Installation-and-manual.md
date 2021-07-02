@@ -30,9 +30,9 @@ Please, note that some packages in the `CookedPC` folder have weird names, e.g.,
 
 Any package has a table of contents that is shown on the left side of a window.
 
-On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
-
 ![](https://i.gyazo.com/1fcf94b3fdea4077e710c2b3ae7a8754.png)
+
+On the right side of the window, there is a properties list. It contains various attributes related to the selected object. Some properties have tooltips and descriptions. RE handles properties automatically, but if you need to change something, keep in mind that some properties only represent a state(e.g., changing texture format property won't change the actual texture data).
 
 **Most common object classes:**
 | Icon | Class | Description |
@@ -50,6 +50,20 @@ On the right side of the window, there is a properties list. It contains various
 | ![s](https://i.gyazo.com/1a182b01036d05b2ba30fabe954ea8a2.png) | SoundNodeWave | Sound/Music object |
 | ![s](https://i.gyazo.com/ac6d63e1212c6c57c7e1002eb986cb8c.png) | Level | Map, level or dungeon |
 | ![s](https://i.gyazo.com/e9f5c5fd297a01e946e0608db52d9fef.png) | StreamingLevel | Dynamicaly loaded map, level or dungeon |
+
+### Uncommon Properties
+
+**Object properties**
+
+Some objects have references to other objects(e.g., materials(shaders) have references to textures). You can view and edit object properties by clicking on the properties text field and pressing the **...** button.
+
+![s](https://i.gyazo.com/6c57838e7cdb2c7a6dfb34bc447cba78.png)
+
+**RawData properties**
+
+Some types of objects store object data as a **RawData** property. You can export and import this object data by clicking the properties text field and pressing the **...** button.
+
+![s](https://i.gyazo.com/3ed199ebe5323b748ceb917321ad9c46.png)
 
 ***
 
