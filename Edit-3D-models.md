@@ -6,6 +6,13 @@ Please, note that editing a skeletal mesh requires its re-rigging. Unfortunately
 ## **Blender** users notice
 Tera is powered by UDK(Unreal Engine 3), so import/export workflows are designed for Maya and 3ds Max. If you are a Blender user and have bone position errors that generally mean that there's something wrong with the coordinate system or bone orientation. I can't give any advice on Blender since I've never used it, but there should be guides online regarding import/export from Blender to Unreal Engine, try to use them.
 
+## **Maya** FBX export options
+When exporting from Maya to Tera make sure you enable the following options:
+* Smoothing Groups
+* Tangents and Binormals
+* Up Axis: Y (default)
+* Fbx File Format Version: 2020.X or earler
+
 # Table of contents
 * [Video guide](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#video-guide)
 * [Requirements for a 3D model](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#requirements-for-a-3d-model)
