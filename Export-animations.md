@@ -21,6 +21,7 @@ Options:
 * **Split takes:** export each animation(take) in a separate FBX file
 * **Compress:** reduce FBX file size by removing trivial animation keys. **WARNING! This option may produce rotation/translation errors(shaking). Disable it if you have such issues.**
 * **Resample:** resample the animation to 60 FPS
+* **Inverse qW:** enable this if an animation has an incorrect orientation(e.g., TransportGate)
 
 **Press **Export...** and select where to save your animations.** 
 
