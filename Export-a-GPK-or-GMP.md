@@ -6,6 +6,6 @@ To export all object from a package:
 3. Click **Export package...**
 4. Select a folder to save exported objects
 
-> Bulk export supports following classes: Texture2D, TextureFlipBook, SkeletalMesh, StaticMesh, AnimSet, TerrainWeightMap.
+> Bulk export supports following classes: AnimSet,Texture2D, SkeletalMesh, StaticMesh, TextureFlipBook, TerrainWeightMap, ObjectRedirector(if points to a supported class)
 
 ![Screenshot](https://64.media.tumblr.com/66240673e2c90674775d73394c2c3b8e/05fb83507493fce6-aa/s1280x1920/fb3d196d842025a27170f49896d127d42fe8b8ff.jpg)
