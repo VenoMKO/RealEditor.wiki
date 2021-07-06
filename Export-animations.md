@@ -14,7 +14,7 @@ A valid animation has a blue puppet icon in the object navigator and the `AnimSe
 Press the **Export** button to see export options. Animations require a skeletal 3D model to export. RE will try to find one automatically.
 
 Options:
-* **Skeleton:** a skeletal mesh to animate. **IMPORTANT! If the skeleton field is empty you need to pick a skeleton to apply animations to. Guide: [How to find a skeletal mesh for the animation](https://github.com/VenoMKO/RealEditor/wiki/Export-animations#how-to-find-a-skeletal-mesh-for-the-animation)**
+* **Skeleton:** a skeletal mesh to animate. **IMPORTANT! If the skeleton field is empty you need to pick a skeleton to apply animations to. Guide: [How to find a skeletal mesh for an animation](https://github.com/VenoMKO/RealEditor/wiki/Export-animations#how-to-find-a-skeletal-mesh-for-an-animation)**
 * **Scale:** scale factor of the skeleton(e.g., 2.0 = 2x times bigger model)
 * **Rate:** duration multiplier(e.g., 2.0 = 2x times slower animation)
 * **Export geometry:** export geometry that comes with the skeleton
@@ -30,7 +30,7 @@ Options:
 &nbsp;
 &nbsp;
 
-# How to find a skeletal mesh for the animation
+# How to find a skeletal mesh for an animation
 > Animations need a skeleton to export. If you don't have a skeleton in the export options follow this guide.
 
 ### 1. Find a 3D model
