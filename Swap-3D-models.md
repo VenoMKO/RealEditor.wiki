@@ -1,4 +1,6 @@
-> This guide shows how to swap 2 costumes.
+> This guide shows how to swap one costume(e.g., `PC_Event_16`) with another(e.g., `PC_Event_27A`)
+
+> If you want to replace costume with a completely new 3D model from a different game, you should follow this guide: [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
 
 ### 1. Find a source 3D model
 Close the export options window and open a GPK with a suitable 3D model(e.g., `PC_Event_27A.gpk`). Select a 3D model object(e.g., `PC_Event_27A_Popori_F_Dye_A_Skel`). If the selected object has a file icon with a green arrow press the **Source** button.
