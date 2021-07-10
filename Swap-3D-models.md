@@ -66,7 +66,7 @@ Press **File** -> **Save as** and save the GPK file. Then start [TMM](https://gi
 
 ![s11](https://i.gyazo.com/662d49060c3c4d454cd6f05bb1ebae95.jpg)
 
-* If you can't see any changes follow these steps: *TBD*
+* If you can't see any changes follow these steps: [Guide](https://github.com/VenoMKO/RealEditor/wiki/Swap-3D-models#if-your-changes-dont-appear-in-the-game-you-need-to-find-copies-of-the-3d-model-and-change-them-too-here-is-one-way-to-do-it)
 
 * If some parts of the 3D model(e.g., skirt) - the animation of the destination costume does not have animation tracks for these parts. Unfortunately, RE does not support swapping animations yet. Follow the releases page of Real Editor.
 
