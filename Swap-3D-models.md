@@ -65,4 +65,4 @@ Press **File** -> **Save as** and save the GPK file. Then start [TMM](https://gi
 
 ### 7. Create a mod file
 
-In any Real Editor window press **File** -> **Create a mod**. Enter mod name, author, and press OK. Select the GPK file you've saved in the previous step and select where to save the mod file.
+In any Real Editor window press **File** -> **Create a mod**. Select the GPK file you've saved in the previous step. Enter mod name, author, press **OK**, and select where to save your modded GPK file. After this, you can delete the test GPK from TMM, and install the proper mod file you've just saved.
