@@ -77,7 +77,7 @@ In any Real Editor window press **File** -> **Create a mod**. Select the GPK fil
 
 ***
 
-If your changes don't appear in the game you need to find copies of the 3D model and change them too. Here is one way to do it:
+### If your changes don't appear in the game you need to find copies of the 3D model and change them too. Here is one way to do it:
 
 * Right-click your destination 3D model and press **Bulk import...**
 
