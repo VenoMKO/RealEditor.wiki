@@ -26,7 +26,7 @@ Go back to the source GPK window and press **Materials** -> **Show material** in
 
 The list in the screenshot has three entries: `Popori_F_BaseBody_MI` and two `PC_Event_61_F_A`. The first material already exists in the destination GPK, thus only `PC_Event_61_F_A` needs to be copied. Click its entry in the menu and you are going to see the material object. 
 
-Right-click the material object in the object tree and click **Copy**.
+Right-click it in the object tree and click **Copy**.
 
 ![s5](https://i.gyazo.com/796ba89e7e7c4caa951531f3abafbb87.png)
 
