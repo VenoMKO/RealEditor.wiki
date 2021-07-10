@@ -73,3 +73,31 @@ Press **File** -> **Save as** and save the GPK file. Then start [TMM](https://gi
 ### 7. Create a mod file
 
 In any Real Editor window press **File** -> **Create a mod**. Select the GPK file you've saved in the previous step. Enter mod name, author, press **OK**, and select where to save your modded GPK file. After this, you can delete the test GPK from TMM, and install the proper mod file you've just saved.
+
+
+***
+
+If your changes don't appear in the game you need to find copies of the 3D model and change them too. Here is one way to do it:
+
+* Right-click your destination 3D model and press **Bulk import...**
+
+> If you are doing this for the first time you gonna need to create a composite object dump file by clicking **Edit** -> **Dump all composite objects**. Then right-click your 3D model again and press **Bulk import** again. In the pop-up press **OK** and select the `ObjectDump.txt` file.
+
+![ss1](https://i.gyazo.com/429d87e86b97c421b63100c1d9f1ab88.png)
+
+&nbsp;
+
+* In the **Name** field delete the `_dup` suffix and press **Search**
+
+![ss2](https://i.gyazo.com/1e906ca7ae6c3a8416123eb256cc2784.png)
+
+
+&nbsp;
+
+* Press **Add** and **Continue**. Create a new folder to contain all GPKs with a copy of your 3D model.
+
+![ss3](https://i.gyazo.com/737b81cf090af61932753ab57a574de8.png)
+
+&nbsp;
+
+* Open the folder from the previous step. It will contain a bunch of GPK files. One of these GPKs will affect the game. Try to import the 3D model to each of these GPKs until you find the one affecting the game. To save your time you can import 3D models without materials.
