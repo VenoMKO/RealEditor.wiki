@@ -1,6 +1,6 @@
 > A few tips on how to export and use a 3D model
 
-[Costumes and their GPK files [EN]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D)
+[List of costume GPKs [EN]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D)
 
 ### 1. Navigate to a SkeletalMesh or a StaticMesh object
 You can find Skeletal meshes in `Skel` folders. Static meshes live in `SM` folders.
