@@ -2,8 +2,13 @@
 
 > If you want to replace costume with a completely new 3D model from a different game, you should follow this guide: [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
 
+&nbsp;
+
 ### 1. Find a source 3D model
-Close the export options window and open a GPK with a suitable 3D model(e.g., `PC_Event_27A.gpk`). Select a 3D model object(e.g., `PC_Event_27A_Popori_F_Dye_A_Skel`). If the selected object has a file icon with a green arrow press the **Source** button.
+Close the export options window and open a GPK with a suitable 3D model(e.g., `PC_Event_27A.gpk`).
+> You can find a list of costume GPK contents here: [Costumes](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D), [Accessories](https://github.com/VenoMKO/RealEditor/wiki/Accessories-and-their-GPK-files-%5BEN%5D)
+
+Select a 3D model object(e.g., `PC_Event_27A_Popori_F_Dye_A_Skel`). If the selected object has a file icon with a green arrow press the **Source** button.
 
 ![s1](https://i.gyazo.com/5e6aff46c0149063de359b9afa2aad12.png)
 
