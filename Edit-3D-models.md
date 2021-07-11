@@ -27,61 +27,77 @@ When exporting from Maya to Tera make sure you enable the following options:
 [![YouTube video](https://64.media.tumblr.com/a11111fe545586f541562a876a4bd002/bf2a5a8b32629ef1-43/s2048x3072/218666eeaaa64ef7cdd4cac359cf89948ec0b924.jpg)](https://www.youtube.com/watch?v=QLbwkZPq-6Y "YouTube video")
 
 # Requirements for a 3D model:
-**1. 3D model must consist of triangles**
 
-**2. Each vertex must have only 1 UV coordinate**
+**1. Each vertex must have only 1 UV coordinate**
 > To fix the issue, you need to cut the mesh along the UV edge.
 
 ![uvs](https://64.media.tumblr.com/7f3681acc2fffc580b1349ac2880086f/1e168b5c0de35be6-e1/s1280x1920/301a7c4ab49f2512e17585a822587c3c80232029.jpg)
 
-**3. All geometry parts of a 3D model must be merged into a single logical node (except the skeleton)**
+**2. Texture coordinates must be in the first UV channel**
 
-![parts](https://64.media.tumblr.com/4d6735736fb4f59ae3ac16a2ccda757d/1e168b5c0de35be6-a5/s1280x1920/a03a4d81f024b6d3fc1ffde5bdc17a067db5b383.jpg)
+**3. Rig must use classic linear skin with up to 4 bones/weights per vertex**
 
-**4. Texture coordinates must be in the first UV channel**
+**4. Skeleton must be exported by RE with the scale set to 1.0**
 
-**5. Rig must use classic linear skin with up to 4 bones/weights per vertex**
+**5. Skeleton must be in a bind pose. (RE creates one when you export a model with weights)**
 
-**6. Skeleton must be exported by RE with the scale set to 1.0**
-
-**7. All active bones from the imported skeleton must exist in the GPK 3D model**
-> This is a temporary limitation. I am working on a workaround.
-
-![bones1](https://64.media.tumblr.com/7fd98be096cc03923f4efe912fb0860a/24e6f96c988d1c5c-7a/s540x810/6381cc2a36f987b4c9b368858da3a2f080b09681.jpg)
-
-![bones2](https://64.media.tumblr.com/3f5f94b4737afd90383e0be6d33fff99/24e6f96c988d1c5c-47/s540x810/3a2942eba360ec474cd4e16f392182bf58c2048a.jpg)
-
-![bones3](https://64.media.tumblr.com/93ed6876d8251cfce638a18e2ff4e5aa/24e6f96c988d1c5c-8f/s540x810/8079cf8e40e28678db946eafaa1f3801bfc230f4.jpg)
-
-**8. Skeleton must be in a bind pose. (RE creates one when you export a model with weights)**
-
-**9. The Dummy_root bone of costumes and NPCs should not have weights**
+**6. The Dummy_root bone of costumes and NPCs should not have weights**
 
 ***
 
 # FAQ
-* Can I replace the 3D model with one from another game?
-* * Yes, but you will need to rig it to Tera skeleton.
-* What can I change?
-* * Any skeletal mesh. For example costumes, accessories, faces, hair, tails, mounts, pets, and more.
-* Can I change a weapon model?
-* * No, not yet.
-* Can I remove or add some parts to the model?
-* * Yes.
-* Can I add particles or FX to the model?
-* * No.
-* My 3D model needs more textures. How do I add them?
-* * Check this: [How to add new materials](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#how-to-add-new-materials)
-* Can I make the model bigger/smaller?
-* * You can't scale the skeleton, but you can change the geometry.
-* Can I edit animations?
-* * No, not yet.
-* Can I swap different 3D models?
-* * Yes, as long as models' skeletons match. Otherwise, you will have to re-rig the models.
-* Can I edit/remove collisions from a model?
-* * No.
-* Will other players see my custom model?
-* * No.
+### Can I replace the 3D model with one from another game?
+* Yes, but you will need to rig it to Tera skeleton.
+
+&nbsp;
+
+### What can I change?
+* Any skeletal mesh. For example costumes, accessories, faces, hair, tails, mounts, pets, and more.
+
+&nbsp;
+
+### Can I change a weapon model?
+* No, not yet.
+
+&nbsp;
+
+### Can I remove or add some parts to the model?
+* Yes.
+
+&nbsp;
+
+### Can I add particles or SFX to the model?
+* No.
+
+&nbsp;
+
+### My 3D model needs more textures. How do I add them?
+* Check this: [How to add new materials](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#how-to-add-new-materials)
+
+&nbsp;
+
+### Can I make the model bigger/smaller?
+* You can't scale the skeleton, but you can change the geometry.
+
+&nbsp;
+
+### Can I edit animations?
+* No, not yet.
+
+&nbsp;
+
+### Can I swap different 3D models?
+* Yes. Check this guide: [How to swap 3D models](https://github.com/VenoMKO/RealEditor/wiki/Swap-3D-models)
+
+&nbsp;
+
+### Can I edit/remove collisions from a model?
+* No.
+
+&nbsp;
+
+### Will other players see my custom model?
+* No.
 
 
 # How to add new materials
