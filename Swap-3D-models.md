@@ -1,6 +1,6 @@
 > This guide shows how to swap one costume(e.g., `PC_Event_16`) with another(e.g., `PC_Event_27A`)
 
-> If you want to replace costume with a completely new 3D model from a different game, you should follow this guide: [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
+> If you want to replace costume with a completely new 3D model from a different game, you should use this instead: [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
 
 &nbsp;
 
