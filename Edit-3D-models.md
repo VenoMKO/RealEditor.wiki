@@ -11,7 +11,7 @@ When exporting from Maya to Tera make sure you enable the following options:
 * Smoothing Groups
 * Tangents and Binormals
 * Up Axis: Y (default)
-* Fbx File Format Version: 2020.X or earler
+* Fbx File Format Version: 2013.0-2020.X
 
 # Table of contents
 * [Video guide](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models#video-guide)
