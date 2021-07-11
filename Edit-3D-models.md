@@ -149,7 +149,7 @@ Guide: **[Add textures/materials to your custom 3D model](https://github.com/Ven
 * Most likely, the problematic parts of the model have no UVs in the first channel. Ensure that all UVs are in the first channel, and if not, copy them to the first channel.
 
 ### **The model has black strips between UV shells**
-* The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue, you need to cut your model so that each vertex will have only 1 UV. See par. 2 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
+* The black vertices have 2 or more UV coordinates. Tera supports only 1 UV per vertex. To fix the issue, you need to cut your model so that each vertex will have only 1 UV. See par. 1 of the [Mesh Requirements](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models/#requirements-for-a-3d-model).
 
 ### **There are seams between symmetrical parts of the model**
 * Make sure you've imported the model with normals
