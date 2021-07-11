@@ -2,6 +2,8 @@
 
 > If you want to replace costume with a completely new 3D model from a different game, you should use this instead: [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
 
+**Important!** Real Editor can't swap animations yet! Thus, if you replace a costume without a skirt with a costume that has one, Tera won't animate the skirt. Animation swapping will be implemented in one of the future releases.
+
 &nbsp;
 
 ### 1. Find a source 3D model
@@ -76,6 +78,8 @@ In any Real Editor window press **File** -> **Create a mod**. Select the GPK fil
 
 
 ***
+
+&nbsp;
 
 ### If your changes don't appear in the game you need to find copies of the 3D model and change them too. Here is one way to do it:
 
