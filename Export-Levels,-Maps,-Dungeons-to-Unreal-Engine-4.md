@@ -19,8 +19,9 @@
 14. [Re-create materials](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#materials-1)
 15. [Fix SpeedTrees](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#speed-trees)
 16. [Interp animations](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#interp-actor-animations)
-17. [Summary](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#result-and-what-to-do-next)
-18. [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#troubleshooting)
+17. [Aero Volumes](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#aero-volumes)
+18. [Summary](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#result-and-what-to-do-next)
+19. [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#troubleshooting)
 
 # Requirements
 The guide expects you to have some UE4 experience. 
@@ -34,7 +35,6 @@ The guide expects you to have some UE4 experience.
 RE won't export:
 * Animations
 * Brushes
-* Volumes (Aero, Blocking, Streaming. etc.)
 * Cameras
 * Particle Systems
 * Sounds
@@ -64,14 +64,17 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 
 | Class | Description |
 | --- | --- |
-| Static Meshes | Static 3D objects. |
-| Skeletal Meshes | 3D objects capable of vertex animations(RE can't export animations yet). |
-| Interp Actors | Static Meshes with Interpolated animations(you will need to recreate these animations). |
-| SpeedTrees | Trees and/or billboard leaves. |
-| Prefabs | Premade actors. UE4 does not have this class. Thus, RE will build each prefab as an individual actor with multiple components. |
-| Terrains | Actors that represent soil/landscape. |
-| Lights | Various lights |
+| Aero Volumes | Areas on the map with specific lighting and post-process settings. RE converts these to Trigger volumes. |
+| Blocking Volumes | Areas with restricted movement (e.g., invisible walls). |
+| Lights | Various lights(e.g., point, spot, directional). |
 | Emitters | RE can't export particle systems, but this option allows you to export emitter nodes with correct world transforms. |
+| Interp Actors | Static Meshes with Interpolated animations(you will need to recreate these animations). |
+| Prefabs | Premade actors. UE4 does not have this class. Thus, RE will build each prefab as an individual actor with multiple components. |
+| Skeletal Meshes | 3D objects capable of vertex animations(RE can't export animations yet). |
+| SpeedTrees | Trees and/or billboard leaves. |
+| Static Meshes | Static 3D objects(e.g., buildings, props, etc.). |
+| Terrains | Actors that represent soil/landscape. |
+| Water Volumes | Waterbodies. RE converts these to Trigger volumes. |
 
 ### Options:
 
@@ -391,6 +394,14 @@ You will need to create interp animations for each of these actors. To find acto
 ![Screenshot](https://64.media.tumblr.com/65c2683d8006d7d6b6d3ccd823929076/80e237bbc62a067e-f3/s2048x3072/a9b0b988f0cc3638eacc40eed751e84b1856ddb6.jpg)
 
 You can see the **Physics** parameter in the **Properties** panel on the right. This parameter describes the animation type. In this case, it is **Rotating**. And below there is a property called **Rotation Rate**. This property is shown in internal UDK angle values. To convert these values to Euler angles use this formula: Value x (180 / 32768). For example 218 x (180 / 32768) = 1.197. This value is the rotation rate you want to use in UE4. Now you can create a blueprint that will rotate your actor at this rate.
+
+# Aero Volumes
+Unfortunately, Unreal Engine 4 does not have any alternative for these actors. Real Editor converts these volumes to basic Trigger volumes. To properly handle aero changes you will need to implement a custom blueprint/class that would interpolate light and post-process settings based on character position. Here is a small diagram showing how Aero Volumes interact:
+![aero](https://i.gyazo.com/84ec620dd7fd991f53a0afdda5649f69.png)
+
+To find correct aero settings use Real Editor. Open the GMP with your Aero Volume and find the corresponding Actor(e.g., `AeroVolume_0`). Select the **AppliedAeroSet** property In the properties panel, click the text field, and press the **...** button. In the opened dialog click **Show**.
+
+![aero2](https://i.gyazo.com/e3d2c1732b43863aeba9ffe62fe7e1ca.png)
 
 # Result and what to do next
 
