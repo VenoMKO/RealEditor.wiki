@@ -9,7 +9,7 @@ Open the extracted folder and start `Real Editor.exe`
 ### 4. Set Tera folder
 In the **Settings** window, press **Browse...** and navigate to the `S1Game` folder of your client.
 > Example path: `D:\Games\Gameforge\Tera\Client\S1Game`
-If you want to use Real Editor with the 32-bit client(e.g., 92.04), use its `S1Game` folded instead, or turn on the **Use built-in 32-bit S1Game folder** checkbox.
+If you want to use Real Editor with a 32-bit client(e.g., 92.04), use its `S1Game` folded instead, or turn on the **Use built-in 32-bit S1Game folder** checkbox.
 
 ![](https://i.gyazo.com/781545f0358e17aec432cdd3002aa756.png)
 ### 5. Associate GPK file format (optional)
