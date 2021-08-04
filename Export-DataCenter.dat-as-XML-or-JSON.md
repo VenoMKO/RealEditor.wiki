@@ -1,9 +1,7 @@
 > `DataCenter.dat` file contains a lot of useful information regarding the game, such as items, skills, buffs, texts, and many more. This guide explains how to decrypt the file and export it into XML or JSON.
 
 ### 1. Open DC Tool
-You can find the tool in the initial **Settings** window and in the **Edit** -> **DataCenter Tool...**.
-
-![Screenshot](https://i.gyazo.com/2cfb8a331e673d794d3ac808cb0c8fc7.png)
+You can find the tool in the Initial\Welcome window and in the **Edit** -> **DataCenter Tool...** menu.
 
 ### 2. Set a decryption key and initialization vector
 To decrypt the file, RE needs an encryption key and initialization vector(IV). These values change with almost every Tera update.
