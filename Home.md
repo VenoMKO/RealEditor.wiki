@@ -5,6 +5,7 @@
 ***
 * [Costume GPK files[EN]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D)
 * [Accessory GPK files[EN]](https://github.com/VenoMKO/RealEditor/wiki/Accessories-and-their-GPK-files-%5BEN%5D)
+* [How to open 32-bit GPK files](https://github.com/VenoMKO/RealEditor/wiki/How-to-open-32-bit-GPK-files)
 ***
 * [Create a texture mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
 * [Create a 3D model mod](https://github.com/VenoMKO/RealEditor/wiki/Edit-3D-models)
