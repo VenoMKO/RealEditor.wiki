@@ -71,7 +71,7 @@ Some types of objects store object data as a **RawData** property. You can expor
 
 * [Costume GPK files[EN]](https://github.com/VenoMKO/RealEditor/wiki/Costumes-and-their-GPK-files-%5BEN%5D)
 * [Accessory GPK files[EN]](https://github.com/VenoMKO/RealEditor/wiki/Accessories-and-their-GPK-files-%5BEN%5D)
-* [How top open 32-bit GPK files](https://github.com/VenoMKO/RealEditor/wiki/How-to-open-32-bit-GPK-files)
+* [How to open 32-bit GPK files](https://github.com/VenoMKO/RealEditor/wiki/How-to-open-32-bit-GPK-files)
 
 ### **Create mods**
 * [Create a texture mod](https://github.com/VenoMKO/RealEditor/wiki/Create-a-composite-mod)
