@@ -12,3 +12,6 @@ To open a 32-bit GPK file or mod:
 * Press **Apply** and agree to restart Real Editor. After this, you can open any 32-bit GPK file. To switch back to the 64-bit mode simply change your S1Game path back or turn off the option.
 
 ![s2](https://i.gyazo.com/9417d8d9aa5fa40cfbb4d240f5460966.png)
+
+# Important!
+Most of the guides in the [Wiki](https://github.com/VenoMKO/RealEditor/wiki) show how to work with the modern 64-bit client! Old 32-bit clients **DON'T** have composite storage so you won't need **Bulk Import**, **ObjectDump**, etc. Simply use Import/Export buttons for each object.
