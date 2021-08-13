@@ -9,19 +9,20 @@
 4. [Export configuration](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#export-configuration)
 5. [Install RE Helper plugin](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#add-re-helper-to-your-ue4-project)
 6. [Import textures](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-textures)
-7. [Import skeletal meshes](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-skeletal-meshes)
-8. [Import SpeedTrees](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-speedtrees)
-9. [Import static meshes](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-static-meshes)
-10. [Import material placeholders](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#materials)
-11. [Import landscape](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#landscape-aka-terrain)
-12. [Create complex collisions](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#complex-collisions)
-13. [Import actors](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#importing-actors)
-14. [Re-create materials](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#materials-1)
-15. [Fix SpeedTrees](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#speed-trees)
-16. [Interp animations](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#interp-actor-animations)
-17. [Aero Volumes](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#aero-volumes)
-18. [Summary](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#result-and-what-to-do-next)
-19. [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#troubleshooting)
+7. [Import sounds](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-sounds)
+8. [Import skeletal meshes](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-skeletal-meshes)
+9. [Import SpeedTrees](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-speedtrees)
+10. [Import static meshes](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#import-static-meshes)
+11. [Import material placeholders](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#materials)
+12. [Import landscape](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#landscape-aka-terrain)
+13. [Create complex collisions](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#complex-collisions)
+14. [Import actors](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#importing-actors)
+15. [Re-create materials](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#materials-1)
+16. [Fix SpeedTrees](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#speed-trees)
+17. [Interp animations](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#interp-actor-animations)
+18. [Aero Volumes](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#aero-volumes)
+19. [Summary](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#result-and-what-to-do-next)
+20. [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#troubleshooting)
 
 # Requirements
 The guide expects you to have some UE4 experience. 
@@ -71,6 +72,7 @@ Actors table contains a list of actor classes that RE can export. If you don't w
 | Interp Actors | Static Meshes with Interpolated animations(you will need to recreate these animations). |
 | Prefabs | Premade actors. UE4 does not have this class. Thus, RE will build each prefab as an individual actor with multiple components. |
 | Skeletal Meshes | 3D objects capable of vertex animations(RE can't export animations yet). |
+| Sounds | Ambient sound actors, S1MusicVolumes, and ReverbVolumes. |
 | SpeedTrees | Trees and/or billboard leaves. |
 | Static Meshes | Static 3D objects(e.g., buildings, props, etc.). |
 | Terrains | Actors that represent soil/landscape. |
@@ -121,12 +123,21 @@ If you have a different version of UE4, you might need to recompile the plugin.
 # Import textures
 
 1. Open the `Contents` folder in UE Content Browser. 
-2. Open the `Textures` folder in your export folder in Explorer(e.g., `MyExportFolder\Textures`).
+2. Open the `Textures` folder in your export folder in File Explorer(e.g., `MyExportFolder\Textures`).
 3. Drag the `S1Game` folder from `Textures` to UE Content Browser and wait till Unreal Editor completes the import operation.
 4. Click on the RE Plugin icon and select **Fix textures...** menu.
 5. In the dialog, select the `Textures.txt` file in your export folder.
 
 This will set the correct texture compression settings.
+
+# Import sounds
+> Skip this step if you don't have the `Waves` folder.
+
+1. Open the `Contents` folder in UE Content Browser
+2. Open the `Waves` folder in your export folder in File Explorer(e.g., `MyExportFolder\Waves`).
+3. Drag the `S1Game` folder from `Waves` to UE Content Browser and wait till Unreal Editor completes the import operation.
+4. Click on the RE Plugin icon and select **Import Cue list...** menu.
+5. In the dialog, select the `Cues.txt` file in your export folder.
 
 # Import skeletal meshes
 > Skip this step if you don't have the `SkeletalMeshes` folder.
