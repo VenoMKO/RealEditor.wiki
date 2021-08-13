@@ -122,20 +122,21 @@ If you have a different version of UE4, you might need to recompile the plugin.
 
 # Import textures
 
-1. Open the `Contents` folder in UE Content Browser. 
+1. Open the `Content` folder in UE Content Browser. 
 2. Open the `Textures` folder in your export folder in File Explorer(e.g., `MyExportFolder\Textures`).
 3. Drag the `S1Game` folder from `Textures` to UE Content Browser and wait till Unreal Editor completes the import operation.
 4. Click on the RE Plugin icon and select **Fix textures...** menu.
 5. In the dialog, select the `Textures.txt` file in your export folder.
 
-This will set the correct texture compression settings.
+![Screenshot](https://i.gyazo.com/153af3520794f65b2167063a72ae3182.png)
+![Screenshot](https://i.gyazo.com/160b689d62e55f1af6159811ea2dd19a.png)
 
 # Import sounds
 > Skip this step if you don't have the `Waves` folder.
 
 **Important!** To properly import sound cues you need to use [RE Helper v.2.0](https://github.com/VenoMKO/RealEditor/releases) or higher.
 
-1. Open the `Contents` folder in UE Content Browser
+1. Open the `Content` folder in UE Content Browser
 2. Open the `Waves` folder in your export folder in File Explorer(e.g., `MyExportFolder\Waves`).
 3. Drag the `S1Game` folder from `Waves` to UE Content Browser and wait till Unreal Editor completes the import operation.
 4. Click on the RE Plugin icon and select **Import Cue list...** menu.
@@ -144,7 +145,7 @@ This will set the correct texture compression settings.
 # Import skeletal meshes
 > Skip this step if you don't have the `SkeletalMeshes` folder.
 
-1. Open the `Contents` folder in UE Content Browser. 
+1. Open the `Content` folder in UE Content Browser. 
 2. Open the `SkeletalMeshes` folder in your export folder in Explorer(e.g., `MyExportFolder\SkeletalMeshes`).
 3. Drag the `S1Game` folder from `SkeletalMeshes` to UE Content Browser.
 4. In the Fbx Import Options window change these settings:
@@ -164,7 +165,7 @@ Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it, and
 3. Drag the `S1Game` folder from `SpeedTrees` on to `Spt2Fbx.exe`.
 
 ### Import converted models to UE4
-1. Open the `Contents` folder in UE Content Browser. 
+1. Open the `Content` folder in UE Content Browser. 
 2. Drag the `S1Game` folder from `SpeedTrees` to UE Content Browser.
 3. In the Fbx Import Options window, change these settings:
 * * Mesh > Generate Missing Collision - Disable.
@@ -176,7 +177,7 @@ Tera uses the dated SpeedTree format **SPT** v.4.X. UE4 does not support it, and
 # Import static meshes
 > Skip this step if you don't have the `StaticMeshes` folder.
 
-1. Open the `Contents` folder in UE Content Browser. 
+1. Open the `Content` folder in UE Content Browser. 
 2. Open the `StaticMeshes` folder in your export folder in Explorer(e.g., `MyExportFolder\StaticMeshes`).
 3. Drag the `S1Game` folder from the `StaticMeshes` to UE Content Browser.
 4. In the Fbx Import Options window change these settings:
