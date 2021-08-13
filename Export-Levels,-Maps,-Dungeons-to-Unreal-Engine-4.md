@@ -133,6 +133,8 @@ This will set the correct texture compression settings.
 # Import sounds
 > Skip this step if you don't have the `Waves` folder.
 
+**Important!** To properly import sound cues you need to use [RE Helper v.2.0](https://github.com/VenoMKO/RealEditor/releases) or higher.
+
 1. Open the `Contents` folder in UE Content Browser
 2. Open the `Waves` folder in your export folder in File Explorer(e.g., `MyExportFolder\Waves`).
 3. Drag the `S1Game` folder from `Waves` to UE Content Browser and wait till Unreal Editor completes the import operation.
