@@ -134,7 +134,7 @@ If you have a different version of UE4, you might need to recompile the plugin.
 # Import sounds
 > Skip this step if you don't have the `Waves` folder.
 
-**Important!** To properly import sound cues you need to use [RE Helper v.2.0](https://github.com/VenoMKO/RealEditor/releases) or higher.
+**Important!** To properly import sound cues you need to use [RE Helper v.2.0](https://github.com/VenoMKO/RE-Helper-Plugin) or higher.
 
 1. Open the `Content` folder in UE Content Browser
 2. Open the `Waves` folder in your export folder in File Explorer(e.g., `MyExportFolder\Waves`).
