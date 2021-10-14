@@ -14,7 +14,7 @@ If you want to use Real Editor with a 32-bit client(e.g., 92.04), use its `S1Gam
 ![](https://i.gyazo.com/781545f0358e17aec432cdd3002aa756.png)
 ### 5. Associate GPK file format (optional)
 This allows you to open GPK files from Windows File Explorer by double-clicking them.
-Press the **Associate** button to enable this feature or skip this step.
+Press the **Associate** button to enable this feature or skip this step. **Skip this step if you have an error.**
 ### 6. Save settings
 Press **Apply** to save settings and continue.
 
