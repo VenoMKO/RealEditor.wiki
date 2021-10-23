@@ -38,10 +38,9 @@ RE won't export:
 * Brushes
 * Cameras
 * Particle Systems
-* Sounds
 * SkySystems
 * Procedural Foliage
-* Level Sequences (including actors, dynamically spawned by the sequencer)
+* Level Sequences (including actors, dynamically spawned by a sequencer/manteene)
 * Level Streaming setups
 * Dynamically spawned actors(Castles, Mobs, NPCs, etc.)
 
