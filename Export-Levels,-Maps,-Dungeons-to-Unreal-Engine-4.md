@@ -25,7 +25,7 @@
 20. [Troubleshooting](https://github.com/VenoMKO/RealEditor/wiki/Export-Levels,-Maps,-Dungeons-to-Unreal-Engine-4#troubleshooting)
 
 # Requirements
-The guide expects you to have some UE4 experience. 
+The guide expects you to have some basic UE4 experience and an intermediate-advansed knowledge of UE Materials.
 1. Unreal Engine 4.27 - [www.unrealengine.com](https://www.unrealengine.com/)
 2. Real Editor v.1.70 or higher - [GitHub](https://github.com/VenoMKO/RealEditor/releases)
 3. RE Helper plugin for Unreal Engine - [GitHub](https://github.com/VenoMKO/RE-Helper-Plugin)
