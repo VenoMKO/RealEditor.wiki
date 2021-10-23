@@ -26,11 +26,11 @@
 
 # Requirements
 The guide expects you to have some UE4 experience. 
-1. Unreal Engine 4.26 - [www.unrealengine.com](https://www.unrealengine.com/)
+1. Unreal Engine 4.27 - [www.unrealengine.com](https://www.unrealengine.com/)
 2. Real Editor v.1.70 or higher - [GitHub](https://github.com/VenoMKO/RealEditor/releases)
 3. RE Helper plugin for Unreal Engine - [GitHub](https://github.com/VenoMKO/RE-Helper-Plugin)
 4. Spt2Fbx for SpeedTree conversion - [GitHub](https://github.com/VenoMKO/Spt2Fbx)
-> RE Helper was made for UE 4.26. If you want to use a different version of UE, you'll need to recompile the plugin.
+> RE Helper was made for UE 4.27. If you want to use a different version of UE, you'll need to recompile the plugin.
 
 # Limitations
 RE won't export:
@@ -61,7 +61,7 @@ Press **Export**. You'll see a window with various settings. Select an empty des
 
 ### Actors:
 
-Actors table contains a list of actor classes that RE can export. If you don't want to export some actors, uncheck their classes.
+The actors table contains a list of actor classes that RE can export. If you don't want to export some actors, uncheck their classes.
 
 | Class | Description |
 | --- | --- |
