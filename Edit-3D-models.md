@@ -158,7 +158,5 @@ Guide: **[Add textures/materials to your custom 3D model](https://github.com/Ven
 ![img](https://64.media.tumblr.com/c402251806f490eba42ded74ac9c1a82/8034532e0d8a1e95-58/s1280x1920/8c86c3fc133c12f589c9e0694118372e90b7750d.jpg)
 
 ### **If you have other issues**
-* You can contact me via Discord or Tumblr. Please, include screenshots and any other details like GPK names.
-* Discord Yupi#9153 
-* [Tumblr](https://yupimods.tumblr.com/)
+* Create an Issue on GitHub
  
