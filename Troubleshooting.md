@@ -30,11 +30,4 @@
 **RE fails to start with an error: Failed to open Core.u(or any other package with \*.U file extension)**
 * Make sure the file exists. It should be in your `S1Game/CookedPC` folder.
 * If the file exists, try to run RE with an administrator priveledges.
-* If you still can start the app, contact me.
-
-***
-
-**You can contact me on Tumblr or Discord to get help**
-* Please, include as many details as you can.
-* [Tumblr](https://yupimods.tumblr.com/). Send me a DM or use the Ask box.
-* Discord: Yupi#9153
+* If you still can start the app, create an issue on GitHub.
