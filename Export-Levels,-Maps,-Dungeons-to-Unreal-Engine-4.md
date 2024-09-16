@@ -266,6 +266,7 @@ Now all your landscapes should be pitch-black.
 ![Screenshot](https://64.media.tumblr.com/bbee78a085c37fdc4b2201bb6476b4fa/0a756fa8316a55cb-17/s1280x1920/71d62e618a023d543b32f117aed97438a364676a.jpg)
 
 ### Import layer weights
+> Make sure to set **Layer Alphamap Type** to **Layered**
 1. Select your landscape and switch to the **Landscape** mode.
 2. Open **Paint** tab.
 
